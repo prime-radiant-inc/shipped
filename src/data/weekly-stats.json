@@ -37257,5 +37257,2915 @@
     },
     "cutoff": "2026-11-20T23:05:00+00:00",
     "prev_cutoff": "2026-11-13T23:55:21+00:00"
+  },
+  "2026-11-23": {
+    "summary": {
+      "repos_active": 12,
+      "featured_count": 3,
+      "second_tier_count": 9,
+      "commits": 570,
+      "merged_prs": 515,
+      "loc_added": 227973,
+      "loc_removed": 97809,
+      "contributors": 17,
+      "tagged_releases": 7,
+      "commit_only_bumps": 0
+    },
+    "repos": {
+      "prime-radiant-inc/evener": {
+        "commits": 501,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 498
+          },
+          {
+            "name": "dependabot[bot]",
+            "count": 2
+          },
+          {
+            "name": "Asish",
+            "count": 1
+          }
+        ],
+        "loc_added": 187898,
+        "loc_removed": 88009,
+        "merged_prs": [
+          {
+            "number": 7931,
+            "title": "fix(web): keep the folded composer on one line at every width",
+            "merged_at": "2026-11-27T22:53:54Z"
+          },
+          {
+            "number": 7933,
+            "title": "test(web): extract promptcard CSS rules through the shared cssBlock helpers",
+            "merged_at": "2026-11-27T22:40:50Z"
+          },
+          {
+            "number": 7928,
+            "title": "fix(web): keep the start composer's card plain and clipped",
+            "merged_at": "2026-11-27T22:00:46Z"
+          },
+          {
+            "number": 7926,
+            "title": "fix(web): lead the welcome top bar with the Sessions drawer trigger",
+            "merged_at": "2026-11-27T21:30:52Z"
+          },
+          {
+            "number": 7927,
+            "title": "test(web): remove a frame race from the tablet board reopen test",
+            "merged_at": "2026-11-27T21:13:11Z"
+          },
+          {
+            "number": 7905,
+            "title": "perf(agent): tighten shell inline output cap and compact pagination hints",
+            "merged_at": "2026-11-27T20:48:22Z"
+          },
+          {
+            "number": 7924,
+            "title": "fix(web): make Find the desktop session header's only action",
+            "merged_at": "2026-11-27T20:26:18Z"
+          },
+          {
+            "number": 7904,
+            "title": "feat(agent): use head+tail excerpts in shell job notifications",
+            "merged_at": "2026-11-27T19:07:15Z"
+          },
+          {
+            "number": 7902,
+            "title": "perf(agent): skip session_namer LLM calls in one-shot runs",
+            "merged_at": "2026-11-27T19:06:26Z"
+          },
+          {
+            "number": 7920,
+            "title": "fix(web): match Overview collapse controls to the Sessions rail",
+            "merged_at": "2026-11-27T17:50:30Z"
+          },
+          {
+            "number": 7918,
+            "title": "feat(hub): show built-in skill directories in Settings",
+            "merged_at": "2026-11-27T15:50:00Z"
+          },
+          {
+            "number": 7916,
+            "title": "fix(agent): warn about skill collisions on first activation",
+            "merged_at": "2026-11-27T15:50:00Z"
+          },
+          {
+            "number": 7917,
+            "title": "Wait for the settled tablet Board divider before dragging it",
+            "merged_at": "2026-11-27T08:46:05Z"
+          },
+          {
+            "number": 7915,
+            "title": "Keep compact Sessions actions beside the unfolded Duo list",
+            "merged_at": "2026-11-27T08:31:08Z"
+          },
+          {
+            "number": 7914,
+            "title": "Keep the conversation still when Links and Notes returns",
+            "merged_at": "2026-11-27T08:23:15Z"
+          },
+          {
+            "number": 7909,
+            "title": "Keep navigation on the Duo edge throughout the workspace",
+            "merged_at": "2026-11-27T07:34:05Z"
+          },
+          {
+            "number": 7906,
+            "title": "Use round actions throughout Evener and keep a single Duo New button",
+            "merged_at": "2026-11-27T07:12:32Z"
+          },
+          {
+            "number": 7901,
+            "title": "Tuck Links and Notes away while reading a mobile conversation",
+            "merged_at": "2026-11-27T06:29:17Z"
+          },
+          {
+            "number": 7900,
+            "title": "Keep Duo Sessions actions in the rail and touch icon buttons round",
+            "merged_at": "2026-11-27T05:41:25Z"
+          },
+          {
+            "number": 7899,
+            "title": "Keep Duo conversation buttons on the same edge",
+            "merged_at": "2026-11-27T01:05:15Z"
+          },
+          {
+            "number": 7898,
+            "title": "Use the shared action symbols in the iPhone\u2019s on-device editor and Board",
+            "merged_at": "2026-11-26T22:13:24Z"
+          },
+          {
+            "number": 7895,
+            "title": "Center and unify web action symbols across desktop and mobile",
+            "merged_at": "2026-11-26T21:48:25Z"
+          },
+          {
+            "number": 7897,
+            "title": "fix(native): publish fixture provider readiness file atomically",
+            "merged_at": "2026-11-26T21:48:25Z"
+          },
+          {
+            "number": 7896,
+            "title": "test(appserver): wait for the subscription commit before the slow-consumer burst",
+            "merged_at": "2026-11-26T21:30:36Z"
+          },
+          {
+            "number": 7892,
+            "title": "Make Duo session actions ready during restore and present native New session",
+            "merged_at": "2026-11-26T20:51:34Z"
+          },
+          {
+            "number": 7893,
+            "title": "Fit the installed Duo workspace to its safe width and use its side rail",
+            "merged_at": "2026-11-26T19:18:04Z"
+          },
+          {
+            "number": 7894,
+            "title": "fix(web): back mobile Overview tab strip with glass surface",
+            "merged_at": "2026-11-26T18:34:54Z"
+          },
+          {
+            "number": 7891,
+            "title": "Use the shared glass UI in Apple browsers and align tablet actions",
+            "merged_at": "2026-11-26T18:34:54Z"
+          },
+          {
+            "number": 7889,
+            "title": "refactor(server): remove PrepareAppIdentity and migrate test callers",
+            "merged_at": "2026-11-26T17:41:37Z"
+          },
+          {
+            "number": 7886,
+            "title": "refactor(web-ui): remove unused WelcomePaneParams.note field",
+            "merged_at": "2026-11-26T17:36:59Z"
+          },
+          {
+            "number": 7888,
+            "title": "fix(web-ui): update editorial-preview credentials flow to Connect provider",
+            "merged_at": "2026-11-26T17:31:35Z"
+          },
+          {
+            "number": 7885,
+            "title": "refactor(plugins): move registryPath and marketplacesFile to helpers_test.go",
+            "merged_at": "2026-11-26T17:31:35Z"
+          },
+          {
+            "number": 7887,
+            "title": "docs(web-ui): remove stale references and dead sheet motion exemption",
+            "merged_at": "2026-11-26T17:30:34Z"
+          },
+          {
+            "number": 7884,
+            "title": "refactor(server): move appThreadReadSnapshotChecked to test helpers",
+            "merged_at": "2026-11-26T17:28:41Z"
+          },
+          {
+            "number": 7883,
+            "title": "fix(web): read layout viewport clientHeight for keyboard inset under Safari 27.3",
+            "merged_at": "2026-11-26T16:58:20Z"
+          },
+          {
+            "number": 7877,
+            "title": "Use the hub\u2019s mobile workspace on iPhone with Liquid Glass and adaptive Duo controls",
+            "merged_at": "2026-11-26T09:58:07Z"
+          },
+          {
+            "number": 7882,
+            "title": "perf(hub,launchcheck): cache launch-model validation on thread/start and parallelize launch-check --models",
+            "merged_at": "2026-11-26T08:53:45Z"
+          },
+          {
+            "number": 7881,
+            "title": "fix(agent,native): never truncate quiet communicate updates",
+            "merged_at": "2026-11-26T08:41:26Z"
+          },
+          {
+            "number": 7874,
+            "title": "fix(appwire-client,web): give thread/start a 3m RPC budget and report uncertain start failures honestly",
+            "merged_at": "2026-11-26T07:44:41Z"
+          },
+          {
+            "number": 7880,
+            "title": "refactor(web-ui): remove unreachable fullEditor and AddInstanceDialog",
+            "merged_at": "2026-11-26T07:39:35Z"
+          },
+          {
+            "number": 7879,
+            "title": "refactor(web-ui): remove unused WelcomeContent props and resolveRowKey jobId",
+            "merged_at": "2026-11-26T07:39:36Z"
+          },
+          {
+            "number": 7878,
+            "title": "refactor(web-ui): delete five unused shell and store helper functions",
+            "merged_at": "2026-11-26T07:37:00Z"
+          },
+          {
+            "number": 7876,
+            "title": "refactor(web): delete unused DetailsPanel and TasksPanel Sheet wrappers",
+            "merged_at": "2026-11-26T07:33:55Z"
+          },
+          {
+            "number": 7872,
+            "title": "refactor(apptranscript): remove test-only wrappers and move test helpers",
+            "merged_at": "2026-11-26T07:26:48Z"
+          },
+          {
+            "number": 7875,
+            "title": "refactor(web-ui): remove unused Sheet.expandable capability",
+            "merged_at": "2026-11-26T07:21:19Z"
+          },
+          {
+            "number": 7873,
+            "title": "refactor(server): remove SetAppIdentity and migrate test callers",
+            "merged_at": "2026-11-26T07:13:16Z"
+          },
+          {
+            "number": 7870,
+            "title": "refactor(server): move test-only helpers to tests and remove Bridge/BridgeWithObserver",
+            "merged_at": "2026-11-26T07:12:59Z"
+          },
+          {
+            "number": 7871,
+            "title": "refactor(plugins): move test-only path helpers to helpers_test.go",
+            "merged_at": "2026-11-26T07:11:44Z"
+          },
+          {
+            "number": 7869,
+            "title": "fix(registry,web): keep Copilot listing protocol on configured head and clarify access review UI",
+            "merged_at": "2026-11-26T07:06:52Z"
+          },
+          {
+            "number": 7868,
+            "title": "refactor(jobstore): remove dead EventJobMessageSent, Target, and Action",
+            "merged_at": "2026-11-26T06:58:45Z"
+          },
+          {
+            "number": 7865,
+            "title": "refactor(appserver): move test-only subscription and websocket helpers to *_test.go",
+            "merged_at": "2026-11-26T06:50:35Z"
+          },
+          {
+            "number": 7851,
+            "title": "refactor(hostops): remove MirrorBoundaries and MirrorHostState",
+            "merged_at": "2026-11-26T06:45:30Z"
+          },
+          {
+            "number": 7864,
+            "title": "fix(appserver): wire disconnect error into WebSocketTrace.ConnectionClosed",
+            "merged_at": "2026-11-26T06:29:29Z"
+          },
+          {
+            "number": 7863,
+            "title": "fix(web): reflow wide markdown tables into list cards on narrow containers and size desktop tables to content",
+            "merged_at": "2026-11-26T06:29:29Z"
+          },
+          {
+            "number": 7862,
+            "title": "refactor(appserver): remove unused ServerConfig.AdapterNativeInitialize flag",
+            "merged_at": "2026-11-26T06:27:19Z"
+          },
+          {
+            "number": 7861,
+            "title": "refactor(identifier): remove unused AbbreviateJobID and ProjectID",
+            "merged_at": "2026-11-26T06:17:54Z"
+          },
+          {
+            "number": 7858,
+            "title": "refactor(sshconn): remove unused HandshakeIfAttached and DetachHost",
+            "merged_at": "2026-11-26T05:58:59Z"
+          },
+          {
+            "number": 7857,
+            "title": "fix(web-ui): clamp mobile top-bar overscroll and avoid scrollTo on gesture cancel",
+            "merged_at": "2026-11-26T05:58:59Z"
+          },
+          {
+            "number": 7854,
+            "title": "refactor(hub): unify navigation projection context and catalog signatures",
+            "merged_at": "2026-11-26T05:58:59Z"
+          },
+          {
+            "number": 7860,
+            "title": "refactor(serve): delete dead newServeLLMClient/serveAttachAPILogger and move runServe to tests",
+            "merged_at": "2026-11-26T05:57:37Z"
+          },
+          {
+            "number": 7855,
+            "title": "refactor(hostops): remove ArmCompensation and PurgeCompensated writers",
+            "merged_at": "2026-11-26T05:55:12Z"
+          },
+          {
+            "number": 7859,
+            "title": "refactor(hubcore): unify RemoteThreadCache.Store and drop SourceGenerations",
+            "merged_at": "2026-11-26T05:50:32Z"
+          },
+          {
+            "number": 7856,
+            "title": "refactor(hubcore): unify PersistForceStop and PersistForceStopWithOwner",
+            "merged_at": "2026-11-26T05:36:17Z"
+          },
+          {
+            "number": 7853,
+            "title": "refactor(hub): unify hubInstancesController Create/Edit signatures",
+            "merged_at": "2026-11-26T05:26:19Z"
+          },
+          {
+            "number": 7852,
+            "title": "refactor(hubcore): collapse BuildTree* ladder into BuildTree and BuildTreeAt",
+            "merged_at": "2026-11-26T05:21:35Z"
+          },
+          {
+            "number": 7849,
+            "title": "refactor(hostops): unify Store.Create and delete NewRecord",
+            "merged_at": "2026-11-26T05:10:30Z"
+          },
+          {
+            "number": 7848,
+            "title": "refactor(hostops): unify Open and OpenWithRetention into Open(path, policy)",
+            "merged_at": "2026-11-26T05:10:30Z"
+          },
+          {
+            "number": 7850,
+            "title": "feat(hub): automatically reconnect previously attached remote hubs on startup",
+            "merged_at": "2026-11-26T05:07:45Z"
+          },
+          {
+            "number": 7846,
+            "title": "refactor(tool): unify truncateChars and truncateLines helpers",
+            "merged_at": "2026-11-26T04:35:09Z"
+          },
+          {
+            "number": 7845,
+            "title": "refactor(jobstore): remove dead WatchSendState.Message field",
+            "merged_at": "2026-11-26T03:53:54Z"
+          },
+          {
+            "number": 7844,
+            "title": "refactor(tool): remove dead toolMiddleware and Registry.Use",
+            "merged_at": "2026-11-26T03:51:27Z"
+          },
+          {
+            "number": 7827,
+            "title": "fix(web): clean sidebar counts, top-aligned desktop timestamps, leading unread dots, no header pill",
+            "merged_at": "2026-11-26T03:43:04Z"
+          },
+          {
+            "number": 7843,
+            "title": "refactor(tool): unify Registry.Restrict and delete duplicate Unregister",
+            "merged_at": "2026-11-26T03:38:19Z"
+          },
+          {
+            "number": 7842,
+            "title": "refactor(sandbox): unify ClassifyWorkspace and ClassifyWorkspaceWithCeilings",
+            "merged_at": "2026-11-26T03:20:22Z"
+          },
+          {
+            "number": 7839,
+            "title": "refactor(execenv): remove ReadFileAndBytesCtx wrapper",
+            "merged_at": "2026-11-26T03:02:10Z"
+          },
+          {
+            "number": 7841,
+            "title": "refactor(tool): unify ApplyPatch and ApplyPatchCtx",
+            "merged_at": "2026-11-26T03:00:24Z"
+          },
+          {
+            "number": 7840,
+            "title": "refactor(sandbox): unify ApplyEnvFloor and ApplyEnvFloorInDir",
+            "merged_at": "2026-11-26T02:48:38Z"
+          },
+          {
+            "number": 7838,
+            "title": "refactor(agent): unify RetirementController.Retarget and RetargetStamped",
+            "merged_at": "2026-11-26T02:41:11Z"
+          },
+          {
+            "number": 7837,
+            "title": "fix(web): stop mobile bottom-scroll jumping from pill clearance and top-bar reflow",
+            "merged_at": "2026-11-26T02:19:43Z"
+          },
+          {
+            "number": 7836,
+            "title": "refactor(transcript): remove Append, AppendDurable, AppendSynced, and AppendBatch wrappers",
+            "merged_at": "2026-11-26T02:02:38Z"
+          },
+          {
+            "number": 7831,
+            "title": "refactor(agent): unify Session.SetModel and Session.SetModelOn",
+            "merged_at": "2026-11-26T01:54:32Z"
+          },
+          {
+            "number": 7835,
+            "title": "refactor(task): unify TaskStore.Update and UpdateWithSnapshot",
+            "merged_at": "2026-11-26T01:46:41Z"
+          },
+          {
+            "number": 7834,
+            "title": "refactor(task): remove unused TaskInput.Insert field",
+            "merged_at": "2026-11-26T01:44:21Z"
+          },
+          {
+            "number": 7833,
+            "title": "refactor(agent): unify LoadSessionJobOutputPage and LoadSessionJobGet fence parameter",
+            "merged_at": "2026-11-26T01:43:20Z"
+          },
+          {
+            "number": 7830,
+            "title": "refactor(sandbox): move FakeProber and contract harness to sandboxtest",
+            "merged_at": "2026-11-26T01:40:13Z"
+          },
+          {
+            "number": 7829,
+            "title": "refactor(agent): move writeTranscript and writeTranscriptDurable wrappers to tests",
+            "merged_at": "2026-11-26T01:16:09Z"
+          },
+          {
+            "number": 7826,
+            "title": "refactor(agent): move evalCollector to tests and remove dead eval probes",
+            "merged_at": "2026-11-26T00:24:00Z"
+          },
+          {
+            "number": 7825,
+            "title": "refactor(agent): move test-only delegateCompletionSnapshot struct to tests",
+            "merged_at": "2026-11-26T00:22:36Z"
+          },
+          {
+            "number": 7824,
+            "title": "refactor(agent): remove unused PermissionDeniedError and ErrPermissionDenied",
+            "merged_at": "2026-11-26T00:12:05Z"
+          },
+          {
+            "number": 7823,
+            "title": "fix(web): draw one disclosure chevron on each mobile spawn row",
+            "merged_at": "2026-11-26T00:00:44Z"
+          },
+          {
+            "number": 7817,
+            "title": "feat(web): add 6-tab Overview Links view, calm pill-free About, and inline Goal editor",
+            "merged_at": "2026-11-25T23:59:17Z"
+          },
+          {
+            "number": 7822,
+            "title": "refactor(execenv): fold GrepSkipping into Grep and migrate tests",
+            "merged_at": "2026-11-25T23:50:31Z"
+          },
+          {
+            "number": 7821,
+            "title": "refactor(execenv): remove redundant EditFileWithCtx wrapper",
+            "merged_at": "2026-11-25T23:36:33Z"
+          },
+          {
+            "number": 7820,
+            "title": "refactor(agent): remove dead input queue persistence in saveQueues/loadQueues",
+            "merged_at": "2026-11-25T23:18:47Z"
+          },
+          {
+            "number": 7819,
+            "title": "refactor(agent): remove trySteer and move trySteerWithImages to tests",
+            "merged_at": "2026-11-25T23:08:52Z"
+          },
+          {
+            "number": 7811,
+            "title": "feat(hub,web,native): inspect, repair base, and remove isolated broken providers in Settings",
+            "merged_at": "2026-11-25T22:56:49Z"
+          },
+          {
+            "number": 7818,
+            "title": "refactor(agent): remove dead boundedStructuredResult and runningJob structured fields",
+            "merged_at": "2026-11-25T22:52:08Z"
+          },
+          {
+            "number": 7816,
+            "title": "refactor(tool): simplify DefDelegate to 0 args and drop DefDelegateWithSandbox",
+            "merged_at": "2026-11-25T22:37:24Z"
+          },
+          {
+            "number": 7815,
+            "title": "refactor(agent): remove test-only RestoreSessionConfig.resumeHistory",
+            "merged_at": "2026-11-25T22:37:24Z"
+          },
+          {
+            "number": 7814,
+            "title": "refactor(agent): remove dead activeRestoreSideEffects machinery",
+            "merged_at": "2026-11-25T22:08:10Z"
+          },
+          {
+            "number": 7813,
+            "title": "refactor(agent): remove superseded OnRestoredTranscript callback",
+            "merged_at": "2026-11-25T22:02:21Z"
+          },
+          {
+            "number": 7810,
+            "title": "refactor(agent,jobstore): remove unused watchSendArgs Message and IncludeExcerpt fields",
+            "merged_at": "2026-11-25T21:49:15Z"
+          },
+          {
+            "number": 7806,
+            "title": "test(web): trim redundant composer CSS-regex and negative tests",
+            "merged_at": "2026-11-25T21:49:15Z"
+          },
+          {
+            "number": 7812,
+            "title": "refactor(agent): remove unused delegateTerminalRunInputs.warnings field",
+            "merged_at": "2026-11-25T21:46:46Z"
+          },
+          {
+            "number": 7809,
+            "title": "refactor(agent): remove unused replayScope.DropThinking field",
+            "merged_at": "2026-11-25T21:31:59Z"
+          },
+          {
+            "number": 7804,
+            "title": "feat(web): show circular context meter inside composer model pill",
+            "merged_at": "2026-11-25T21:18:36Z"
+          },
+          {
+            "number": 7805,
+            "title": "feat(hub,agent): support model and modelProvider override on thread/fork",
+            "merged_at": "2026-11-25T21:11:41Z"
+          },
+          {
+            "number": 7807,
+            "title": "refactor(agent): remove dead clear-by-key watch path",
+            "merged_at": "2026-11-25T21:05:49Z"
+          },
+          {
+            "number": 7802,
+            "title": "fix(cli): skip isolated broken providers in stray-credential warnings",
+            "merged_at": "2026-11-25T21:05:49Z"
+          },
+          {
+            "number": 7803,
+            "title": "refactor(appwire): remove superseded HostUpdateResponse and HostRemoveResponse",
+            "merged_at": "2026-11-25T20:56:41Z"
+          },
+          {
+            "number": 7801,
+            "title": "fix(appwire,agent): remove unimplemented sortKey and sortDirection from ThreadListParams",
+            "merged_at": "2026-11-25T20:29:26Z"
+          },
+          {
+            "number": 7799,
+            "title": "refactor(hubcore): remove PastIndex.SetOnChange and contentFingerprint",
+            "merged_at": "2026-11-25T20:02:47Z"
+          },
+          {
+            "number": 7800,
+            "title": "refactor(hostreg): remove dormant upstream and cycle-detection machinery",
+            "merged_at": "2026-11-25T19:51:34Z"
+          },
+          {
+            "number": 7795,
+            "title": "fix(web): remove composer borders and fix folded desktop composer layout",
+            "merged_at": "2026-11-25T19:51:34Z"
+          },
+          {
+            "number": 7798,
+            "title": "refactor(contextmgr): remove unused CompactionMeta.ActivatedSkills field",
+            "merged_at": "2026-11-25T19:38:16Z"
+          },
+          {
+            "number": 7797,
+            "title": "refactor(agent): remove dead WaitIgnoredReason producer field",
+            "merged_at": "2026-11-25T19:38:16Z"
+          },
+          {
+            "number": 7796,
+            "title": "refactor(server): remove unused InputMessage.Images field",
+            "merged_at": "2026-11-25T19:32:49Z"
+          },
+          {
+            "number": 7794,
+            "title": "refactor(hub): remove unused Config.Providers and ProviderConfig",
+            "merged_at": "2026-11-25T19:27:37Z"
+          },
+          {
+            "number": 7793,
+            "title": "fix(web): hold pruned warm-reopen notices while preserving turn shells",
+            "merged_at": "2026-11-25T19:22:15Z"
+          },
+          {
+            "number": 7787,
+            "title": "feat(web): make desktop Overview resizable and stack underline tab headings",
+            "merged_at": "2026-11-25T19:18:36Z"
+          },
+          {
+            "number": 7785,
+            "title": "fix(web-ui): keep popout composers in flow above edge footer and pin mobile top bar over open notes",
+            "merged_at": "2026-11-25T19:18:36Z"
+          },
+          {
+            "number": 7792,
+            "title": "test(web): guard transcript follower prepend and obsolete reader replacement",
+            "merged_at": "2026-11-25T19:18:18Z"
+          },
+          {
+            "number": 7786,
+            "title": "fix(web): cancel held reflow when an upward wheel reaches top before handler",
+            "merged_at": "2026-11-25T19:18:18Z"
+          },
+          {
+            "number": 7789,
+            "title": "fix(registry,hub,web): align launch exclusion cache, isolate broken user providers, and show registry IDs in Settings",
+            "merged_at": "2026-11-25T18:51:20Z"
+          },
+          {
+            "number": 7784,
+            "title": "feat(web): add inline Sessions board search on phone and tablet",
+            "merged_at": "2026-11-25T17:26:10Z"
+          },
+          {
+            "number": 7779,
+            "title": "feat(web-ui): define pane slide rules and animate desktop Sessions rail",
+            "merged_at": "2026-11-25T17:26:10Z"
+          },
+          {
+            "number": 7776,
+            "title": "feat(web): mobile wrap-up polish (top bar notes restore, 120Hz upward scroll, tablet board slide)",
+            "merged_at": "2026-11-25T17:26:10Z"
+          },
+          {
+            "number": 7780,
+            "title": "feat(web): align all transcript rows on one desktop icon rail (Option A)",
+            "merged_at": "2026-11-25T08:51:15Z"
+          },
+          {
+            "number": 7771,
+            "title": "feat(web): float the phone composer with reading clearance, ladder radii, and viewport-anchored Verbosity",
+            "merged_at": "2026-11-25T08:43:38Z"
+          },
+          {
+            "number": 7774,
+            "title": "feat(hub): redesign Settings -> Hub updates and resident daemons",
+            "merged_at": "2026-11-25T08:24:08Z"
+          },
+          {
+            "number": 7778,
+            "title": "fix(web): paint CommandPalette in front of Sessions drawer and modals (#7763)",
+            "merged_at": "2026-11-25T08:18:53Z"
+          },
+          {
+            "number": 7775,
+            "title": "fix(hub): reject hub peers in LocalDaemonSource and fix doc worktree port-reuse hang",
+            "merged_at": "2026-11-25T08:18:53Z"
+          },
+          {
+            "number": 7777,
+            "title": "fix(hub): preserve confirmed daemon routes across concurrent unconfirmed refreshes (#7762)",
+            "merged_at": "2026-11-25T08:16:07Z"
+          },
+          {
+            "number": 7767,
+            "title": "feat(web): bottom-right floating + New session action and archive auto-load on scroll",
+            "merged_at": "2026-11-25T08:10:59Z"
+          },
+          {
+            "number": 7592,
+            "title": "feat(provider): add GitHub Copilot subscriptions",
+            "merged_at": "2026-11-25T07:59:00Z"
+          },
+          {
+            "number": 7768,
+            "title": "feat(web): float the mobile top bar over scrolling transcripts",
+            "merged_at": "2026-11-25T07:28:59Z"
+          },
+          {
+            "number": 7766,
+            "title": "feat(web): add flat three-line Sessions rows and per-layout list style",
+            "merged_at": "2026-11-25T07:28:59Z"
+          },
+          {
+            "number": 7769,
+            "title": "feat(web): rest the mobile whiteboard as one quiet line above the transcript",
+            "merged_at": "2026-11-25T07:27:44Z"
+          },
+          {
+            "number": 7760,
+            "title": "fix(web): preserve FocusScope opener when child autoFocuses (#7688)",
+            "merged_at": "2026-11-25T06:03:32Z"
+          },
+          {
+            "number": 7765,
+            "title": "feat(web): tighten New session copy, layout, and quiet setting rows",
+            "merged_at": "2026-11-25T05:54:50Z"
+          },
+          {
+            "number": 7764,
+            "title": "fix(agent): restore notes tools on persistent resume of one-shot default delegates (#7621)",
+            "merged_at": "2026-11-25T05:54:50Z"
+          },
+          {
+            "number": 7746,
+            "title": "feat(plugins): bundle evener-feedback plugin and reporting-feedback skill",
+            "merged_at": "2026-11-25T05:54:50Z"
+          },
+          {
+            "number": 7761,
+            "title": "fix(web): keep CodeBlock Copy reachable while scrolling long job commands (#7567)",
+            "merged_at": "2026-11-25T05:54:14Z"
+          },
+          {
+            "number": 7752,
+            "title": "feat(web): unify mobile and desktop Overview tabs and pair Find in session header",
+            "merged_at": "2026-11-25T05:54:14Z"
+          },
+          {
+            "number": 7759,
+            "title": "fix(web): show Needs You badge on collapsed tablet Board toggle (#7715)",
+            "merged_at": "2026-11-25T05:33:00Z"
+          },
+          {
+            "number": 7758,
+            "title": "fix(transcriptindex): attach communicate echo to visible prose (#7624)",
+            "merged_at": "2026-11-25T05:30:24Z"
+          },
+          {
+            "number": 7757,
+            "title": "fix(hub): validate fast/cheap model provider credentials during launch preflight",
+            "merged_at": "2026-11-25T05:27:58Z"
+          },
+          {
+            "number": 7756,
+            "title": "fix(appsource): map post-send keyed StartThread transport failures via remoteHubMutationCallError",
+            "merged_at": "2026-11-25T05:27:35Z"
+          },
+          {
+            "number": 7755,
+            "title": "fix(agent): separate QuietCommentary text runs across tool calls (#7625)",
+            "merged_at": "2026-11-25T05:27:35Z"
+          },
+          {
+            "number": 7754,
+            "title": "fix(web): replace without pushing when picking from the tablet board (#7734)",
+            "merged_at": "2026-11-25T05:22:07Z"
+          },
+          {
+            "number": 7753,
+            "title": "fix(navigation): retry repeat same-revision invalidations after failed reads",
+            "merged_at": "2026-11-25T05:21:00Z"
+          },
+          {
+            "number": 7749,
+            "title": "fix(web): keep spawn directory trigger stable while provider check settles",
+            "merged_at": "2026-11-25T05:19:13Z"
+          },
+          {
+            "number": 7748,
+            "title": "fix(agent): exclude active-turn-presented finalizing shells from drain count",
+            "merged_at": "2026-11-25T05:19:13Z"
+          },
+          {
+            "number": 7747,
+            "title": "test(web): consolidate ask_user test fixtures (#7601)",
+            "merged_at": "2026-11-25T05:18:37Z"
+          },
+          {
+            "number": 7751,
+            "title": "docs(web): record the final reuse decisions, ledger, and 36 open findings",
+            "merged_at": "2026-11-25T04:57:32Z"
+          },
+          {
+            "number": 7750,
+            "title": "refactor(web): finish web-UI reuse leftovers",
+            "merged_at": "2026-11-25T04:49:34Z"
+          },
+          {
+            "number": 7733,
+            "title": "refactor(web): share the responsive modal and overlay close helpers (W2-F04, F07, F12, F13)",
+            "merged_at": "2026-11-25T04:20:41Z"
+          },
+          {
+            "number": 7735,
+            "title": "web: sweep the remaining component-reuse Lows",
+            "merged_at": "2026-11-25T04:15:11Z"
+          },
+          {
+            "number": 7738,
+            "title": "refactor(settings): give MobileSection its own layout module (G1-F08)",
+            "merged_at": "2026-11-25T04:01:31Z"
+          },
+          {
+            "number": 7745,
+            "title": "refactor(web): share the directory listing state machine (W3-F05)",
+            "merged_at": "2026-11-25T03:54:52Z"
+          },
+          {
+            "number": 7742,
+            "title": "refactor(web): share the entity card shell and JSON code block (P1-F06, F08, F09)",
+            "merged_at": "2026-11-25T03:53:02Z"
+          },
+          {
+            "number": 7737,
+            "title": "refactor(web): share the code-point clip helper (P1-F10)",
+            "merged_at": "2026-11-25T03:53:02Z"
+          },
+          {
+            "number": 7744,
+            "title": "refactor(rail): build the four rail row kinds on one shell (S1-F02)",
+            "merged_at": "2026-11-25T03:51:32Z"
+          },
+          {
+            "number": 7743,
+            "title": "refactor(rail): share the pin section name form (S1-F06)",
+            "merged_at": "2026-11-25T03:51:32Z"
+          },
+          {
+            "number": 7741,
+            "title": "refactor(web): share the conversation deleted and unavailable faces (P8-F05)",
+            "merged_at": "2026-11-25T03:44:27Z"
+          },
+          {
+            "number": 7739,
+            "title": "refactor(transcript): render job_list rows with ListRow (P3-F10)",
+            "merged_at": "2026-11-25T03:44:27Z"
+          },
+          {
+            "number": 7717,
+            "title": "refactor(web): share the row reset, hover wash and press (S3-F07)",
+            "merged_at": "2026-11-25T03:44:26Z"
+          },
+          {
+            "number": 7740,
+            "title": "refactor(web): import transcript widget pieces from the barrel (P2-F08)",
+            "merged_at": "2026-11-25T03:44:02Z"
+          },
+          {
+            "number": 7732,
+            "title": "refactor(web): compose the truncation recipe in four remaining file groups (Y1-F01 partial)",
+            "merged_at": "2026-11-25T03:43:00Z"
+          },
+          {
+            "number": 7736,
+            "title": "docs(settings): record why the repository section keeps its own gate (G1-F02)",
+            "merged_at": "2026-11-25T03:28:37Z"
+          },
+          {
+            "number": 7730,
+            "title": "refactor(settings): share the PathField paths wiring (G3-F06)",
+            "merged_at": "2026-11-25T03:28:37Z"
+          },
+          {
+            "number": 7729,
+            "title": "refactor(settings): share the marketplace load-failure notice (G3-F07)",
+            "merged_at": "2026-11-25T03:28:37Z"
+          },
+          {
+            "number": 7707,
+            "title": "Keep the tablet Sessions board beside the conversation",
+            "merged_at": "2026-11-25T03:03:58Z"
+          },
+          {
+            "number": 7728,
+            "title": "refactor(web): share the hidden image input (I1-F06, P5-F03)",
+            "merged_at": "2026-11-25T02:59:31Z"
+          },
+          {
+            "number": 7727,
+            "title": "refactor(web): move Menu onto the shared roving navigation (W1-F02)",
+            "merged_at": "2026-11-25T02:53:39Z"
+          },
+          {
+            "number": 7726,
+            "title": "refactor(web): add Chip removeLabel and accent tone, migrate the palette pill (S3-F03)",
+            "merged_at": "2026-11-25T02:53:39Z"
+          },
+          {
+            "number": 7716,
+            "title": "web-ui: PickerTrigger slot box, one task-row time, barrel hook export, difftable gallery-only",
+            "merged_at": "2026-11-25T02:27:49Z"
+          },
+          {
+            "number": 7723,
+            "title": "feat(web): render markdown in user messages",
+            "merged_at": "2026-11-25T02:26:00Z"
+          },
+          {
+            "number": 7701,
+            "title": "Keep the phone composer quiet and session inspection together",
+            "merged_at": "2026-11-25T02:20:26Z"
+          },
+          {
+            "number": 7720,
+            "title": "Show older transcript loading only during an actual read",
+            "merged_at": "2026-11-25T02:14:36Z"
+          },
+          {
+            "number": 7718,
+            "title": "refactor(web): share the image thumbnail and lightbox (P4-F03)",
+            "merged_at": "2026-11-25T02:14:36Z"
+          },
+          {
+            "number": 7711,
+            "title": "Fix historical warning placement outside the loaded transcript window",
+            "merged_at": "2026-11-25T01:31:47Z"
+          },
+          {
+            "number": 7713,
+            "title": "refactor(dev): reuse the production plugin vocabulary in the mockup (D1-F08)",
+            "merged_at": "2026-11-25T00:31:27Z"
+          },
+          {
+            "number": 7710,
+            "title": "refactor(dev): migrate the remaining surface gallery sections (D1-F01)",
+            "merged_at": "2026-11-25T00:31:27Z"
+          },
+          {
+            "number": 7712,
+            "title": "feat(web,mobile-native,hub): retry-safe idempotent thread/start with per-source capability",
+            "merged_at": "2026-11-25T00:02:24Z"
+          },
+          {
+            "number": 7705,
+            "title": "Keep compact transcripts paging after a height-free older page",
+            "merged_at": "2026-11-24T22:38:23Z"
+          },
+          {
+            "number": 7687,
+            "title": "feat(hub,appwire): lightweight idempotent thread/start with CreationStore",
+            "merged_at": "2026-11-24T21:51:28Z"
+          },
+          {
+            "number": 7704,
+            "title": "Share the lighter transcript treatment on phone and desktop",
+            "merged_at": "2026-11-24T21:44:37Z"
+          },
+          {
+            "number": 7702,
+            "title": "fix(hub): unarchive a project when a new session launches in it",
+            "merged_at": "2026-11-24T21:10:03Z"
+          },
+          {
+            "number": 7686,
+            "title": "Make session rows easier to scan on phones and tablets",
+            "merged_at": "2026-11-24T20:04:22Z"
+          },
+          {
+            "number": 7685,
+            "title": "fix(hub): accept sparse transcriptindex item positions in remote paging",
+            "merged_at": "2026-11-24T19:35:47Z"
+          },
+          {
+            "number": 7677,
+            "title": "feat(web): add interactive @file fuzzy mention picker to session and spawn composers",
+            "merged_at": "2026-11-24T19:25:06Z"
+          },
+          {
+            "number": 7678,
+            "title": "fix(web): wait for first-match activation in model catalog test",
+            "merged_at": "2026-11-24T08:34:20Z"
+          },
+          {
+            "number": 7673,
+            "title": "refactor(settings): align the pairing action with the controls row (G3-F09)",
+            "merged_at": "2026-11-24T07:21:45Z"
+          },
+          {
+            "number": 7672,
+            "title": "refactor(settings): share the marketplace source field group (G3-F04)",
+            "merged_at": "2026-11-24T07:21:45Z"
+          },
+          {
+            "number": 7671,
+            "title": "refactor(web): draw the path field's folder and file glyphs with ToolIcon (W3-F12)",
+            "merged_at": "2026-11-24T06:51:53Z"
+          },
+          {
+            "number": 7670,
+            "title": "refactor(web): render the diagram viewer through Dialog's large size (W3-F11)",
+            "merged_at": "2026-11-24T06:51:53Z"
+          },
+          {
+            "number": 7669,
+            "title": "refactor(settings): render the credential JSON field through Textarea (G2-F05)",
+            "merged_at": "2026-11-24T06:51:53Z"
+          },
+          {
+            "number": 7668,
+            "title": "refactor(web): render the list placeholders through EmptyState and Loader (W3-F10)",
+            "merged_at": "2026-11-24T08:58:34Z"
+          },
+          {
+            "number": 7667,
+            "title": "refactor(web): render the field errors through InlineNotice's danger tone (W3-F09)",
+            "merged_at": "2026-11-24T08:34:20Z"
+          },
+          {
+            "number": 7666,
+            "title": "refactor(settings): share the column-stack recipes (G1-F07, G3-F03)",
+            "merged_at": "2026-11-24T09:18:39Z"
+          },
+          {
+            "number": 7665,
+            "title": "refactor(web): draw the chooser's navigation glyphs with Chevron and Disclosure (W3-F08)",
+            "merged_at": "2026-11-24T07:45:06Z"
+          },
+          {
+            "number": 7664,
+            "title": "refactor(web): render the picker's rows through ListRow's plain variant (W3-F07)",
+            "merged_at": "2026-11-24T08:08:06Z"
+          },
+          {
+            "number": 7663,
+            "title": "refactor(settings): share the quiet status line (G1-F05)",
+            "merged_at": "2026-11-24T08:34:20Z"
+          },
+          {
+            "number": 7661,
+            "title": "refactor(web): share shell recipes and settle shell chrome (slice 2 lows)",
+            "merged_at": "2026-11-24T06:51:53Z"
+          },
+          {
+            "number": 7660,
+            "title": "refactor(web): share the tone-family token triple (W2-F09)",
+            "merged_at": "2026-11-24T07:30:03Z"
+          },
+          {
+            "number": 7659,
+            "title": "refactor(settings): share the section heading recipe (G1-F04)",
+            "merged_at": "2026-11-24T08:08:06Z"
+          },
+          {
+            "number": 7658,
+            "title": "refactor(transcript): render compact_context raw arguments through MCPToolArguments (P3-F06)",
+            "merged_at": "2026-11-24T06:33:12Z"
+          },
+          {
+            "number": 7657,
+            "title": "refactor(web): render the dialog close control as the shared IconButton (W2-F05)",
+            "merged_at": "2026-11-24T07:30:03Z"
+          },
+          {
+            "number": 7656,
+            "title": "fix(sandbox): render the escalation failure through InlineNotice (P3-F07)",
+            "merged_at": "2026-11-24T07:31:32Z"
+          },
+          {
+            "number": 7655,
+            "title": "refactor(dev): use Button for the model catalog reopen (D1-F09)",
+            "merged_at": "2026-11-24T06:33:12Z"
+          },
+          {
+            "number": 7654,
+            "title": "fix(transcript): render empty and unavailable tool states through shared widgets (P3-F02)",
+            "merged_at": "2026-11-24T06:22:40Z"
+          },
+          {
+            "number": 7653,
+            "title": "refactor(dev): share the surface thread fixture (D1-F07)",
+            "merged_at": "2026-11-24T07:21:45Z"
+          },
+          {
+            "number": 7652,
+            "title": "refactor(dev): compose the gallery row label recipe (D1-F05)",
+            "merged_at": "2026-11-24T07:28:06Z"
+          },
+          {
+            "number": 7651,
+            "title": "refactor(dev): share the gallery demo frame recipe (D1-F04)",
+            "merged_at": "2026-11-24T07:21:45Z"
+          },
+          {
+            "number": 7650,
+            "title": "refactor(web): share the fold-header recipe and one chevron cue (W1-F09)",
+            "merged_at": "2026-11-24T05:40:59Z"
+          },
+          {
+            "number": 7649,
+            "title": "refactor(web): share the left-rail body recipe (P2-F05)",
+            "merged_at": "2026-11-24T05:40:59Z"
+          },
+          {
+            "number": 7648,
+            "title": "refactor(dev): share the harness mount scaffold (D1-F03)",
+            "merged_at": "2026-11-24T07:21:45Z"
+          },
+          {
+            "number": 7647,
+            "title": "refactor(web): render watch rows with ListRow (S2-F03)",
+            "merged_at": "2026-11-24T06:03:33Z"
+          },
+          {
+            "number": 7646,
+            "title": "refactor(web): render transcript detail notices through InlineNotice (P1-F05)",
+            "merged_at": "2026-11-24T05:22:31Z"
+          },
+          {
+            "number": 7645,
+            "title": "refactor(web): reuse ConfirmDialog and InlineNotice in the session menu and palette (S3-F04, S3-F05)",
+            "merged_at": "2026-11-24T06:52:12Z"
+          },
+          {
+            "number": 7644,
+            "title": "refactor(dev): share the gallery section discovery (D1-F02)",
+            "merged_at": "2026-11-24T05:33:17Z"
+          },
+          {
+            "number": 7643,
+            "title": "refactor(web): share the force-stop recovery sequence (P8-F04)",
+            "merged_at": "2026-11-24T05:33:17Z"
+          },
+          {
+            "number": 7642,
+            "title": "refactor(web): share the eyebrow type recipe (W1-F08, Y1-F04)",
+            "merged_at": "2026-11-24T05:31:27Z"
+          },
+          {
+            "number": 7641,
+            "title": "refactor(web): share the slash listbox engine and prompt-card recipes (P5-F06, P5-F04)",
+            "merged_at": "2026-11-24T06:33:12Z"
+          },
+          {
+            "number": 7640,
+            "title": "refactor(web): render KeyHint's hidden words through VisuallyHidden (W1-F07, Y1-F02)",
+            "merged_at": "2026-11-24T05:31:27Z"
+          },
+          {
+            "number": 7639,
+            "title": "refactor(web): share the phone tap floor recipe (W1-F03, W1-F10)",
+            "merged_at": "2026-11-24T08:08:06Z"
+          },
+          {
+            "number": 7638,
+            "title": "refactor(web): sweep low-severity rail and ask dock reuse findings (slice 1)",
+            "merged_at": "2026-11-24T05:31:27Z"
+          },
+          {
+            "number": 7637,
+            "title": "refactor(web): gate the remaining settings sections with SectionGate (G1-F02)",
+            "merged_at": "2026-11-24T05:53:06Z"
+          },
+          {
+            "number": 7636,
+            "title": "refactor(web): share the tool-row disclosure reset and overlay (P1-F02)",
+            "merged_at": "2026-11-24T05:52:49Z"
+          },
+          {
+            "number": 7635,
+            "title": "refactor(web): reuse the truncation recipe and InlineNotice in the doc and plugin panes (M1-F03, M1-F02)",
+            "merged_at": "2026-11-24T06:03:33Z"
+          },
+          {
+            "number": 7634,
+            "title": "fix(web): share the centered reading-measure column (P4-F04, P8-F01)",
+            "merged_at": "2026-11-24T08:55:06Z"
+          },
+          {
+            "number": 7632,
+            "title": "refactor(web): share the picker panel recipe (W3-F03)",
+            "merged_at": "2026-11-24T07:45:06Z"
+          },
+          {
+            "number": 7674,
+            "title": "feat(web): downscale composer images with EXIF orientation and JPEG/PNG selection",
+            "merged_at": "2026-11-24T08:55:06Z"
+          },
+          {
+            "number": 7675,
+            "title": "feat(web): add swipe-down dismissal and touch-only grab pill to bottom Sheet",
+            "merged_at": "2026-11-24T08:42:48Z"
+          },
+          {
+            "number": 7586,
+            "title": "perf(agent): move bulky operational manuals into capability-gated bundled skills and tighten tool schemas (-53.5% Turn 1 bytes)",
+            "merged_at": "2026-11-24T08:11:44Z"
+          },
+          {
+            "number": 7676,
+            "title": "fix(web): gate mount autofocus on fine hover pointer capability",
+            "merged_at": "2026-11-24T08:05:05Z"
+          },
+          {
+            "number": 7504,
+            "title": "perf(agent): add direct-execution and stop-when-done efficiency guidance",
+            "merged_at": "2026-11-24T07:45:05Z"
+          },
+          {
+            "number": 7662,
+            "title": "fix(agent): show valid job_watch call shape in one-shot shell reminder",
+            "merged_at": "2026-11-24T07:42:23Z"
+          },
+          {
+            "number": 7505,
+            "title": "feat(agent): omit one-shot ceremony tools and manual scratch cleanup under TurnEndsProcess",
+            "merged_at": "2026-11-24T07:10:14Z"
+          },
+          {
+            "number": 7509,
+            "title": "docs(research): add 5-gate efficiency evaluation rubric and fresh-eyes R2/R3 audit",
+            "merged_at": "2026-11-24T06:57:25Z"
+          },
+          {
+            "number": 7631,
+            "title": "build(deps): Bump actions/setup-go from 7.0.0 to 7.1.0",
+            "merged_at": "2026-11-24T06:33:43Z"
+          },
+          {
+            "number": 7630,
+            "title": "build(deps): Bump ruby/setup-ruby from 1.338.0 to 1.343.0",
+            "merged_at": "2026-11-24T06:33:12Z"
+          },
+          {
+            "number": 7626,
+            "title": "test: remove system-prompt and tool-prose golden snapshots",
+            "merged_at": "2026-11-24T05:41:48Z"
+          },
+          {
+            "number": 7623,
+            "title": "fix(agent): exclude already-armed finalizing shells from drain outstanding jobs (#7605)",
+            "merged_at": "2026-11-24T05:11:23Z"
+          },
+          {
+            "number": 7633,
+            "title": "refactor(dev): migrate the remaining gallery section variants (D1-F01)",
+            "merged_at": "2026-11-24T04:43:17Z"
+          },
+          {
+            "number": 7618,
+            "title": "refactor(web): lay out the spawn cwd and access settings as quiet rows",
+            "merged_at": "2026-11-24T04:27:58Z"
+          },
+          {
+            "number": 7620,
+            "title": "refactor(transcript): stamp quiet companions at the producer",
+            "merged_at": "2026-11-24T04:04:17Z"
+          },
+          {
+            "number": 7627,
+            "title": "refactor(web): share the settings section load and refresh gate (G1-F02)",
+            "merged_at": "2026-11-24T03:51:24Z"
+          },
+          {
+            "number": 7591,
+            "title": "refactor(web): export isWebHref from the widgets barrel",
+            "merged_at": "2026-11-23T18:34:32Z"
+          },
+          {
+            "number": 7581,
+            "title": "refactor(web): render job watch rows with Disclosure",
+            "merged_at": "2026-11-23T17:41:23Z"
+          },
+          {
+            "number": 7545,
+            "title": "refactor(web): share the long-press gesture",
+            "merged_at": "2026-11-23T03:44:06Z"
+          },
+          {
+            "number": 7516,
+            "title": "refactor(web): add ZoomableMedia radius and migrate the touch tile",
+            "merged_at": "2026-11-22T22:59:49Z"
+          },
+          {
+            "number": 7588,
+            "title": "refactor(web): export one status label table",
+            "merged_at": "2026-11-23T18:12:08Z"
+          },
+          {
+            "number": 7557,
+            "title": "refactor(web): share transcript disclosure and secondary-text recipes",
+            "merged_at": "2026-11-23T06:33:09Z"
+          },
+          {
+            "number": 7547,
+            "title": "refactor(web): render key sequences through ShortcutList",
+            "merged_at": "2026-11-23T04:11:50Z"
+          },
+          {
+            "number": 7533,
+            "title": "refactor(web): share absolute time formatting",
+            "merged_at": "2026-11-23T01:42:41Z"
+          },
+          {
+            "number": 7518,
+            "title": "refactor(web): add Textarea fill and migrate NotesPanel",
+            "merged_at": "2026-11-22T22:54:14Z"
+          },
+          {
+            "number": 7576,
+            "title": "refactor(web): share the settings poll, launch form paths, and launch error treatment",
+            "merged_at": "2026-11-23T09:54:28Z"
+          },
+          {
+            "number": 7565,
+            "title": "refactor(web): use refParam at the lenient session-ref readers",
+            "merged_at": "2026-11-23T07:37:54Z"
+          },
+          {
+            "number": 7560,
+            "title": "refactor(web): share the Send label-collapse recipe",
+            "merged_at": "2026-11-23T06:48:47Z"
+          },
+          {
+            "number": 7546,
+            "title": "refactor(web): let SegmentedControl wrap and enter the selected option",
+            "merged_at": "2026-11-23T04:24:10Z"
+          },
+          {
+            "number": 7590,
+            "title": "refactor(web): use the dock recommended marker in the transcript card",
+            "merged_at": "2026-11-23T18:32:31Z"
+          },
+          {
+            "number": 7584,
+            "title": "refactor(web): share the session panels' section frame",
+            "merged_at": "2026-11-23T17:48:07Z"
+          },
+          {
+            "number": 7583,
+            "title": "refactor(web): share the reasoning-effort control and drop the duplicate meter",
+            "merged_at": "2026-11-23T18:15:29Z"
+          },
+          {
+            "number": 7555,
+            "title": "refactor(web): share the rail's row, section, and mutation helpers",
+            "merged_at": "2026-11-23T05:20:53Z"
+          },
+          {
+            "number": 7553,
+            "title": "refactor(web): share the lightbox frame and image CSS",
+            "merged_at": "2026-11-23T05:27:28Z"
+          },
+          {
+            "number": 7538,
+            "title": "refactor(web): extend PropertyList row API and migrate call sites",
+            "merged_at": "2026-11-23T03:09:32Z"
+          },
+          {
+            "number": 7528,
+            "title": "refactor(web): expose Menu open state",
+            "merged_at": "2026-11-23T00:45:15Z"
+          },
+          {
+            "number": 7526,
+            "title": "refactor(web): compose mobile setting rows from ListRow and RadioGroup",
+            "merged_at": "2026-11-23T00:16:42Z"
+          },
+          {
+            "number": 7507,
+            "title": "refactor(web): add ModelSwitchTrigger fill and shrink",
+            "merged_at": "2026-11-22T20:11:18Z"
+          },
+          {
+            "number": 7597,
+            "title": "refactor(web): put the command palette input on the shared Input combobox API (S3-F02, S3-F17)",
+            "merged_at": "2026-11-23T21:47:18Z"
+          },
+          {
+            "number": 7594,
+            "title": "refactor(web): share the picker trigger and listbox engine",
+            "merged_at": "2026-11-23T20:18:42Z"
+          },
+          {
+            "number": 7580,
+            "title": "refactor(web): share marketplace failure text, match predicates, and detail escape",
+            "merged_at": "2026-11-23T10:46:42Z"
+          },
+          {
+            "number": 7571,
+            "title": "refactor(web): share the transcript pending row and speaker header",
+            "merged_at": "2026-11-23T08:28:34Z"
+          },
+          {
+            "number": 7539,
+            "title": "refactor(web): add PathField prominent variant",
+            "merged_at": "2026-11-23T03:47:54Z"
+          },
+          {
+            "number": 7534,
+            "title": "refactor(web): add HoverCard block",
+            "merged_at": "2026-11-23T02:31:03Z"
+          },
+          {
+            "number": 7532,
+            "title": "refactor(web): add Input fill and ref",
+            "merged_at": "2026-11-23T02:00:35Z"
+          },
+          {
+            "number": 7598,
+            "title": "refactor(dev): extract the shared gallery section scaffold (D1-F01)",
+            "merged_at": "2026-11-23T21:47:18Z"
+          },
+          {
+            "number": 7573,
+            "title": "refactor(web): share the status family map",
+            "merged_at": "2026-11-23T08:59:16Z"
+          },
+          {
+            "number": 7541,
+            "title": "refactor(web): extend ConfirmDialog and Dialog for caller-owned forms and panels",
+            "merged_at": "2026-11-23T03:11:37Z"
+          },
+          {
+            "number": 7531,
+            "title": "refactor(web): let Disclosure lead with a glyph and Chevron own open rotation",
+            "merged_at": "2026-11-23T02:00:35Z"
+          },
+          {
+            "number": 7529,
+            "title": "refactor(web): add FocusScope className and asChild",
+            "merged_at": "2026-11-23T01:27:50Z"
+          },
+          {
+            "number": 7578,
+            "title": "refactor(web): delete dead rail exports (S1-F14)",
+            "merged_at": "2026-11-23T10:28:43Z"
+          },
+          {
+            "number": 7572,
+            "title": "refactor(web): share the delegate status vocabulary and tool meta",
+            "merged_at": "2026-11-23T08:54:42Z"
+          },
+          {
+            "number": 7569,
+            "title": "refactor(web): share composer truncation, attachment refusal, emptiness, and selection equality",
+            "merged_at": "2026-11-23T07:59:14Z"
+          },
+          {
+            "number": 7562,
+            "title": "refactor(web): drive the dev routes from one table",
+            "merged_at": "2026-11-23T07:27:46Z"
+          },
+          {
+            "number": 7550,
+            "title": "refactor(web): share code block markup and add DiffBlock copy control",
+            "merged_at": "2026-11-23T04:42:31Z"
+          },
+          {
+            "number": 7548,
+            "title": "refactor(web): add CountButton widget for activity counters",
+            "merged_at": "2026-11-23T03:59:44Z"
+          },
+          {
+            "number": 7540,
+            "title": "refactor(web): render keybindings warnings through Diagnostics",
+            "merged_at": "2026-11-23T02:50:50Z"
+          },
+          {
+            "number": 7525,
+            "title": "refactor(web): parameterize the close glyph",
+            "merged_at": "2026-11-23T00:01:38Z"
+          },
+          {
+            "number": 7522,
+            "title": "refactor(web): share the clipboard fallback and add a CopyButton text variant",
+            "merged_at": "2026-11-22T23:58:34Z"
+          },
+          {
+            "number": 7593,
+            "title": "refactor(web): share the repeated vertical stack rule",
+            "merged_at": "2026-11-23T19:08:05Z"
+          },
+          {
+            "number": 7561,
+            "title": "refactor(web): share credential-header validation and the host retry notice",
+            "merged_at": "2026-11-23T06:51:56Z"
+          },
+          {
+            "number": 7556,
+            "title": "refactor(web): share the async-confirm rule and param comparison",
+            "merged_at": "2026-11-23T06:33:12Z"
+          },
+          {
+            "number": 7527,
+            "title": "refactor(web): add Button block and migrate both call sites",
+            "merged_at": "2026-11-23T00:16:59Z"
+          },
+          {
+            "number": 7519,
+            "title": "refactor(web): add Card padding none and migrate tool bodies",
+            "merged_at": "2026-11-22T23:06:38Z"
+          },
+          {
+            "number": 7513,
+            "title": "refactor(web): add Chip mono variant and migrate the available-tools pill",
+            "merged_at": "2026-11-22T21:29:59Z"
+          },
+          {
+            "number": 7617,
+            "title": "refactor(web): share the single-line truncation recipe (Y1-F01)",
+            "merged_at": "2026-11-24T02:53:10Z"
+          },
+          {
+            "number": 7579,
+            "title": "refactor(web): share the activity collection gate and label the phone Overview as a dialog",
+            "merged_at": "2026-11-23T17:59:39Z"
+          },
+          {
+            "number": 7570,
+            "title": "refactor(web): share AskDock roving navigation and card primary action",
+            "merged_at": "2026-11-23T08:55:42Z"
+          },
+          {
+            "number": 7506,
+            "title": "refactor(web): add the quiet Select variant",
+            "merged_at": "2026-11-22T19:28:10Z"
+          },
+          {
+            "number": 7616,
+            "title": "refactor(web): unify the plugin preview Retry treatment (I1-F02)",
+            "merged_at": "2026-11-24T02:00:53Z"
+          },
+          {
+            "number": 7614,
+            "title": "refactor(web): adopt the shared Disclosure in the session notes panel (P7-F06, P7-F07)",
+            "merged_at": "2026-11-24T01:54:16Z"
+          },
+          {
+            "number": 7612,
+            "title": "refactor(web): share the floating-layer surface recipe (W2-F01)",
+            "merged_at": "2026-11-24T02:08:10Z"
+          },
+          {
+            "number": 7610,
+            "title": "fix(ui): use --danger-ink for FormRow error text",
+            "merged_at": "2026-11-24T01:43:34Z"
+          },
+          {
+            "number": 7608,
+            "title": "refactor(palette): put the args-mode back control on the shared IconButton",
+            "merged_at": "2026-11-24T01:30:01Z"
+          },
+          {
+            "number": 7615,
+            "title": "refactor(web): share the form-control field chrome (W1-F01)",
+            "merged_at": "2026-11-24T02:03:06Z"
+          },
+          {
+            "number": 7613,
+            "title": "refactor(web): share the caption and help text recipe (G1-F01, G3-F02)",
+            "merged_at": "2026-11-24T03:14:46Z"
+          },
+          {
+            "number": 7599,
+            "title": "Render ask_user questions as markdown in the web hub",
+            "merged_at": "2026-11-24T02:31:58Z"
+          },
+          {
+            "number": 7611,
+            "title": "test(agent): use unserved root in TestStableSupervisionFailureSnapshotCapturesPendingAttention (#7606)",
+            "merged_at": "2026-11-24T01:30:01Z"
+          },
+          {
+            "number": 7554,
+            "title": "refactor(agent): consume delegate attention on presentation and delete split mirrors (#5681, #7467)",
+            "merged_at": "2026-11-23T21:49:47Z"
+          },
+          {
+            "number": 7596,
+            "title": "fix(ui): render quiet communicate messages in muted agent-message prose typography",
+            "merged_at": "2026-11-23T21:00:07Z"
+          },
+          {
+            "number": 7595,
+            "title": "fix(appoverlay,agent): retire quiet communicate previews call-scoped without resetting sibling attempt streams",
+            "merged_at": "2026-11-23T19:35:00Z"
+          },
+          {
+            "number": 7587,
+            "title": "fix(hub): refresh navigation readers after a host attach",
+            "merged_at": "2026-11-23T18:28:59Z"
+          },
+          {
+            "number": 7577,
+            "title": "feat(agent,transcript): replace communicate end_turn with 3-value next enum and bare-text quiet-park",
+            "merged_at": "2026-11-23T12:08:20Z"
+          },
+          {
+            "number": 7574,
+            "title": "fix(llm): survive alien rows in an OpenAI-compatible models listing",
+            "merged_at": "2026-11-23T08:59:16Z"
+          },
+          {
+            "number": 7563,
+            "title": "fix(web): make cascade reader wheel repositioning reliable",
+            "merged_at": "2026-11-23T08:53:46Z"
+          },
+          {
+            "number": 7551,
+            "title": "feat(transcript,web,native): render quiet communicate({}) yields as muted one-liners and demote companion prose",
+            "merged_at": "2026-11-23T08:43:36Z"
+          },
+          {
+            "number": 7564,
+            "title": "fix(web): keep job output visible below long commands",
+            "merged_at": "2026-11-23T07:53:30Z"
+          },
+          {
+            "number": 7566,
+            "title": "refactor(web): clarify question display with neutral frames",
+            "merged_at": "2026-11-23T07:43:42Z"
+          },
+          {
+            "number": 7542,
+            "title": "fix(web): show the spawn host picker as the plugin quiet row",
+            "merged_at": "2026-11-23T05:27:28Z"
+          },
+          {
+            "number": 7552,
+            "title": "fix(agent): include status, question, and approval payloads in hub watch frames",
+            "merged_at": "2026-11-23T05:14:55Z"
+          },
+          {
+            "number": 7549,
+            "title": "fix(agent): exclude active incorporated Hub turn from hasWakeableWork dead-wait guard",
+            "merged_at": "2026-11-23T04:14:59Z"
+          },
+          {
+            "number": 7530,
+            "title": "fix(agent): extend bare-text fallback to untyped idle subagents",
+            "merged_at": "2026-11-23T01:43:41Z"
+          },
+          {
+            "number": 7537,
+            "title": "fix(agent): cap total bare-text retries per input turn",
+            "merged_at": "2026-11-23T01:40:06Z"
+          },
+          {
+            "number": 7536,
+            "title": "fix(tool,agent): name configured result tool in repetition breaker nudge",
+            "merged_at": "2026-11-23T01:37:10Z"
+          },
+          {
+            "number": 7524,
+            "title": "refactor(agent): store delegate pending attention in delegatestore as single authority (#7467 slice 1)",
+            "merged_at": "2026-11-23T01:26:19Z"
+          },
+          {
+            "number": 7523,
+            "title": "fix(agent): emit EventCommunicate with provenance on accepted root bare-text replies",
+            "merged_at": "2026-11-22T23:40:57Z"
+          },
+          {
+            "number": 7520,
+            "title": "fix(web): remove the field seat behind tool-row icons",
+            "merged_at": "2026-11-22T22:23:34Z"
+          },
+          {
+            "number": 7517,
+            "title": "refactor(agent): defer attentionNoAction commit to boundary settlement and replace communicateResult flags with explicit phase",
+            "merged_at": "2026-11-22T22:23:34Z"
+          },
+          {
+            "number": 7521,
+            "title": "fix(web): widen 320px empty composer textbox without moving controls (#7500)",
+            "merged_at": "2026-11-22T22:14:17Z"
+          },
+          {
+            "number": 7514,
+            "title": "refactor(events,server,docs): remove orphaned EventStatusSettled plumbing and stale needs_response references",
+            "merged_at": "2026-11-22T22:03:56Z"
+          },
+          {
+            "number": 7515,
+            "title": "fix(web): remove the completed-turn end cap",
+            "merged_at": "2026-11-22T21:43:39Z"
+          },
+          {
+            "number": 7512,
+            "title": "test(agent): stop the wide-subtree idle-release fixture running the adapter off its script",
+            "merged_at": "2026-11-22T21:22:44Z"
+          },
+          {
+            "number": 7511,
+            "title": "fix(web): keep icon-only Send and Stop at 44px on coarse landscape phones (#7502)",
+            "merged_at": "2026-11-22T20:59:26Z"
+          },
+          {
+            "number": 7508,
+            "title": "fix(execenv): start single-line read_file overflow hint past shown bytes (#7474)",
+            "merged_at": "2026-11-22T20:48:53Z"
+          },
+          {
+            "number": 7510,
+            "title": "test(web): exercise cascade inspection retention through sessionZoom owner (#7473)",
+            "merged_at": "2026-11-22T20:35:59Z"
+          },
+          {
+            "number": 7483,
+            "title": "fix(agent,hub): persist background job PGID and start time to reap orphans after daemon crash (#4843)",
+            "merged_at": "2026-11-22T19:27:20Z"
+          },
+          {
+            "number": 7501,
+            "title": "feat(agent): unify communicate with {} quiet yield, remove end_reason, and add root bare-text fallback",
+            "merged_at": "2026-11-22T13:55:22Z"
+          },
+          {
+            "number": 7479,
+            "title": "feat(web): keep the session composer compact until content arrives",
+            "merged_at": "2026-11-22T10:02:04Z"
+          },
+          {
+            "number": 7485,
+            "title": "fix(agent): snapshot live request measurement prefix at dispatch time (#7154 slice 2)",
+            "merged_at": "2026-11-22T09:06:52Z"
+          },
+          {
+            "number": 7499,
+            "title": "refactor(web): share the session overlay dock recipe",
+            "merged_at": "2026-11-22T09:00:14Z"
+          },
+          {
+            "number": 7494,
+            "title": "refactor(web): delete the dead oauth dialog error class",
+            "merged_at": "2026-11-22T08:12:39Z"
+          },
+          {
+            "number": 7491,
+            "title": "refactor(web): adopt shared session notice and status dot",
+            "merged_at": "2026-11-22T07:56:38Z"
+          },
+          {
+            "number": 7490,
+            "title": "refactor(web): share rail optimistic mutations",
+            "merged_at": "2026-11-22T07:59:20Z"
+          },
+          {
+            "number": 7498,
+            "title": "refactor(web): compose the button recipe for menu triggers",
+            "merged_at": "2026-11-22T08:49:43Z"
+          },
+          {
+            "number": 7495,
+            "title": "refactor(web): parameterize the system notice line",
+            "merged_at": "2026-11-22T08:12:39Z"
+          },
+          {
+            "number": 7489,
+            "title": "refactor(web): share ToolRow row shells",
+            "merged_at": "2026-11-22T08:00:42Z"
+          },
+          {
+            "number": 7488,
+            "title": "refactor(web): share chunk failure boundary",
+            "merged_at": "2026-11-22T08:21:23Z"
+          },
+          {
+            "number": 7497,
+            "title": "refactor(web): use the shared Eyebrow for the subagent job label",
+            "merged_at": "2026-11-22T08:42:02Z"
+          },
+          {
+            "number": 7496,
+            "title": "refactor(web): delete dead job-log CSS classes",
+            "merged_at": "2026-11-22T08:25:42Z"
+          },
+          {
+            "number": 7492,
+            "title": "refactor(web): share pending row rendering",
+            "merged_at": "2026-11-22T07:56:38Z"
+          },
+          {
+            "number": 7487,
+            "title": "refactor(web): delete dead pending message stack",
+            "merged_at": "2026-11-22T08:00:42Z"
+          },
+          {
+            "number": 7493,
+            "title": "feat(web): add opt-in open-at-unread landing mirroring mobile-native (#4845 slice 2)",
+            "merged_at": "2026-11-22T08:26:54Z"
+          },
+          {
+            "number": 7486,
+            "title": "test(hubcore): eliminate post-Settle scheduling race in PendingLaunch Close test",
+            "merged_at": "2026-11-22T06:55:48Z"
+          },
+          {
+            "number": 7482,
+            "title": "feat(web): add separate unread indicator distinct from needs-you (#4845 slice 1)",
+            "merged_at": "2026-11-22T06:28:10Z"
+          },
+          {
+            "number": 7481,
+            "title": "fix(agent,google): add content-based live rollover guard, clear interaction anchor, and harden Interactions SSE (#7460)",
+            "merged_at": "2026-11-22T06:25:41Z"
+          },
+          {
+            "number": 7472,
+            "title": "feat(web): move session inspection controls into the header",
+            "merged_at": "2026-11-22T06:09:14Z"
+          },
+          {
+            "number": 7477,
+            "title": "fix(agent): mark delegate report frames as non-authoritative subagent output (#4083)",
+            "merged_at": "2026-11-22T05:42:41Z"
+          },
+          {
+            "number": 7480,
+            "title": "fix(contextmgr): anchor saved input token counts to measured prefix and target (#7154 slice 1)",
+            "merged_at": "2026-11-22T05:26:55Z"
+          },
+          {
+            "number": 7478,
+            "title": "fix(agent): close remaining frame-forging and pre-fold continuation anchor paths (#6734)",
+            "merged_at": "2026-11-22T05:18:36Z"
+          },
+          {
+            "number": 7476,
+            "title": "fix(agent): cap tool calls per streamed response and remove hidden loop effort escalation (#94)",
+            "merged_at": "2026-11-22T04:58:16Z"
+          },
+          {
+            "number": 7468,
+            "title": "fix(appwire): enforce v7 minimum hub protocol floor with host-upgrade error (#6912)",
+            "merged_at": "2026-11-22T04:40:05Z"
+          },
+          {
+            "number": 7471,
+            "title": "fix(hub): keep healthy restoring daemon alive behind a pending-launch claim (#5535)",
+            "merged_at": "2026-11-22T04:34:56Z"
+          },
+          {
+            "number": 7469,
+            "title": "feat(agent,llm): read_file v2 paging, line clamping, tail reads, repeat intervals, and media hygiene",
+            "merged_at": "2026-11-22T04:26:21Z"
+          },
+          {
+            "number": 7475,
+            "title": "fix(agent): make delegate capacity reclamation residency-only (#2342)",
+            "merged_at": "2026-11-22T04:13:34Z"
+          },
+          {
+            "number": 7470,
+            "title": "feat(agent): load user and repo instruction files in working delegates (#2579)",
+            "merged_at": "2026-11-22T03:57:36Z"
+          },
+          {
+            "number": 7465,
+            "title": "Fix thinking transcript visibility and alignment",
+            "merged_at": "2026-11-22T01:43:55Z"
+          },
+          {
+            "number": 7466,
+            "title": "fix(doctor): detect current tool-registry truncation markers in transcript health",
+            "merged_at": "2026-11-22T01:23:01Z"
+          },
+          {
+            "number": 7463,
+            "title": "feat(web): search tool calls in find-in-session (#6351)",
+            "merged_at": "2026-11-22T01:11:08Z"
+          },
+          {
+            "number": 7464,
+            "title": "feat(web): search notification cards in find-in-session (#6351)",
+            "merged_at": "2026-11-22T00:31:35Z"
+          },
+          {
+            "number": 7462,
+            "title": "feat(web): search system notices and warnings in find-in-session (#6351)",
+            "merged_at": "2026-11-22T00:03:17Z"
+          },
+          {
+            "number": 7461,
+            "title": "feat(web): search steers, human notes, and memory refreshes in find-in-session (#6351)",
+            "merged_at": "2026-11-21T23:25:09Z"
+          },
+          {
+            "number": 7459,
+            "title": "feat(web): search thoughts and action rows in find-in-session (#6351)",
+            "merged_at": "2026-11-21T22:49:08Z"
+          },
+          {
+            "number": 7456,
+            "title": "fix(auth): serialize OAuth token refresh saves against concurrent rename and delete",
+            "merged_at": "2026-11-21T20:17:08Z"
+          },
+          {
+            "number": 7457,
+            "title": "fix(identifier,sandbox): guard .git pointer reads against FIFOs and unbounded files",
+            "merged_at": "2026-11-21T20:09:02Z"
+          },
+          {
+            "number": 7455,
+            "title": "ci(ios): upload failed simulator pre-boot logs in diagnostics artifact",
+            "merged_at": "2026-11-21T16:06:07Z"
+          },
+          {
+            "number": 7453,
+            "title": "docs(agent): document the notification drive as the one unleased drive (#6797)",
+            "merged_at": "2026-11-21T14:47:22Z"
+          },
+          {
+            "number": 7451,
+            "title": "fix(agent): re-arm wake for delegate report reopened after refused launch",
+            "merged_at": "2026-11-21T14:41:51Z"
+          },
+          {
+            "number": 7452,
+            "title": "fix(agent): sample owner generation at claim creation for deferred deliveries",
+            "merged_at": "2026-11-21T14:24:03Z"
+          },
+          {
+            "number": 7454,
+            "title": "fix(agent): project saved launch prompt into prelude reads and ATIF exports",
+            "merged_at": "2026-11-21T14:22:50Z"
+          },
+          {
+            "number": 7448,
+            "title": "fix(appwire-client): keep post-wake output evidence across saved-index fallback reads",
+            "merged_at": "2026-11-21T14:03:07Z"
+          },
+          {
+            "number": 7442,
+            "title": "fix(sandbox): pass confined MCP child env over a private fd, not argv",
+            "merged_at": "2026-11-21T13:58:32Z"
+          },
+          {
+            "number": 7449,
+            "title": "fix(responses): disambiguate streaming tool-call references when finalizing arguments",
+            "merged_at": "2026-11-21T13:54:47Z"
+          },
+          {
+            "number": 7434,
+            "title": "ci(cache): delete a kind's superseded cache entry before saving it (#7025)",
+            "merged_at": "2026-11-21T13:42:27Z"
+          },
+          {
+            "number": 7445,
+            "title": "fix(agent): remove the unreachable admission drop of a queued model pick",
+            "merged_at": "2026-11-21T13:36:34Z"
+          },
+          {
+            "number": 7443,
+            "title": "fix(web): provide EntityViewsProvider to Overview watch detail",
+            "merged_at": "2026-11-21T13:26:15Z"
+          },
+          {
+            "number": 7441,
+            "title": "fix(web): settle a durable write or claim left in flight by a store reset (#7236)",
+            "merged_at": "2026-11-21T13:23:40Z"
+          },
+          {
+            "number": 7446,
+            "title": "fix(evener): bound serve shutdown joins on stalled writers",
+            "merged_at": "2026-11-21T13:19:56Z"
+          },
+          {
+            "number": 7444,
+            "title": "fix(evener-hub): stop TestManagerRosterEndToEnd racing a Manager turn before clear",
+            "merged_at": "2026-11-21T13:15:59Z"
+          },
+          {
+            "number": 7438,
+            "title": "fix(chatcompletions): gate JSON-string argument inlining on tool schema",
+            "merged_at": "2026-11-21T13:12:51Z"
+          },
+          {
+            "number": 7437,
+            "title": "fix(web): press a cascade drill row in one page turn (#7314)",
+            "merged_at": "2026-11-21T13:09:33Z"
+          },
+          {
+            "number": 7439,
+            "title": "fix(native): honor job drain hold in subagent why line",
+            "merged_at": "2026-11-21T13:09:03Z"
+          },
+          {
+            "number": 7435,
+            "title": "fix(tool): preserve untouched line endings in mixed CRLF/LF files in edit_file",
+            "merged_at": "2026-11-21T12:49:15Z"
+          },
+          {
+            "number": 7440,
+            "title": "fix(web): remove retired Activity menu step from editorial-preview browser script",
+            "merged_at": "2026-11-21T12:48:15Z"
+          },
+          {
+            "number": 7436,
+            "title": "fix(evener-dev): name runnable evener-dev dev in remaining subcommand usage",
+            "merged_at": "2026-11-21T12:39:19Z"
+          },
+          {
+            "number": 7431,
+            "title": "test(budget): rebaseline server test CPU to its slowest green main run",
+            "merged_at": "2026-11-21T12:26:19Z"
+          },
+          {
+            "number": 7433,
+            "title": "test(agent): re-baseline the fold allocation ceilings to their lane midpoints",
+            "merged_at": "2026-11-21T12:25:29Z"
+          },
+          {
+            "number": 7432,
+            "title": "test(agent): fix the watch-overflow rebind flake by queueing the snapshot first",
+            "merged_at": "2026-11-21T12:25:29Z"
+          },
+          {
+            "number": 7430,
+            "title": "test(llm): keep redirect-host test off the shared DefaultTransport (#7367)",
+            "merged_at": "2026-11-21T12:25:29Z"
+          },
+          {
+            "number": 7429,
+            "title": "fix(foldcache): return the caller's ctx.Err() when cancellation races a ready result",
+            "merged_at": "2026-11-21T12:06:09Z"
+          },
+          {
+            "number": 7428,
+            "title": "refactor(ops): replace oversized merge-enqueue.sh launcher with thin evener-dev wrapper",
+            "merged_at": "2026-11-21T11:33:49Z"
+          },
+          {
+            "number": 7427,
+            "title": "refactor(repoaudit): drop scratch-trap ordering lint and hand-rolled JS/TS citation parser",
+            "merged_at": "2026-11-21T10:14:45Z"
+          },
+          {
+            "number": 7419,
+            "title": "refactor(agent): retire hunk-aware diff parser from shell output digests",
+            "merged_at": "2026-11-21T10:05:01Z"
+          },
+          {
+            "number": 7423,
+            "title": "refactor(hub): retire host-ops pagination cursor machinery",
+            "merged_at": "2026-11-21T09:38:11Z"
+          },
+          {
+            "number": 7421,
+            "title": "test(agent): replace config-home AST scanner with runtime fixture check",
+            "merged_at": "2026-11-21T09:36:35Z"
+          },
+          {
+            "number": 7420,
+            "title": "chore: retire copy-oracle, error-string, and time.Sleep meta-linters",
+            "merged_at": "2026-11-21T09:36:35Z"
+          },
+          {
+            "number": 7424,
+            "title": "fix(google,transport): preserve stored interaction ID on post-acceptance adapter deadlines",
+            "merged_at": "2026-11-21T09:32:21Z"
+          },
+          {
+            "number": 7422,
+            "title": "feat(agent): atomic single-file multi-edit for edit_file and single edit tool per session",
+            "merged_at": "2026-11-21T09:13:46Z"
+          },
+          {
+            "number": 7418,
+            "title": "refactor(evener-dev): replace custom timingjson implementation with encoding/json",
+            "merged_at": "2026-11-21T08:30:46Z"
+          },
+          {
+            "number": 7413,
+            "title": "test(agent): drop empty deadline-audit allowlist and run audit unconditionally",
+            "merged_at": "2026-11-21T08:30:46Z"
+          },
+          {
+            "number": 7414,
+            "title": "test: drop invented writer-budget, timeout-seam, and intent-wording assertions",
+            "merged_at": "2026-11-21T08:23:17Z"
+          },
+          {
+            "number": 7416,
+            "title": "chore(agent): drop Windows-only flock implementation and TMPDIR fuzz oracle",
+            "merged_at": "2026-11-21T08:22:07Z"
+          },
+          {
+            "number": 7411,
+            "title": "fix(cli): stop failing startup on custom GOGC parsing",
+            "merged_at": "2026-11-21T08:22:07Z"
+          },
+          {
+            "number": 7409,
+            "title": "test(native): delete readerHeader source-AST test",
+            "merged_at": "2026-11-21T08:22:07Z"
+          },
+          {
+            "number": 7400,
+            "title": "fix(chatcompletions): dedupe a scalar mirror of out-of-order reasoning items",
+            "merged_at": "2026-11-21T08:22:07Z"
+          },
+          {
+            "number": 7408,
+            "title": "build(lint): remove full-worktree tracked-file-size-check gate",
+            "merged_at": "2026-11-21T08:04:27Z"
+          },
+          {
+            "number": 7327,
+            "title": "feat(google,registry): switch ProtocolGoogle to Interactions API and retire google-vertex-express",
+            "merged_at": "2026-11-21T07:53:30Z"
+          },
+          {
+            "number": 7213,
+            "title": "fix(model): an accepted mid-turn pick is published at once, like an effort change",
+            "merged_at": "2026-11-21T07:34:06Z"
+          },
+          {
+            "number": 7388,
+            "title": "fix(hub): mark the running model row for equal provider/model pairs (#7056)",
+            "merged_at": "2026-11-21T07:31:13Z"
+          },
+          {
+            "number": 7385,
+            "title": "fix(agent): release the stop-driver retirement lease before publishing done (#7159)",
+            "merged_at": "2026-11-21T07:28:49Z"
+          },
+          {
+            "number": 7371,
+            "title": "fix(server): drop a superseded interrupted end before it settles a running descendant",
+            "merged_at": "2026-11-21T07:28:10Z"
+          },
+          {
+            "number": 7392,
+            "title": "ci(ios): capture the run simulator system log for the measured window",
+            "merged_at": "2026-11-21T07:22:00Z"
+          },
+          {
+            "number": 7383,
+            "title": "fix(client): retire the zero-delay chip when the read carries new model output",
+            "merged_at": "2026-11-21T07:06:53Z"
+          },
+          {
+            "number": 7393,
+            "title": "test(agent): make the ack-retry test catch early acknowledgment",
+            "merged_at": "2026-11-21T06:53:12Z"
+          },
+          {
+            "number": 7390,
+            "title": "test(agent): pin open-over-torn-tail repair's baseline and append (#7058)",
+            "merged_at": "2026-11-21T06:38:10Z"
+          },
+          {
+            "number": 7359,
+            "title": "fix(native): retain the adopted boot generation across a disconnect",
+            "merged_at": "2026-11-21T06:34:48Z"
+          },
+          {
+            "number": 7382,
+            "title": "fix(apptranscript): carry stamped completion figures in the full read",
+            "merged_at": "2026-11-21T06:28:40Z"
+          },
+          {
+            "number": 7212,
+            "title": "fix(agent): escape model-authored [answers] frames on replay and reject agent-authored ask boundaries",
+            "merged_at": "2026-11-21T06:25:36Z"
+          },
+          {
+            "number": 7365,
+            "title": "fix(chatcompletions): match scalar mirrors against reasoning provider text",
+            "merged_at": "2026-11-21T06:15:46Z"
+          },
+          {
+            "number": 7378,
+            "title": "test(agent): delete the test-only readAll wrapper (#7032)",
+            "merged_at": "2026-11-21T05:58:16Z"
+          },
+          {
+            "number": 7374,
+            "title": "fix(agent): keep a late steer out of a rebuilt delegate request (#7205)",
+            "merged_at": "2026-11-21T05:57:06Z"
+          },
+          {
+            "number": 7369,
+            "title": "fix(mergeq): name the runnable evener-dev dev merge-enqueue in usage",
+            "merged_at": "2026-11-21T05:53:05Z"
+          },
+          {
+            "number": 7372,
+            "title": "test(agent): compare route token estimates in the override guards",
+            "merged_at": "2026-11-21T05:43:17Z"
+          },
+          {
+            "number": 7366,
+            "title": "fix(hub): drop the dead phone composer-editing footer rule (#7030)",
+            "merged_at": "2026-11-21T05:28:48Z"
+          },
+          {
+            "number": 7356,
+            "title": "docs(agent): correct the tool-admission and watch-fold comments",
+            "merged_at": "2026-11-21T05:21:30Z"
+          },
+          {
+            "number": 7358,
+            "title": "perf(apptranscript): skip StampGroupedTurn for stamped groups",
+            "merged_at": "2026-11-21T05:19:39Z"
+          },
+          {
+            "number": 7353,
+            "title": "test: lower the fixed-sleep baseline to 200",
+            "merged_at": "2026-11-21T05:19:39Z"
+          },
+          {
+            "number": 7338,
+            "title": "fix(appwire-client): retire a restarted runtime's held quota wait",
+            "merged_at": "2026-11-21T05:19:22Z"
+          },
+          {
+            "number": 7339,
+            "title": "test(sshconn): await gate and manager polled state with testwait",
+            "merged_at": "2026-11-21T04:47:27Z"
+          },
+          {
+            "number": 7335,
+            "title": "test(execenv): wait on conditions instead of sleeping in execenv tests",
+            "merged_at": "2026-11-21T04:21:47Z"
+          },
+          {
+            "number": 7322,
+            "title": "test(sshconn): await actual-hub endpoint state with testwait",
+            "merged_at": "2026-11-21T04:24:37Z"
+          },
+          {
+            "number": 7351,
+            "title": "agent: drop a redundant wire substring assertion in the provenance test",
+            "merged_at": "2026-11-21T04:47:44Z"
+          },
+          {
+            "number": 7224,
+            "title": "fix(hub): a cold model pick restarts the session on the picked model",
+            "merged_at": "2026-11-21T04:38:41Z"
+          },
+          {
+            "number": 7346,
+            "title": "test(agent): borrow the harness controller in the delegate fallback-source test",
+            "merged_at": "2026-11-21T04:34:23Z"
+          },
+          {
+            "number": 7330,
+            "title": "mobile-native: SubagentWhy doc names the whole why chain",
+            "merged_at": "2026-11-21T04:24:37Z"
+          },
+          {
+            "number": 7317,
+            "title": "test: wait on conditions instead of sleeping in evener-fluency tests",
+            "merged_at": "2026-11-21T03:43:09Z"
+          },
+          {
+            "number": 7316,
+            "title": "test: wait on conditions instead of sleeping in server and CLI tests",
+            "merged_at": "2026-11-21T03:38:37Z"
+          },
+          {
+            "number": 7291,
+            "title": "test: wait on conditions instead of sleeping in small-package tests",
+            "merged_at": "2026-11-21T03:05:16Z"
+          },
+          {
+            "number": 7324,
+            "title": "test(hub): wait on subscriber conditions instead of fixed sleeps",
+            "merged_at": "2026-11-21T03:47:29Z"
+          },
+          {
+            "number": 7315,
+            "title": "test(appsource): replace poll sleeps with testwait hang guards",
+            "merged_at": "2026-11-21T03:47:29Z"
+          },
+          {
+            "number": 7295,
+            "title": "test(cmd): await polled state with testwait",
+            "merged_at": "2026-11-21T03:28:27Z"
+          },
+          {
+            "number": 7312,
+            "title": "test(agent/execenv,hooks): await argv and process polled state with testwait",
+            "merged_at": "2026-11-21T03:34:46Z"
+          },
+          {
+            "number": 7311,
+            "title": "test(agent): await supervision and hook-notification polled state with testwait",
+            "merged_at": "2026-11-21T04:07:45Z"
+          },
+          {
+            "number": 7336,
+            "title": "test(install): wait on the serve rendezvous entry instead of polling",
+            "merged_at": "2026-11-21T04:03:15Z"
+          },
+          {
+            "number": 7286,
+            "title": "test: replace clock sleeps with explicit times and deadlines",
+            "merged_at": "2026-11-21T02:35:46Z"
+          },
+          {
+            "number": 7282,
+            "title": "test(foldcache): set mtimes instead of sleeping for them",
+            "merged_at": "2026-11-21T02:27:11Z"
+          },
+          {
+            "number": 7334,
+            "title": "fix(agent): release a hold stopped after the wake's admission sample",
+            "merged_at": "2026-11-21T04:02:58Z"
+          },
+          {
+            "number": 7297,
+            "title": "fix(mobile-native): skip the wake-model install while the app excludes the module",
+            "merged_at": "2026-11-21T03:49:30Z"
+          },
+          {
+            "number": 7318,
+            "title": "docs(agent): call quotaWaitStamps the most recently issued stamp's sequence",
+            "merged_at": "2026-11-21T03:43:10Z"
+          },
+          {
+            "number": 7299,
+            "title": "docs(agent): correct the admission-time sample in the hold-release comments",
+            "merged_at": "2026-11-21T03:28:27Z"
+          },
+          {
+            "number": 7293,
+            "title": "docs(appwire): HoldSequence orders the whole hold, not just the job hold",
+            "merged_at": "2026-11-21T03:28:27Z"
+          },
+          {
+            "number": 7307,
+            "title": "refactor(agent): reuse restoreAttentionTurns in the root rearm path",
+            "merged_at": "2026-11-21T03:17:51Z"
+          },
+          {
+            "number": 7300,
+            "title": "fix(hub): keep ordinary retries off the pre-cut replay path",
+            "merged_at": "2026-11-21T03:17:51Z"
+          },
+          {
+            "number": 7288,
+            "title": "docs(agent): name restoreAcceptedTrigger and state the hold caveats",
+            "merged_at": "2026-11-21T02:47:51Z"
+          },
+          {
+            "number": 6990,
+            "title": "fix(web): read a zero-delay retry as in progress before the pane's next tick (#6956)",
+            "merged_at": "2026-11-21T02:29:55Z"
+          },
+          {
+            "number": 7285,
+            "title": "test(agent): state the allocation-ceiling invariant, not a false claim",
+            "merged_at": "2026-11-21T02:28:57Z"
+          },
+          {
+            "number": 7279,
+            "title": "fix(server): validate deferred terminal params before replay (#6917)",
+            "merged_at": "2026-11-21T02:28:57Z"
+          },
+          {
+            "number": 7219,
+            "title": "perf(ios-ci): run the Metro bundle before the release build",
+            "merged_at": "2026-11-21T02:28:57Z"
+          },
+          {
+            "number": 7253,
+            "title": "fix(appwire-client): clear the quota retirement marker on a runtime change",
+            "merged_at": "2026-11-21T02:12:25Z"
+          },
+          {
+            "number": 7281,
+            "title": "test(prompt-eval): read the printed baseline header in the header test",
+            "merged_at": "2026-11-21T02:10:05Z"
+          },
+          {
+            "number": 7231,
+            "title": "ci(ios): boot the run simulator before the journeys job downloads",
+            "merged_at": "2026-11-21T01:42:53Z"
+          },
+          {
+            "number": 7276,
+            "title": "test(agent): pin the launch prompt, model and store on the wire",
+            "merged_at": "2026-11-21T01:35:54Z"
+          },
+          {
+            "number": 7272,
+            "title": "fix(llm): make Gemini nullable type-union precedence deterministic",
+            "merged_at": "2026-11-21T01:17:10Z"
+          },
+          {
+            "number": 7244,
+            "title": "test(agent): keep wait failure dumps and drop the redundant publication wait",
+            "merged_at": "2026-11-21T01:08:00Z"
+          },
+          {
+            "number": 7270,
+            "title": "test(mcpconfig): run the layer allocation check serially",
+            "merged_at": "2026-11-21T01:04:24Z"
+          },
+          {
+            "number": 7269,
+            "title": "fix(hub): acknowledge a retained daemon-gone delivery once",
+            "merged_at": "2026-11-21T00:58:24Z"
+          },
+          {
+            "number": 7268,
+            "title": "test: drop the remaining section headings that introduce no test",
+            "merged_at": "2026-11-21T00:50:44Z"
+          },
+          {
+            "number": 7266,
+            "title": "test: drop six confirmed duplicate tests",
+            "merged_at": "2026-11-21T00:50:44Z"
+          },
+          {
+            "number": 7265,
+            "title": "test: drop the two deferred duplicate pairs",
+            "merged_at": "2026-11-21T00:50:44Z"
+          },
+          {
+            "number": 7254,
+            "title": "test(agent): stop livelock assertions where the lock is absent",
+            "merged_at": "2026-11-21T00:45:00Z"
+          },
+          {
+            "number": 7255,
+            "title": "test: drop remaining confirmed duplicate tests",
+            "merged_at": "2026-11-21T00:27:58Z"
+          },
+          {
+            "number": 7183,
+            "title": "test(agent): await the coordinator settle and the woken shell, not a sleep",
+            "merged_at": "2026-11-21T00:27:58Z"
+          },
+          {
+            "number": 7232,
+            "title": "fix(web): refresh a watch-count-only ref on reconnect",
+            "merged_at": "2026-11-21T00:25:25Z"
+          },
+          {
+            "number": 7242,
+            "title": "test(agent): pin the exact error object in TestDelegateResult",
+            "merged_at": "2026-11-21T00:17:22Z"
+          },
+          {
+            "number": 7182,
+            "title": "test(agent): drive the admitted stop's wait from the lane helper",
+            "merged_at": "2026-11-21T00:06:51Z"
+          },
+          {
+            "number": 7218,
+            "title": "fix(frontend): lead the quota reset label with the pending state",
+            "merged_at": "2026-11-20T23:57:39Z"
+          },
+          {
+            "number": 7227,
+            "title": "fix(agent): carry the delivery claim's admission generation to its acknowledgment (#6874)",
+            "merged_at": "2026-11-20T23:56:33Z"
+          },
+          {
+            "number": 7229,
+            "title": "test: drop forbidden review-round labels from 16 test files and rename the owner-liveness rendezvous test",
+            "merged_at": "2026-11-20T23:54:52Z"
+          },
+          {
+            "number": 7191,
+            "title": "test(agent): settle the refused start before unlocking, and stop a spent driver",
+            "merged_at": "2026-11-20T23:47:56Z"
+          },
+          {
+            "number": 7181,
+            "title": "test(agent): await the idle release and the cold-restored presentation",
+            "merged_at": "2026-11-20T23:46:20Z"
+          },
+          {
+            "number": 7214,
+            "title": "docs(agents): findings file by default within budget; escalate at round five",
+            "merged_at": "2026-11-20T23:40:50Z"
+          },
+          {
+            "number": 7221,
+            "title": "docs: state the delegate drain wait first in the S03 why line",
+            "merged_at": "2026-11-20T23:37:21Z"
+          },
+          {
+            "number": 7223,
+            "title": "fix(hub): resolve the onboarding guard's temp workspace (#6826)",
+            "merged_at": "2026-11-20T23:34:49Z"
+          },
+          {
+            "number": 7222,
+            "title": "test(agent): activate the sibling evidence cache in the two key tests",
+            "merged_at": "2026-11-20T23:34:49Z"
+          },
+          {
+            "number": 7174,
+            "title": "test(agent): merge duplicate delegate-result tests",
+            "merged_at": "2026-11-20T23:27:15Z"
+          },
+          {
+            "number": 7207,
+            "title": "fix(agent): match the legacy render-failure prose whole, not by prefix",
+            "merged_at": "2026-11-20T23:21:00Z"
+          },
+          {
+            "number": 7206,
+            "title": "fix(agent): keep the delegate controller's filtered turns for fallback replay",
+            "merged_at": "2026-11-20T23:21:00Z"
+          },
+          {
+            "number": 7190,
+            "title": "test(agent): drive the lane on its wake edges and stop when the test stops",
+            "merged_at": "2026-11-20T23:16:19Z"
+          },
+          {
+            "number": 7202,
+            "title": "test(agent): accept original_ordinal: null in the render oracle",
+            "merged_at": "2026-11-20T23:08:03Z"
+          }
+        ],
+        "tagged_releases": [
+          {
+            "tag": "v0.3.34",
+            "name": "v0.3.34",
+            "published_at": "2026-11-27T08:36:17Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.33",
+            "name": "v0.3.33",
+            "published_at": "2026-11-27T01:09:54Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.32",
+            "name": "v0.3.32",
+            "published_at": "2026-11-26T22:18:30Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.31",
+            "name": "v0.3.31",
+            "published_at": "2026-11-26T10:15:35Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v0.3.34 published 2026-11-27T08:36:17Z; tagged release v0.3.33 published 2026-11-27T01:09:54Z; tagged release v0.3.32 published 2026-11-26T22:18:30Z; tagged release v0.3.31 published 2026-11-26T10:15:35Z",
+        "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.",
+        "html_url": "https://github.com/prime-radiant-inc/evener"
+      },
+      "prime-radiant-inc/terminal-bench-analysis": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "github-actions[bot]",
+            "count": 1
+          }
+        ],
+        "loc_added": 1,
+        "loc_removed": 0,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Fetches detailed JSON results from the Terminal Bench 2 leaderboard, loads them into SQLite, and publishes queryable analysis via Datasette.",
+        "html_url": "https://github.com/prime-radiant-inc/terminal-bench-analysis"
+      },
+      "prime-radiant-inc/claude-plugin-stats": {
+        "commits": 7,
+        "authors": [
+          {
+            "name": "github-actions[bot]",
+            "count": 7
+          }
+        ],
+        "loc_added": 7,
+        "loc_removed": 7,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Daily scrape of Claude Code plugin install stats",
+        "html_url": "https://github.com/prime-radiant-inc/claude-plugin-stats"
+      },
+      "prime-radiant-inc/everyharness": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 1
+          }
+        ],
+        "loc_added": 392,
+        "loc_removed": 28,
+        "merged_prs": [
+          {
+            "number": 19,
+            "title": "opencode: V2 agent registration and all three session hooks (synthesis of #18)",
+            "merged_at": "2026-11-25T22:18:19Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Generate a coding-agent plugin for every harness from one config file",
+        "html_url": "https://github.com/prime-radiant-inc/everyharness"
+      },
+      "prime-radiant-inc/shipped": {
+        "commits": 2,
+        "authors": [
+          {
+            "name": "Ada Sen",
+            "count": 2
+          }
+        ],
+        "loc_added": 2428,
+        "loc_removed": 7,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "A weekly log of what Prime Radiant and obra shipped.",
+        "html_url": "https://github.com/prime-radiant-inc/shipped",
+        "loc_suppressed": true
+      },
+      "prime-radiant-inc/sccache": {
+        "commits": 4,
+        "authors": [
+          {
+            "name": "Mikhail f. Shiryaev",
+            "count": 3
+          },
+          {
+            "name": "Jesse Vincent",
+            "count": 1
+          }
+        ],
+        "loc_added": 508,
+        "loc_removed": 76,
+        "merged_prs": [],
+        "tagged_releases": [
+          {
+            "tag": "v0.20.1-primeradiant.1",
+            "name": "v0.20.1-primeradiant.1",
+            "published_at": "2026-11-25T23:16:35Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v0.20.1-primeradiant.1 published 2026-11-25T23:16:35Z",
+        "description": "Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.",
+        "html_url": "https://github.com/prime-radiant-inc/sccache"
+      },
+      "obra/dotfiles": {
+        "commits": 18,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 18
+          }
+        ],
+        "loc_added": 5200,
+        "loc_removed": 301,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/dotfiles"
+      },
+      "obra/episodic-memory": {
+        "commits": 11,
+        "authors": [
+          {
+            "name": "Mike Bishop",
+            "count": 3
+          },
+          {
+            "name": "Robin DENIS",
+            "count": 1
+          },
+          {
+            "name": "Victor Naumik",
+            "count": 1
+          },
+          {
+            "name": "M\u00e1t\u00e9 R\u00e9mi\u00e1s",
+            "count": 1
+          },
+          {
+            "name": "Steven Molen",
+            "count": 1
+          },
+          {
+            "name": "Pelmoggian",
+            "count": 1
+          },
+          {
+            "name": "Sam Stull",
+            "count": 1
+          },
+          {
+            "name": "Borcioo",
+            "count": 1
+          },
+          {
+            "name": "Thanakrit Dangsuwan",
+            "count": 1
+          }
+        ],
+        "loc_added": 1913,
+        "loc_removed": 251,
+        "merged_prs": [
+          {
+            "number": 213,
+            "title": "fix(sync): acquire the single-instance lock before the opencode export",
+            "merged_at": "2026-11-22T20:12:50Z"
+          },
+          {
+            "number": 201,
+            "title": "fix: no orphan .tmp copy when the archive rename fails; index archived conversations missing from the index",
+            "merged_at": "2026-11-22T20:13:45Z"
+          },
+          {
+            "number": 207,
+            "title": "fix(summarizer): treat transcript as data and reject non-summary replies (#206)",
+            "merged_at": "2026-11-22T20:13:39Z"
+          },
+          {
+            "number": 208,
+            "title": "fix(indexer): don't resume the parent session to summarize a subagent (#205)",
+            "merged_at": "2026-11-22T20:13:34Z"
+          },
+          {
+            "number": 168,
+            "title": "fix(parser): harness-injected user lines must not split an exchange (Claude isMeta, Codex wrappers)",
+            "merged_at": "2026-11-22T20:13:28Z"
+          },
+          {
+            "number": 175,
+            "title": "fix(parser): index current OMP sessions (title slot, non-message tree nodes)",
+            "merged_at": "2026-11-22T20:13:22Z"
+          },
+          {
+            "number": 186,
+            "title": "Make the test suite pass on Windows",
+            "merged_at": "2026-11-22T20:13:17Z"
+          },
+          {
+            "number": 172,
+            "title": "fix: move better-sqlite3 to N-API and exercise vector MCP path",
+            "merged_at": "2026-11-22T20:13:11Z"
+          },
+          {
+            "number": 171,
+            "title": "fix(cli): self-heal missing deps in the sync/dispatcher entry point",
+            "merged_at": "2026-11-22T20:13:06Z"
+          },
+          {
+            "number": 209,
+            "title": "fix(install): install runtime dependencies only (--omit=dev) (#203)",
+            "merged_at": "2026-11-22T20:13:00Z"
+          },
+          {
+            "number": 211,
+            "title": "fix(windows): hide console windows of spawned child processes",
+            "merged_at": "2026-11-22T20:12:56Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/episodic-memory"
+      },
+      "obra/iMessagePrinter": {
+        "commits": 18,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 18
+          }
+        ],
+        "loc_added": 4648,
+        "loc_removed": 477,
+        "merged_prs": [],
+        "tagged_releases": [
+          {
+            "tag": "v1.1.1",
+            "name": "iMessagePrinter v1.1.1",
+            "published_at": "2026-11-24T20:51:23Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v1.1.0",
+            "name": "iMessagePrinter v1.1.0",
+            "published_at": "2026-11-24T19:53:44Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v1.1.1 published 2026-11-24T20:51:23Z; tagged release v1.1.0 published 2026-11-24T19:53:44Z",
+        "description": "macOS app to browse iMessage conversations and export them as formatted PDFs",
+        "html_url": "https://github.com/obra/iMessagePrinter"
+      },
+      "obra/muse-skills": {
+        "commits": 4,
+        "authors": [
+          {
+            "name": "file-integrity",
+            "count": 4
+          }
+        ],
+        "loc_added": 27364,
+        "loc_removed": 8658,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/muse-skills"
+      },
+      "obra/superpowers": {
+        "commits": 0,
+        "authors": [],
+        "loc_added": 0,
+        "loc_removed": 0,
+        "merged_prs": [
+          {
+            "number": 2658,
+            "title": "fix(codex): emit portal-compatible release metadata",
+            "merged_at": "2026-11-24T23:38:56Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "html_url": "https://github.com/obra/superpowers"
+      },
+      "obra/superpowers-marketplace": {
+        "commits": 3,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 2
+          },
+          {
+            "name": "MachinePainting",
+            "count": 1
+          }
+        ],
+        "loc_added": 42,
+        "loc_removed": 2,
+        "merged_prs": [
+          {
+            "number": 15,
+            "title": "fix: add missing author fields to marketplace plugin entries",
+            "merged_at": "2026-11-22T21:06:16Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Curated Claude Code plugin marketplace",
+        "html_url": "https://github.com/obra/superpowers-marketplace"
+      }
+    },
+    "cutoff": "2026-11-27T23:06:13+00:00",
+    "prev_cutoff": "2026-11-20T23:05:00+00:00"
   }
 }

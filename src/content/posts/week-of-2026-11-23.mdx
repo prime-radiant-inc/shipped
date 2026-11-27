@@ -1,0 +1,132 @@
+---
+title: "evener launches iPhone Duo across four patch releases, sccache debuts as Prime Radiant's new fork of Mozilla's compiler cache, and iMessagePrinter adds Word export in two tagged releases"
+week: "Week of November 23, 2026"
+dateStart: 2026-11-23
+dateEnd: 2026-11-29
+pubDate: 2026-11-27
+summary: "Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. prime-radiant-inc/evener tags four patch releases (v0.3.31-v0.3.34), headlined by a new dual-pane iPhone layout called Duo with Liquid Glass support on iOS 26 and later. prime-radiant-inc/sccache launches as a new repo: a Prime Radiant fork of Mozilla's sccache, released as v0.20.1-primeradiant.1. obra/iMessagePrinter ships Word/.docx export across two tagged releases, v1.1.0 and v1.1.1."
+draft: false
+---
+
+import WeekSummary from '../../components/WeekSummary.astro';
+import RepoStat from '../../components/RepoStat.astro';
+
+**`prime-radiant-inc/evener`** tags four patch releases this window (**v0.3.31** through **v0.3.34**), headlined by **v0.3.31**'s new iPhone "Duo" layout: the iPhone app now opens the mobile workspace served live by its paired hub, with iOS share-sheet integration, keyboard dictation, foreground alerts, and local storage for drafts and pending sends; on iOS 26 and later it adopts Apple's Liquid Glass system chrome, and on larger or unfolded devices the unfolded display can show the Sessions list beside the conversation. **`prime-radiant-inc/sccache`** launches as a new repo: a Prime Radiant fork of Mozilla's `sccache`, tagged **v0.20.1-primeradiant.1** the same day it was created. **`obra/iMessagePrinter`** ships Word/`.docx` export alongside its existing PDF export, across two tagged releases, **v1.1.0** and **v1.1.1**. This week is still open: the data below runs cutoff-to-cutoff through Friday evening, not the full calendar week.
+
+<section class="summary">
+
+<WeekSummary week="2026-11-23" />
+
+<p class="cutoff-note">Commit identities include bot accounts.</p>
+
+</section>
+
+<section class="featured">
+
+## Featured
+
+<article class="repo">
+
+### [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener)
+
+<p class="repo-desc">A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.</p>
+
+<RepoStat org="prime-radiant-inc" name="evener" week="2026-11-23" />
+
+Four patch releases this window (**v0.3.31** through **v0.3.34**), headlined by **v0.3.31**'s new iPhone "Duo" layout: the iPhone app now opens the mobile workspace served live by its paired hub, with iOS share-sheet integration, keyboard dictation, foreground alerts, and local storage for drafts and pending sends. On iOS 26 and later it adopts Apple's Liquid Glass system chrome (Glass-HQ for the hosted composer and menus) and respects Reduce Transparency; on larger or unfolded devices, session actions follow the system toolbar as the device folds or rotates, and the unfolded display can show the Sessions list beside the conversation — the dual-pane layout the release is named for. Three fast-follow patches (**v0.3.32** through **v0.3.34**) polish that same surface: unifying round action-icon styling across desktop and mobile, keeping Duo session actions and navigation anchored to a consistent edge/rail as the list folds and unfolds, aligning the shared glass UI across Apple browsers, and a Safari-specific fix for reading the correct keyboard-inset viewport height. Beyond the release line, the broader week's work continued across several fronts: a redesigned multi-tab Overview (a Links view, a calmer About section, an inline Goal editor), hub Settings work (built-in skill directories surfaced, automatic reconnection of previously-attached remote hubs, broken-provider inspect/repair/remove tooling, a Hub-updates/resident-daemons redesign), a new GitHub Copilot subscriptions provider, a Google-side migration to the Interactions API (retiring `google-vertex-express`), retry-safe idempotent `thread/start`, `read_file` v2 (paging, line clamping, tail reads), an atomic single-file multi-edit tool, a `communicate()` API refactor (quiet `{}` yields, removing `end_reason`), and an expansion of in-session search covering tool calls, notification cards, system notices, steers/human-notes/memory-refreshes, and thoughts/action rows. Primary author: **Jesse Vincent (staff, `obra`)**. Two other identities touched this repo this window, each a low-digit contribution: outside contributor **Asish** (`NopeCharon`), and routine `dependabot[bot]` version bumps.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/sccache](https://github.com/prime-radiant-inc/sccache)
+
+<p class="repo-desc">Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.</p>
+
+<RepoStat org="prime-radiant-inc" name="sccache" week="2026-11-23" />
+
+Brand-new repo this window: a Prime Radiant fork of Mozilla's `sccache`, tagged **v0.20.1-primeradiant.1** with its own release workflow the same day it was created. Most of the fork's commits are not Prime Radiant's own work: reading the subjects (basedir handling read from the compile environment, non-UTF8 basedir support, a review-feedback follow-up), these read as upstream `sccache` maintainer **Mikhail f. Shiryaev**'s (`Felixoid`) own patches, landed on the fork's `primeradiant` default branch rather than authored for Prime Radiant — outside, and more upstream work carried along by the fork's creation than a contribution to Prime Radiant itself. The actual fork setup — the version bump to `0.20.1-primeradiant.1`, the release workflow, and a commit explaining why the fork exists — is **Jesse Vincent**'s (staff, `obra`).
+
+</article>
+
+<article class="repo">
+
+### [obra/iMessagePrinter](https://github.com/obra/iMessagePrinter)
+
+<p class="repo-desc">macOS app to browse iMessage conversations and export them as formatted PDFs.</p>
+
+<RepoStat org="obra" name="iMessagePrinter" week="2026-11-23" />
+
+A feature release window: Word/`.docx` export joins the existing PDF export, sharing the same underlying data pipeline (a package writer and zip packager, embedded images, a chronological-timeline renderer, a fixture-tested export planner and progress estimator, and a benchmark baseline), with a modal export flow that reports progress and supports cancellation. Alongside that: bulk-fetching and parallelizing attachment/image fetches for performance, and a documentation pass covering the Word-export design (including a revision narrowing scope to "this conversation only" and a design-review resolution) and benchmark results. Shipped as two tagged releases, **v1.1.0** and **v1.1.1** (the latter adding full date/time display on every exported message). Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+</section>
+
+<section class="second-tier">
+
+## Also shipped
+
+<article class="repo">
+
+### [prime-radiant-inc/everyharness](https://github.com/prime-radiant-inc/everyharness)
+
+<p class="repo-desc">Generate a coding-agent plugin for every harness from one config file.</p>
+
+<RepoStat org="prime-radiant-inc" name="everyharness" week="2026-11-23" />
+
+One merged PR synthesizing OpenCode V2 support: registering V2 agents and covering all three session hooks. Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [obra/dotfiles](https://github.com/obra/dotfiles)
+
+<p class="repo-desc">Jesse's personal dotfiles.</p>
+
+<RepoStat org="obra" name="dotfiles" week="2026-11-23" />
+
+A wide-ranging personal-tooling week: several new and updated Claude Code skills (archival-document hunting, maintaining-documentation planning, evidence-driven problem-solving, and auditing-codebase-debt with a first-come-first-served merge-lock/merge-queue mechanism), shell and git tooling fixes (sourcing installer env shims when present, an absolute path to `gh` in credential helpers), and assorted app-specific notes (`msgvault-archive` sync and daemon behavior, `clipfan` tmux-hook cleanup, `sprout` provider and model defaults, `roborev` hook-scope tightening, `tmux` server and resurrect configuration). Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [obra/episodic-memory](https://github.com/obra/episodic-memory)
+
+<p class="repo-desc">MCP server giving Claude a persistent, searchable memory of past conversations (no repository description set).</p>
+
+<RepoStat org="obra" name="episodic-memory" week="2026-11-23" />
+
+A run of merged fixes from outside contributors: an orphan-`.tmp`-file bug and missing index entries on archived conversations, a summarizer reply-validation gap, a subagent-resume bug in the indexer, a parser fix so harness-injected user lines (Claude's `isMeta`, Codex wrappers) don't wrongly split an exchange, parser coverage for current OMP sessions, a Windows test-suite portability fix, a migration of `better-sqlite3` to N-API (exercising the vector MCP path), a production-install fix to skip dev dependencies, a CLI self-heal for missing dependencies in the sync/dispatcher entry point, and a Windows fix to hide spawned child-process console windows. Every commit this window is from a distinct outside contributor: **Robin Denis** (`RoJLD`), **Mike Bishop** (`MikeBishop`), **Victor Naumik** (`vicnaum`), **Máté Rémiás** (`materemias`), **Steven Molen** (`darthmolen`), **Pelmoggian** (`Pelmog`), **Sam Stull** (`SamStull9007`), **Borcioo**, and **Thanakrit Dangsuwan** (`thana249`).
+
+</article>
+
+<article class="repo">
+
+### [obra/superpowers](https://github.com/obra/superpowers)
+
+<p class="repo-desc">An agentic skills framework and software-development methodology.</p>
+
+<RepoStat org="obra" name="superpowers" week="2026-11-23" />
+
+One merged PR, with no commit landing inside this window itself (a boundary artifact, not a data gap): emitting portal-compatible release metadata for the Codex integration. No commit author is attributable from this window's data.
+
+</article>
+
+<article class="repo">
+
+### [obra/superpowers-marketplace](https://github.com/obra/superpowers-marketplace)
+
+<p class="repo-desc">A curated Claude Code plugin marketplace.</p>
+
+<RepoStat org="obra" name="superpowers-marketplace" week="2026-11-23" />
+
+An outside contributor's fix adds missing `author` fields to some marketplace plugin entries, alongside a same-day correction updating the recorded version for `private-journal-mcp` to 2.0.2. Outside contributor: **MachinePainting** (`machinepainting`). Merging/correcting author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<p class="caveat"><em>Three more active repos this window had no human commits to attribute, or are this blog's own tooling — not pictured above with their own stats. <code>prime-radiant-inc/claude-plugin-stats</code> (a daily scrape of Claude Code plugin install stats) is bot-only, all under <code>github-actions[bot]</code>. <code>prime-radiant-inc/terminal-bench-analysis</code> got one bot commit regenerating its README with no new data, also under <code>github-actions[bot]</code>. <code>obra/muse-skills</code>' commits are again dated daily "skills snapshot" entries under a git identity called <code>file-integrity</code>, which has no linked GitHub account — still unconfirmed whether a human is behind it. Separately, <code>prime-radiant-inc/shipped</code> — this repo — committed Ada Sen's fix/draft pair for last week's post (the evener commit-count-gap fix and the original draft, which itself bundled in committing the previous week's raw recon-derived <code>weekly-stats.json</code> dump); its line-count chip is suppressed here for the same kind of reason as past weeks' data-dump cells. Sole author: Ada Sen (staff).</em></p>
+
+</section>
