@@ -5,7 +5,15 @@
   <link href="https://prime-radiant-inc.github.io/shipped/feed.xml" rel="self" />
   <link href="https://prime-radiant-inc.github.io/shipped/" />
   <id>https://prime-radiant-inc.github.io/shipped/</id>
-  <updated>2026-11-20T00:00:00.000Z</updated>
+  <updated>2026-11-27T00:00:00.000Z</updated>
+  <entry>
+    <title>evener launches iPhone Duo across four patch releases, sccache debuts as Prime Radiant&apos;s new fork of Mozilla&apos;s compiler cache, and iMessagePrinter adds Word export in two tagged releases</title>
+    <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-11-23" />
+    <id>https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-11-23</id>
+    <updated>2026-11-27T00:00:00.000Z</updated>
+    <published>2026-11-27T00:00:00.000Z</published>
+    <summary>Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. prime-radiant-inc/evener tags four patch releases (v0.3.31-v0.3.34), headlined by a new dual-pane iPhone layout called Duo with Liquid Glass support on iOS 26 and later. prime-radiant-inc/sccache launches as a new repo: a Prime Radiant fork of Mozilla&apos;s sccache, released as v0.20.1-primeradiant.1. obra/iMessagePrinter ships Word/.docx export across two tagged releases, v1.1.0 and v1.1.1.</summary>
+  </entry>
   <entry>
     <title>Simon Willison&apos;s external-sandbox family tags three hardening releases locking the managed proxy down by default, and evener posts a release-free week of quota-wait, reasoning-replay, and test-suite cleanup</title>
     <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-11-16" />
