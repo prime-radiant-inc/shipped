@@ -143,9 +143,10 @@ Liquid Glass mobile layout), Read-It-Later / Saved queue with offline PWA
 support, a durable Postgres job queue, a later migration from Postgres to
 SQLite (WAL mode, FTS5, an `int8` vector index) for single-container
 deployability, a public marketing/tour static site (merged PR #6, published
-to GitHub Pages), and — landing last in the window — a full authentication
-system (WebAuthn passkeys plus an RFC 8628 device-code flow, session
-management, rate limiting). Sole author: **Jesse Vincent (staff, `obra`)**.
+to GitHub Pages), and, closing out its run in this window on December 1, a
+full authentication system (WebAuthn passkeys plus an RFC 8628 device-code
+flow, session management, rate limiting). Sole author: **Jesse Vincent
+(staff, `obra`)**.
 
 **`obra/personal-agent-tooling`** — also brand-new, created 2026-12-04 (the
 window's final day), renamed once in-window from an earlier working name.
