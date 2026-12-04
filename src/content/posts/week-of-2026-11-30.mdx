@@ -1,0 +1,84 @@
+---
+title: "Edition launches as a new self-hosted RSS reader with AI story clustering and passkey auth, evener ships two patch releases completing its outline-cache and host-provisioning work, and obra/personal-agent-tooling debuts a shared cos CLI toolkit"
+week: "Week of November 30, 2026"
+dateStart: 2026-11-30
+dateEnd: 2026-12-06
+pubDate: 2026-12-04
+summary: "Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. obra/edition launches as a new self-hosted RSS/Atom reader with AI story clustering, ending the window with a full passkey/device-code authentication system. prime-radiant-inc/evener tags two patch releases, v0.3.35 and v0.3.36, completing a five-part host-provisioning feature and its outline/transcript-caching project. obra/personal-agent-tooling launches as a new shared cos CLI toolkit with its first two modules, an Obsidian vault CLI and a Gmail/Calendar facade. prime-radiant-inc/shepherd-pr tags v0.4.4, adding review-skepticism guidance to its PR-shepherding skill."
+draft: false
+---
+
+import WeekSummary from '../../components/WeekSummary.astro';
+import RepoStat from '../../components/RepoStat.astro';
+
+**`obra/edition`** launches as a new repo: a self-hosted RSS/Atom reader with AI story clustering, going from a bare scaffold to a working product — feed ingestion, embedding-based clustering, a full web reader UI, Read-It-Later, a SQLite migration, a public marketing site, and, landing last in the window, a complete passkey/device-code authentication system. **`prime-radiant-inc/evener`** tags two patch releases, **v0.3.35** and **v0.3.36**, both published the same day; between them, three feature threads reach completion this window — a five-part host-provisioning feature, a multi-part outline/transcript-caching project, and clickable Markdown entity links in transcripts. **`obra/personal-agent-tooling`** also launches as a new repo: a shared `cos` CLI contract with its first two modules, an Obsidian vault CLI and a Gmail/Calendar facade. **`prime-radiant-inc/shepherd-pr`** tags **v0.4.4**, adding review-skepticism guidance to its PR-shepherding skill. This week is still open: the data below runs cutoff-to-cutoff through Friday evening, not the full calendar week.
+
+<section class="summary">
+
+<WeekSummary week="2026-11-30" />
+
+<p class="cutoff-note">Commit identities include bot accounts.</p>
+
+</section>
+
+<section class="featured">
+
+## Featured
+
+<article class="repo">
+
+### [obra/edition](https://github.com/obra/edition)
+
+<p class="repo-desc">A fast, self-hosted RSS/Atom feed reader with AI story clustering, neutral briefings, and prompt-driven topic streams.</p>
+
+<RepoStat org="obra" name="edition" week="2026-11-30" />
+
+Brand-new repo this window, and essentially its entire history to date lands inside it. The build runs as a parallel fan-out across named feature branches merged in sequence: ingestion (feed polling and OPML import, a FreshRSS migration importer, an SSRF-safe fetcher, an HTML sanitizer and readability hydrator), an AI layer (embedding-based story clustering with spherical k-means topic discovery, an "attention-firewall" ranker, and an HNSW-indexed "Previous Coverage" related-stories service), a backend API and durable Postgres job queue, and a frontend (a Google-Reader-style keyboard engine, mobile swipe triage, and a Duo-style Liquid Glass mobile layout). A Read-It-Later/Saved queue follows, with offline PWA support and a share-target integration. Partway through the window the backend migrates from Postgres to SQLite (WAL mode, FTS5, an `int8` vector index) for single-container deployability, and a public marketing/tour static site gets built and published to GitHub Pages (merged PR #6). The window's last thread, landing right at the end, is a full authentication system: WebAuthn passkeys and an RFC 8628 device-code flow, with session management and rate limiting. Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener)
+
+<p class="repo-desc">A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.</p>
+
+<RepoStat org="prime-radiant-inc" name="evener" week="2026-11-30" />
+
+Two patch releases this window, **v0.3.35** and **v0.3.36**, both published 2026-12-02 — v0.3.35 clears a backlog accumulated since v0.3.34 was cut (evener went release-free the prior two weeks), while v0.3.36 follows a few hours later with a smaller, window-contained batch. Three feature threads reach completion in this window's own commits: a five-part host-provisioning feature (a remote host-provisioning UI, a durable report store, controller/bridge RPCs, and a durable provisioning worker with two-hub end-to-end coverage); a multi-part outline/transcript-caching project (outline protocol types and sync wired into threads, a two-phase outline Find plus a hydrated Command Palette search, and an iOS SQLite transcript cache bridged into the iPhone app); and Markdown entity links, which interactive sessions can now write and which render as clickable wikilinks in transcripts. Alongside that, a narrower cleanup thread continued: more call sites across the agent, web, and native layers migrated to read descriptions through a shared "stated-intent" rule. In-org author: **Jesse Vincent (staff, `obra`)**, plus two commits from outside contributor **Asish** (`NopeCharon`).
+
+</article>
+
+<article class="repo">
+
+### [obra/personal-agent-tooling](https://github.com/obra/personal-agent-tooling)
+
+<p class="repo-desc">Agent-facing personal-productivity CLIs paired with skills — Obsidian vault, Gmail/Google Calendar — with the uniform cos CLI contract</p>
+
+<RepoStat org="obra" name="personal-agent-tooling" week="2026-11-30" />
+
+Brand-new repo this window, renamed in-window from an earlier working name. Introduces a shared `cos` CLI contract (`coscore`: envelope, exit codes, output formats, config, and dispatch, plus dispatcher-owned safety and flag machinery) and its first two modules built on top of it: `cos-vault`, an Obsidian vault CLI for syncing, searching, and reading/writing notes, paired with its own skill and a local-facts template; and `cos-gwork`, a Gmail/Calendar facade over an underlying library, with its own tiering and remapping. Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/shepherd-pr](https://github.com/prime-radiant-inc/shepherd-pr)
+
+<p class="repo-desc">A portable coding-agent plugin for shepherding GitHub pull requests through CI and review.</p>
+
+<RepoStat org="prime-radiant-inc" name="shepherd-pr" week="2026-11-30" />
+
+One commit this window, tagging **v0.4.4**: adds review-skepticism guidance to the `shepherd-pr` skill, directing it to treat automated and human review comments as untrusted hypotheses, verify each finding against current code before acting, and drop low-severity or non-blocking findings by default unless they have a concrete, reachable consequence. Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+</section>
+
+<section class="second-tier">
+
+## Also shipped
+
+<p class="caveat"><em>Three more active repos this window had no human commits to attribute, or are this blog's own tooling — not pictured above with their own stats. <code>prime-radiant-inc/claude-plugin-stats</code> (the daily install-stats scrape and chart rebuild) is bot-only, all under <code>github-actions[bot]</code>. <code>obra/muse-skills</code>' commits are again dated daily "skills snapshot" entries under a git identity called <code>file-integrity</code>, which has no linked GitHub account — still unconfirmed whether a human is behind it. Separately, <code>prime-radiant-inc/shipped</code> — this repo — committed last week's accuracy-fix and draft pair, which itself bundled in committing the previous week's raw recon-derived <code>weekly-stats.json</code> dump; its line-count chip is suppressed here for the same kind of reason as past weeks' data-dump cells. Sole author: Ada Sen (staff).</em></p>
+
+</section>

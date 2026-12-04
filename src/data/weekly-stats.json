@@ -40167,5 +40167,674 @@
     },
     "cutoff": "2026-11-27T23:06:13+00:00",
     "prev_cutoff": "2026-11-20T23:05:00+00:00"
+  },
+  "2026-11-30": {
+    "summary": {
+      "repos_active": 7,
+      "featured_count": 4,
+      "second_tier_count": 3,
+      "commits": 357,
+      "merged_prs": 99,
+      "loc_added": 312484,
+      "loc_removed": 208873,
+      "contributors": 5,
+      "tagged_releases": 3,
+      "commit_only_bumps": 0
+    },
+    "repos": {
+      "prime-radiant-inc/evener": {
+        "commits": 217,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 215
+          },
+          {
+            "name": "Asish",
+            "count": 2
+          }
+        ],
+        "loc_added": 192729,
+        "loc_removed": 195747,
+        "merged_prs": [
+          {
+            "number": 8357,
+            "title": "fix(agent): rename ask_user option detail to description",
+            "merged_at": "2026-12-04T23:00:55Z"
+          },
+          {
+            "number": 8358,
+            "title": "feat(agent): teach interactive sessions to write Markdown entity links (#8336)",
+            "merged_at": "2026-12-04T22:24:08Z"
+          },
+          {
+            "number": 8343,
+            "title": "fix(appwire-client,native,web): read three more description reads through the shared stated-intent rule",
+            "merged_at": "2026-12-04T21:28:04Z"
+          },
+          {
+            "number": 8344,
+            "title": "feat(web,appwire-client): render clickable entity wikilinks in transcripts (#8336)",
+            "merged_at": "2026-12-04T21:21:12Z"
+          },
+          {
+            "number": 8341,
+            "title": "fix(native): read a run step's stated intent through the shared trim rule",
+            "merged_at": "2026-12-04T21:08:25Z"
+          },
+          {
+            "number": 8355,
+            "title": "fix(web): advance an Older step past a verified preview in one press",
+            "merged_at": "2026-12-04T20:59:22Z"
+          },
+          {
+            "number": 8354,
+            "title": "fix(llm): freeze the decoded response when queueing the API attempt append",
+            "merged_at": "2026-12-04T20:52:38Z"
+          },
+          {
+            "number": 8342,
+            "title": "fix(hub): skip broken-default provider writes and classify dependent credentials by incoming scheme",
+            "merged_at": "2026-12-04T20:45:03Z"
+          },
+          {
+            "number": 8353,
+            "title": "docs(research): archive the code-mode RLM design, phase-1 plan, and auto-approval research",
+            "merged_at": "2026-12-04T20:34:35Z"
+          },
+          {
+            "number": 8350,
+            "title": "fix(web): hand a newer step's swept body to the transcript",
+            "merged_at": "2026-12-04T20:31:08Z"
+          },
+          {
+            "number": 8008,
+            "title": "feat(web): render whiteboard updates as prose and keep them searchable",
+            "merged_at": "2026-11-29T20:21:43Z"
+          },
+          {
+            "number": 8029,
+            "title": "Tighten web transcript spacing while keeping touch controls independent",
+            "merged_at": "2026-11-30T02:30:26Z"
+          },
+          {
+            "number": 8110,
+            "title": "Put progress first in the session hover card and Overview sidebar",
+            "merged_at": "2026-12-01T16:13:13Z"
+          },
+          {
+            "number": 7952,
+            "title": "feat(web): align session summary hover card with Overview About components",
+            "merged_at": "2026-11-28T22:00:57Z"
+          },
+          {
+            "number": 8040,
+            "title": "feat(hub): cross-platform published-channel deploys via remote-installer and hub/restart (2c)",
+            "merged_at": "2026-11-30T05:39:17Z"
+          },
+          {
+            "number": 8028,
+            "title": "feat(hub): use in-place evener/hub/restart for online push deploys and standalone restarts",
+            "merged_at": "2026-11-30T04:15:30Z"
+          },
+          {
+            "number": 7993,
+            "title": "feat(hub-ui): structured host diagnostics UI (shared web workspace)",
+            "merged_at": "2026-11-29T07:22:23Z"
+          },
+          {
+            "number": 7958,
+            "title": "feat(hub): structured host failure diagnostics and latest operation queries (1a/4)",
+            "merged_at": "2026-11-29T05:14:43Z"
+          },
+          {
+            "number": 8269,
+            "title": "test(web): replace custom CDP browserguard suite with Playwright E2E and web testing playbooks",
+            "merged_at": "2026-12-02T19:32:59Z"
+          },
+          {
+            "number": 8125,
+            "title": "feat(hub): plan-time evener_path drift detection and safe running-path adoption",
+            "merged_at": "2026-12-01T08:16:15Z"
+          },
+          {
+            "number": 8074,
+            "title": "feat(hub,ui): HostHealAction diagnostics, plan-time readiness checks, bare-argv ownership, and one-click healing UI (3a)",
+            "merged_at": "2026-12-01T00:26:27Z"
+          },
+          {
+            "number": 8063,
+            "title": "feat(hub): explicit one-time legacy-ssh-upgrade path for pre-endpoint hosts (Slice 2d)",
+            "merged_at": "2026-11-30T15:26:33Z"
+          },
+          {
+            "number": 7959,
+            "title": "fix(hub): controller disk-drift guard, terminal Ensure drift stops, and unified start time (2a)",
+            "merged_at": "2026-11-29T20:23:25Z"
+          },
+          {
+            "number": 8321,
+            "title": "prompt(agent): add nine-word simplicity ethos bullet (OE-1)",
+            "merged_at": "2026-12-03T23:32:00Z"
+          },
+          {
+            "number": 7986,
+            "title": "feat(web): anchor collapsed desktop and wide-tablet sidebar buttons inside top chrome without squeezing workspace",
+            "merged_at": "2026-11-29T04:01:03Z"
+          },
+          {
+            "number": 7996,
+            "title": "feat(web): move non-gutter Rail New session into footers and add cross-platform shellguard locks",
+            "merged_at": "2026-11-29T07:02:35Z"
+          },
+          {
+            "number": 7981,
+            "title": "feat(web): align mobile/tablet breakpoints and protect compact desktop dual sidebars",
+            "merged_at": "2026-11-29T05:17:30Z"
+          },
+          {
+            "number": 7980,
+            "title": "fix(web): clamp portaled overlays to safe gutters and polish touch reading chrome",
+            "merged_at": "2026-11-29T02:23:52Z"
+          },
+          {
+            "number": 7985,
+            "title": "feat(web): add Sheet dismissControl and align phone Sessions drawer toggle top-left",
+            "merged_at": "2026-11-29T03:48:56Z"
+          },
+          {
+            "number": 7983,
+            "title": "feat(web,native): align Duo native EdgeSessionToolbar slots and bridge Overview and New session",
+            "merged_at": "2026-11-29T05:03:33Z"
+          },
+          {
+            "number": 7976,
+            "title": "feat(web): bottom-anchor Duo PWA edge gutter rail and remove .inside drawer strip",
+            "merged_at": "2026-11-29T01:59:03Z"
+          },
+          {
+            "number": 7971,
+            "title": "fix(web): move desktop Overview hide toggle to inner seam and floor touch width",
+            "merged_at": "2026-11-29T00:07:58Z"
+          },
+          {
+            "number": 8270,
+            "title": "feat(native): align the iPhone app's buttons with the web UI (corner badge, Duo edge rail)",
+            "merged_at": "2026-12-02T17:22:57Z"
+          },
+          {
+            "number": 8261,
+            "title": "fix(labels): read a record's description through the shared stated-intent rule (#8196)",
+            "merged_at": "2026-12-02T14:07:10Z"
+          },
+          {
+            "number": 8252,
+            "title": "fix(web): wait for the replacement client's probe in the rail hydration test",
+            "merged_at": "2026-12-02T12:51:35Z"
+          },
+          {
+            "number": 8243,
+            "title": "fix(web): key spawn share receipts to tile identity alone",
+            "merged_at": "2026-12-02T12:11:44Z"
+          },
+          {
+            "number": 8197,
+            "title": "fix(appwire-client): delegateWords reads the one stated-intent rule",
+            "merged_at": "2026-12-01T23:40:36Z"
+          },
+          {
+            "number": 8194,
+            "title": "fix(appwire-client): truncateForDisplay keeps surrogate pairs whole (#8187)",
+            "merged_at": "2026-12-01T22:41:17Z"
+          },
+          {
+            "number": 8189,
+            "title": "fix(hub): keep a fetch cursor's journal with its retained item",
+            "merged_at": "2026-12-01T22:53:17Z"
+          },
+          {
+            "number": 8188,
+            "title": "docs(scenarios): /doc/image proxies host-qualified sessions",
+            "merged_at": "2026-12-01T22:00:03Z"
+          },
+          {
+            "number": 8186,
+            "title": "fix(appwire-client): clip() no longer splits a UTF-16 surrogate pair",
+            "merged_at": "2026-12-01T21:14:01Z"
+          },
+          {
+            "number": 8192,
+            "title": "refactor(appwire-client): give the intent argument's disposition one owner",
+            "merged_at": "2026-12-01T22:22:06Z"
+          },
+          {
+            "number": 8185,
+            "title": "fix(native,web): show a failed notes_agent_set call's arguments on both surfaces",
+            "merged_at": "2026-12-01T21:03:44Z"
+          },
+          {
+            "number": 8178,
+            "title": "fix(native): clip an agent note at the shared tool-body budget",
+            "merged_at": "2026-12-01T19:35:09Z"
+          },
+          {
+            "number": 8174,
+            "title": "fix(web): keep a promoted served preview's thumbnail when the page reloads",
+            "merged_at": "2026-12-01T19:43:34Z"
+          },
+          {
+            "number": 8170,
+            "title": "fix(native): paint a note call's intent and leftover arguments",
+            "merged_at": "2026-12-01T18:20:09Z"
+          },
+          {
+            "number": 8254,
+            "title": "fix(apptranscript): tone a failed watch delivery as warning (#8214)",
+            "merged_at": "2026-12-02T13:43:03Z"
+          },
+          {
+            "number": 8251,
+            "title": "fix(web): unmount a reduced-motion shell edge in the closing commit (#8137)",
+            "merged_at": "2026-12-02T12:44:30Z"
+          },
+          {
+            "number": 8184,
+            "title": "docs(scenarios): re-derive the output-image cards' code anchors",
+            "merged_at": "2026-12-01T20:23:30Z"
+          },
+          {
+            "number": 8182,
+            "title": "fix(hub): accept a short build stamp only when its commit is unambiguous (#8141)",
+            "merged_at": "2026-12-01T20:42:07Z"
+          },
+          {
+            "number": 8149,
+            "title": "fix(web): keep a served queue preview's thumbnail through Steer now",
+            "merged_at": "2026-12-01T12:03:29Z"
+          },
+          {
+            "number": 8169,
+            "title": "refactor(agent): drop the dead Stop-vetoed turn mark",
+            "merged_at": "2026-12-01T18:10:20Z"
+          },
+          {
+            "number": 8160,
+            "title": "fix(hub): resolve a cold read's journal by the threadId it names",
+            "merged_at": "2026-12-01T18:43:05Z"
+          },
+          {
+            "number": 8158,
+            "title": "fix(ios): keep a superseded destination's sharePlaced from aborting the owner's stream",
+            "merged_at": "2026-12-01T16:29:18Z"
+          },
+          {
+            "number": 8152,
+            "title": "fix(agent): accept the null compact_context arguments its descriptions promise",
+            "merged_at": "2026-12-01T15:04:58Z"
+          },
+          {
+            "number": 8153,
+            "title": "perf(hub): decode call arguments only for file tools and resolve outline candidates once",
+            "merged_at": "2026-12-01T15:17:57Z"
+          },
+          {
+            "number": 8145,
+            "title": "fix(native): paint the agent's note in notes_agent_set step evidence",
+            "merged_at": "2026-12-01T10:53:22Z"
+          },
+          {
+            "number": 8135,
+            "title": "fix(appwire-client): a wrong-typed compact_context note never reads as a clear",
+            "merged_at": "2026-12-01T08:55:34Z"
+          },
+          {
+            "number": 8131,
+            "title": "fix(hub): keep the relay target of a read that dies before its connection (#8092)",
+            "merged_at": "2026-12-01T09:28:49Z"
+          },
+          {
+            "number": 8253,
+            "title": "fix(transcript): a file tool's summary target is a path only when named",
+            "merged_at": "2026-12-02T13:07:35Z"
+          },
+          {
+            "number": 8213,
+            "title": "fix(apptranscript): classify watch-send deliveries as watch notifications",
+            "merged_at": "2026-12-02T04:08:44Z"
+          },
+          {
+            "number": 8098,
+            "title": "fix(web): keep a mid-flight palette arrow pick when older search settles",
+            "merged_at": "2026-12-01T03:38:03Z"
+          },
+          {
+            "number": 8086,
+            "title": "fix(appsource): serve retained complete item pages while a host is detached",
+            "merged_at": "2026-12-01T00:45:11Z"
+          },
+          {
+            "number": 8093,
+            "title": "fix(apptranscript): advertise output images only from shell, exec, and patch results",
+            "merged_at": "2026-12-01T03:11:54Z"
+          },
+          {
+            "number": 8203,
+            "title": "fix(web): track every iPhone share's receipt separately in New Session",
+            "merged_at": "2026-12-02T01:44:23Z"
+          },
+          {
+            "number": 8122,
+            "title": "fix(ios): stream a retargeted file share into its chosen conversation",
+            "merged_at": "2026-12-01T07:15:05Z"
+          },
+          {
+            "number": 8231,
+            "title": "fix(web): settle iPhone file shares by attachment identity, not marker number",
+            "merged_at": "2026-12-02T06:35:11Z"
+          },
+          {
+            "number": 8227,
+            "title": "fix(web): report an unreachable owning hub in the model chooser (#8044)",
+            "merged_at": "2026-12-02T06:14:29Z"
+          },
+          {
+            "number": 8205,
+            "title": "fix(web): resolve collapsed system-notice summary via member aliases on split-turn prepend",
+            "merged_at": "2026-12-02T01:11:54Z"
+          },
+          {
+            "number": 8202,
+            "title": "fix(web): let the recorded touch direction decide the reading-chrome height discard (#8046)",
+            "merged_at": "2026-12-02T00:57:52Z"
+          },
+          {
+            "number": 8198,
+            "title": "fix(web): gate the raster-to-file fallback's marker rewrite on draft ownership (#8041)",
+            "merged_at": "2026-12-01T23:30:32Z"
+          },
+          {
+            "number": 8208,
+            "title": "fix(web): transcript follow-ups from the #7970 review (#8033)",
+            "merged_at": "2026-12-02T03:21:24Z"
+          },
+          {
+            "number": 8127,
+            "title": "fix(web): keep a daemon-supplied queue preview's image bytes through Steer now",
+            "merged_at": "2026-12-01T07:47:13Z"
+          },
+          {
+            "number": 8126,
+            "title": "fix(web): render inherited fork rows' file chips as inert markers",
+            "merged_at": "2026-12-01T07:38:22Z"
+          },
+          {
+            "number": 8119,
+            "title": "fix(web): label a DocPane binary with the whole file's size",
+            "merged_at": "2026-12-01T06:42:56Z"
+          },
+          {
+            "number": 8081,
+            "title": "fix(appwire-client): count file items as composer input for held drains (#8039)",
+            "merged_at": "2026-12-01T01:04:23Z"
+          },
+          {
+            "number": 8250,
+            "title": "fix(web,agent): state real pending file size on cross-client chips",
+            "merged_at": "2026-12-02T12:56:05Z"
+          },
+          {
+            "number": 8143,
+            "title": "fix(web): retire outgoing document storage before shellguard measures (#8031)",
+            "merged_at": "2026-12-01T10:31:52Z"
+          },
+          {
+            "number": 8116,
+            "title": "fix(hub): answer a cold mutation status from the replacement session's journal (#8024)",
+            "merged_at": "2026-12-01T06:20:24Z"
+          },
+          {
+            "number": 8113,
+            "title": "fix(agent): store re-encoded inline images under their encoded type's extension",
+            "merged_at": "2026-12-01T05:30:41Z"
+          },
+          {
+            "number": 8211,
+            "title": "fix(web): keep all six Overview tabs visible at the compact width",
+            "merged_at": "2026-12-02T02:57:37Z"
+          },
+          {
+            "number": 8210,
+            "title": "fix(tool-fluency): keep the person brief out of the probe sandbox (#8001)",
+            "merged_at": "2026-12-02T04:35:19Z"
+          },
+          {
+            "number": 8195,
+            "title": "fix(web): clear a retention-compacted host operation on an empty latest read (#7997)",
+            "merged_at": "2026-12-01T23:24:03Z"
+          },
+          {
+            "number": 8115,
+            "title": "fix(hub): accept a short build stamp that names the on-disk revision",
+            "merged_at": "2026-12-01T05:57:43Z"
+          },
+          {
+            "number": 8106,
+            "title": "fix(web,native): read a rejected note and a result-only clear correctly",
+            "merged_at": "2026-12-01T04:55:50Z"
+          },
+          {
+            "number": 8201,
+            "title": "test(web): pin the mermaid placeholder to the reading column's width (#7994)",
+            "merged_at": "2026-12-02T00:24:44Z"
+          },
+          {
+            "number": 8104,
+            "title": "fix(web): fold Technical details again when a host failure is replaced",
+            "merged_at": "2026-12-01T04:30:53Z"
+          },
+          {
+            "number": 8095,
+            "title": "fix(execenv): match old_string ending with a trailing newline in edit_file fallback",
+            "merged_at": "2026-12-01T02:56:25Z"
+          },
+          {
+            "number": 8084,
+            "title": "test(web): sync the caret before typing in the last two spawn focus-timer sites",
+            "merged_at": "2026-12-01T00:12:34Z"
+          },
+          {
+            "number": 8230,
+            "title": "fix(web): wrap long code paths and URLs inside markdown table cells",
+            "merged_at": "2026-12-02T07:15:49Z"
+          },
+          {
+            "number": 8226,
+            "title": "fix(web): span the failed tool-call surface and folded-run wash over the icon rail (#7781)",
+            "merged_at": "2026-12-02T05:27:16Z"
+          },
+          {
+            "number": 8216,
+            "title": "refactor(web): remove PathField's unused prominent variant",
+            "merged_at": "2026-12-02T04:18:57Z"
+          },
+          {
+            "number": 8090,
+            "title": "test(agent): wait for the warm generation release before reserving attention (#7832)",
+            "merged_at": "2026-12-01T02:05:51Z"
+          },
+          {
+            "number": 8088,
+            "title": "test(evener): follow the durable queue when the residual fixture cancels or drains (#7808)",
+            "merged_at": "2026-12-01T01:43:58Z"
+          },
+          {
+            "number": 8234,
+            "title": "mobile-native: scroll and highlight individual Find matches inside tall details groups",
+            "merged_at": "2026-12-02T11:08:17Z"
+          },
+          {
+            "number": 8233,
+            "title": "fix(native): render ask_user questions through the markdown pipeline",
+            "merged_at": "2026-12-02T07:38:28Z"
+          },
+          {
+            "number": 8224,
+            "title": "fix(web): compose markdown h1/h2 with caption-sized hosts",
+            "merged_at": "2026-12-02T05:46:03Z"
+          },
+          {
+            "number": 8218,
+            "title": "fix(hub): make job_list discovery pageable and name hub argument defects",
+            "merged_at": "2026-12-02T07:27:45Z"
+          }
+        ],
+        "tagged_releases": [
+          {
+            "tag": "v0.3.36",
+            "name": "v0.3.36",
+            "published_at": "2026-12-02T17:28:46Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.35",
+            "name": "v0.3.35",
+            "published_at": "2026-12-02T12:49:03Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v0.3.36 published 2026-12-02T17:28:46Z; tagged release v0.3.35 published 2026-12-02T12:49:03Z",
+        "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.",
+        "html_url": "https://github.com/prime-radiant-inc/evener"
+      },
+      "prime-radiant-inc/claude-plugin-stats": {
+        "commits": 9,
+        "authors": [
+          {
+            "name": "github-actions[bot]",
+            "count": 9
+          }
+        ],
+        "loc_added": 2878,
+        "loc_removed": 3288,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Daily scrape of Claude Code plugin install stats",
+        "html_url": "https://github.com/prime-radiant-inc/claude-plugin-stats"
+      },
+      "prime-radiant-inc/shipped": {
+        "commits": 2,
+        "authors": [
+          {
+            "name": "Ada Sen",
+            "count": 2
+          }
+        ],
+        "loc_added": 3409,
+        "loc_removed": 2,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "A weekly log of what Prime Radiant and obra shipped.",
+        "html_url": "https://github.com/prime-radiant-inc/shipped",
+        "loc_suppressed": true
+      },
+      "prime-radiant-inc/shepherd-pr": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 1
+          }
+        ],
+        "loc_added": 76,
+        "loc_removed": 32,
+        "merged_prs": [],
+        "tagged_releases": [
+          {
+            "tag": "v0.4.4",
+            "name": "v0.4.4",
+            "published_at": "2026-12-03T05:32:17Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v0.4.4 published 2026-12-03T05:32:17Z",
+        "description": "A portable coding-agent plugin for shepherding GitHub pull requests through CI and review.",
+        "html_url": "https://github.com/prime-radiant-inc/shepherd-pr"
+      },
+      "obra/edition": {
+        "commits": 113,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 113
+          }
+        ],
+        "loc_added": 106466,
+        "loc_removed": 9474,
+        "merged_prs": [
+          {
+            "number": 6,
+            "title": "Publish the Edition website on GitHub Pages",
+            "merged_at": "2026-11-30T23:57:01Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "created this week (2026-11-28T08:48:24Z)",
+        "description": "A fast, self-hosted RSS/Atom feed reader with AI story clustering, neutral briefings, and prompt-driven topic streams.",
+        "html_url": "https://github.com/obra/edition"
+      },
+      "obra/muse-skills": {
+        "commits": 5,
+        "authors": [
+          {
+            "name": "file-integrity",
+            "count": 5
+          }
+        ],
+        "loc_added": 3848,
+        "loc_removed": 210,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/muse-skills"
+      },
+      "obra/personal-agent-tooling": {
+        "commits": 10,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 10
+          }
+        ],
+        "loc_added": 6487,
+        "loc_removed": 122,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "created this week (2026-12-04T21:40:00Z)",
+        "description": "Agent-facing personal-productivity CLIs paired with skills \u2014 Obsidian vault, Gmail/Google Calendar \u2014 with the uniform cos CLI contract",
+        "html_url": "https://github.com/obra/personal-agent-tooling"
+      }
+    },
+    "cutoff": "2026-12-04T23:03:47+00:00",
+    "prev_cutoff": "2026-11-27T23:06:13+00:00"
   }
 }
