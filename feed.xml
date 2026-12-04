@@ -5,7 +5,15 @@
   <link href="https://prime-radiant-inc.github.io/shipped/feed.xml" rel="self" />
   <link href="https://prime-radiant-inc.github.io/shipped/" />
   <id>https://prime-radiant-inc.github.io/shipped/</id>
-  <updated>2026-11-27T00:00:00.000Z</updated>
+  <updated>2026-12-04T00:00:00.000Z</updated>
+  <entry>
+    <title>Edition launches as a new self-hosted RSS reader with AI story clustering and passkey auth, evener ships two patch releases completing its outline-cache and host-provisioning work, and obra/personal-agent-tooling debuts a shared cos CLI toolkit</title>
+    <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-11-30" />
+    <id>https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-11-30</id>
+    <updated>2026-12-04T00:00:00.000Z</updated>
+    <published>2026-12-04T00:00:00.000Z</published>
+    <summary>Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. obra/edition launches as a new self-hosted RSS/Atom reader with AI story clustering, closing out its run in this window on December 1 with a full passkey/device-code authentication system. prime-radiant-inc/evener tags two patch releases, v0.3.35 and v0.3.36, completing a five-part host-provisioning feature and its outline/transcript-caching project. obra/personal-agent-tooling launches as a new shared cos CLI toolkit with its first two modules, an Obsidian vault CLI and a Gmail/Calendar facade. prime-radiant-inc/shepherd-pr tags v0.4.4, adding review-skepticism guidance to its PR-shepherding skill.</summary>
+  </entry>
   <entry>
     <title>evener launches iPhone Duo across four patch releases, sccache debuts as Prime Radiant&apos;s new fork of Mozilla&apos;s compiler cache, and iMessagePrinter adds Word export in two tagged releases</title>
     <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-11-23" />
