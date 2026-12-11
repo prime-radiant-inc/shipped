@@ -1,0 +1,158 @@
+---
+title: "evener ships five patch releases as its Code Mode build-out lands end-to-end, three new repos debut — model-capabilities, tack, and feedback — and edition's Social Voices reaches release"
+week: "Week of December 7, 2026"
+dateStart: 2026-12-07
+dateEnd: 2026-12-13
+pubDate: 2026-12-11
+summary: "Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. prime-radiant-inc/evener tags five patch releases, v0.3.37 through v0.3.41, landing its Code Mode build-out, an ACP/MCP surface, hub-global scheduled jobs, and an iOS notification wave. Three new repos debut: prime-radiant-inc/model-capabilities (relative capability tiers and cards for AI models on top of models.dev, with Pareto frontier charts and a daily-refresh bot), prime-radiant-inc/tack (Rust; keeps coding-agent plugins live and synchronized across harnesses), and obra/feedback (a headed Chrome container that captures X, Threads, and LinkedIn timelines into Atom and JSON feeds). obra/edition tags v2026.12.07, shipping Social Voices; obra/superpowers-chrome tags v3.4.0 with Chrome lifecycle hardening."
+draft: false
+---
+
+import WeekSummary from '../../components/WeekSummary.astro';
+import RepoStat from '../../components/RepoStat.astro';
+
+**`prime-radiant-inc/evener`** tags five patch releases — **v0.3.37** through **v0.3.41**, its fastest release cadence yet, with two landing the same Friday — carrying the week's flagship work: the **Code Mode** build-out lands end-to-end, a new **ACP/MCP surface** exposes notes, links, tasks, and memory to delegated child harnesses, **hub-global scheduled jobs** get a Schedules page, and iOS ships a notification wave. Three new repos debut: **`prime-radiant-inc/model-capabilities`** (relative domain tiers, effort guidance, and capability cards for AI models, with interactive Pareto frontier charts and a daily data-refresh bot), **`prime-radiant-inc/tack`** (Rust; keeps coding-agent plugins wired live and synchronized across harnesses), and **`obra/feedback`** (a headed desktop Chrome container capturing X, Threads, and LinkedIn timelines and searches into rich Atom and JSON feeds). **`obra/edition`** tags **v2026.12.07**, shipping its Social Voices feature in waves, and **`obra/superpowers-chrome`** tags **v3.4.0** with Chrome lifecycle hardening. This week is still open: the data below runs cutoff-to-cutoff through Friday evening, not the full calendar week.
+
+<section class="summary">
+
+<WeekSummary week="2026-12-07" />
+
+<p class="cutoff-note">Commit identities include bot accounts.</p>
+
+</section>
+
+<section class="featured">
+
+## Featured
+
+<article class="repo">
+
+### [prime-radiant-inc/model-capabilities](https://github.com/prime-radiant-inc/model-capabilities)
+
+<p class="repo-desc">Relative domain tiers, effort guidance, and capability cards for AI models on top of models.dev</p>
+
+<RepoStat org="prime-radiant-inc" name="model-capabilities" week="2026-12-07" />
+
+Brand-new repo this window, created Tuesday, and essentially its whole product shipped the same day: relative domain tiers, effort guidance, and capability cards for AI models, built on top of models.dev. The log runs from scaffold through rubrics and a v1 schema, a canonical entity resolver with graded-effort rules, standardized Beta-IRT scoring with an Arena transform plus frozen-CDF fast paths, and a compiler, validator, CLI, and CI with an initial frontier dataset — then ingestion: local fetchers and Chrome-capture, benchmark feeds for 2026 Epoch AI CSVs, OpenRouter DesignArena, Arena capability indices, LMArena, Sierra tau2-bench, and OSWorld-V2, with llms.txt and agents.md publishing. On top sits a compact cost-vs-capability routing guide, interactive Pareto frontier charts per category, a sortable capabilities explorer with open-weights/local/provider filters and release-date sliders, a Pareto filter mode, and eval standings, with S-tier tightened to a rolling six-month frontier. A daily-refresh Actions workflow (bot refresh commits began immediately) and a Pages deploy round it out, along with validated cross-family Gemini capability cards and a same-day fix requiring positive paid-API pricing on Pareto frontiers. One caveat: part of the churn is data files and generated output, not hand-authored code. In-org author: **Jesse Vincent (staff, `obra`)**, plus `github-actions[bot]` for the daily data refresh.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/tack](https://github.com/prime-radiant-inc/tack)
+
+<p class="repo-desc">Keep coding-agent plugins wired live and synchronized across harnesses</p>
+
+<RepoStat org="prime-radiant-inc" name="tack" week="2026-12-07" />
+
+Brand-new repo this window, created Thursday: a Rust tool that keeps coding-agent plugins wired live and synchronized across harnesses. Its initial release is followed, the same day, by an **Evener adapter** (a design spec and implementation plan; target kind/paths/catalog/manifest detection; lock-guarded live in-place wiring; fixes for stale pending ops and a Codex drift case), **Qwen harness compatibility** (honoring legacy path rules and user-scope extension-enablement state, with workspace-override drops kept in warnings), a **notices-vs-warnings split** across sync/status/doctor output, a **TTY progress spinner** with a clearer sync summary, an opt-in real-CLI end-to-end harness test suite, and README/docs explaining why tack exists and how plugin resolution works. Sole author: **Drew Ritter (staff, `arittr`)**.
+
+</article>
+
+<article class="repo">
+
+### [obra/feedback](https://github.com/obra/feedback)
+
+<p class="repo-desc">Headed desktop Chrome container that captures X, Threads, and LinkedIn timelines and searches into rich Atom 1.0 and JSON Feed 1.1 feeds</p>
+
+<RepoStat org="obra" name="feedback" week="2026-12-07" />
+
+Brand-new repo this window, created Tuesday: a headed desktop Chrome container that captures X, Threads, and LinkedIn timelines and searches into rich Atom 1.0 and JSON Feed 1.1 feeds. The build runs from an approved design spec and implementation plan through a foundation (versioning, config, models, a SQLite store, auth), an SSRF-safe unshortener, a thread unroller, a media cache, and Atom/JSON/OPML exporters; passive JSON and DOM-fallback adapters for X, Threads, and LinkedIn; a pure-Go CDP client with a Chrome/noVNC process supervisor and a gentle capture scheduler; a single-port HTTP server with an auth-gated noVNC proxy, an embedded Admin UI and CLI; Docker headed-Chrome appliance packaging with Compose and docs; live feed previews, a token-gated sources manifest endpoint, a LinkedIn Comments source with reactions filtered from LinkedIn Mentions, Threads replies/mentions fixes, profile-path enforcement, a Copy Connection URL dashboard button, and Tailscale Serve connection docs — with explicit review-hardening commits after each wave (Docker/CSRF/shutdown, enrichment/media/feeds/adapters, CDP/supervisor/scheduler, Threads/LinkedIn/Previews, and a whole-repo pass). Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener)
+
+<p class="repo-desc">A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.</p>
+
+<RepoStat org="prime-radiant-inc" name="evener" week="2026-12-07" />
+
+Five patch releases this window — **v0.3.37** (Tuesday), **v0.3.38** (Wednesday), **v0.3.39** (Thursday), and **v0.3.40** plus a same-day follow-up **v0.3.41** (both Friday) — the repo's fastest cadence yet, with TestFlight notes commits confirming the iOS side shipped alongside. The dominant thread is **Code Mode**, landing as a numbered split series: nested tools/artifacts surfaces with escalation and hook wiring; built-in path, Buffer, process, require, and dynamic-import surfaces; a confined read-only then a confined mutating Node filesystem surface; workspace isolation across fork, aside, and delegate-with-fork-context; inline agent run/spawn calls with projections; inline follow-up resume; nested-call evidence and live activity projected into the doctor and overlay; bundled Code Mode skills with companion-doc loading; a sub-LM single-call path with PromptCache and a root code budget; and artifacts result refs with shell UX aliases. A second thread opens an **ACP/MCP surface**: hosting delegated child ACP harnesses over MCP, exposing Evener notes, links, tasks, and memory as an MCP surface, and ACP harness model/effort selectors in New Session, with thread visibility pinned by tests. A third lands **hub-global scheduled jobs** — a Schedules page, a Manager tool, and doctor support. **iOS** ships a notification wave: local notifications when a session needs attention, fails, or stops; background refresh bringing notifications while the app is closed; a pending approval taking the dock's place; plus session-settings editing, thoughts listed inside their action group, send-before-read, saved conversations kept current, and a Mail-style scrolling session title. Underneath, a long "CPU audit" performance series works through execenv/llm/hub/frontend hot paths, and agent-behavior work lands a send-and-await-answer waiting state, semantic goal-progress evaluation via a cheap-model classifier, early context-disclosure, native tool-result image delivery with image-cap eviction on errors, split Anthropic system cache prefixes, non-retryable quota classification, loop-detection signature de-jittering, opt-in hub boot auto-resume, bundled skills loaded from an embedded filesystem, and a memory-efficiency guide. In-org author: **Jesse Vincent (staff, `obra`)**, plus `dependabot[bot]` dependency bumps (bot, not attributed).
+
+</article>
+
+<article class="repo">
+
+### [obra/edition](https://github.com/obra/edition)
+
+<p class="repo-desc">A fast, self-hosted RSS/Atom feed reader with AI story clustering, neutral briefings, and prompt-driven topic streams.</p>
+
+<RepoStat org="obra" name="edition" week="2026-12-07" />
+
+Tags release **v2026.12.07** (Monday) and ships the **Social Voices** feature in waves: a Bluesky (ATProto) client with isolation, crypto, and a migration; a SocialService with clustering, a ranker boost, an API, and a scheduler; and a stories panel, a Social Links view, and a Manage Feeds social pane — followed by first-class per-platform social link feeds in streams, mutations, and sync, mute-state propagation to article timestamps for delta sync, mark-all-as-read on the social scope, and an avatar-initials polish pass. It also gains a **Feedback client** (the new `obra/feedback` repo's consumer): offline social link feeds, Feeds/Social settings panes, and a unified Settings modal merging Manage Feeds, with redacted diagnostic details on connection errors. The Reading notes panel gets a broadsheet margin-density redesign. And on Saturday — inside this window via the weekend rollover, not last week's — the marketing/tour site was overhauled: templates, gallery styling, progressive JS, bundled fonts, refreshed live public-feed screenshots, and a docs sync. Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [obra/superpowers-chrome](https://github.com/obra/superpowers-chrome)
+
+<p class="repo-desc">Claude Code plugin for direct Chrome browser control via DevTools Protocol - zero dependencies</p>
+
+<RepoStat org="obra" name="superpowers-chrome" week="2026-12-07" />
+
+Tags release **v3.4.0** (Friday) — Chrome lifecycle: identity-gated reaping and lifetime policies. Chrome lifecycle hardening lands via its first merged PR: idle reaping, identity-gated kills, and lifetime process groups. Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+</section>
+
+<section class="second-tier">
+
+## Also shipped
+
+<article class="repo">
+
+### [obra/personal-agent-tooling](https://github.com/obra/personal-agent-tooling)
+
+<p class="repo-desc">Agent-facing personal-productivity CLIs paired with skills — Obsidian vault, Gmail/Google Calendar — with the uniform cos CLI contract</p>
+
+<RepoStat org="obra" name="personal-agent-tooling" week="2026-12-07" />
+
+A continuation of last week's debut, not a second launch: the repo was created just before last week's cutoff and debuted then; its remaining initial work landed Friday evening through Saturday, inside this window via the rollover. The shared `cos` CLI contract grows three more modules: **cos-fastmail** (a JMAP session and batch client core; an OAuth split-flow client with PKCE, rotating refresh tokens, and resource indicators; mail read verbs — search, read, thread, mailboxes — and mutating verbs — mark-read, archive, trash, send; a skill, a local template, and packaging; live-server integration tests), **cos-search** (web search over a self-hosted SearXNG instance), and **cos-slackline** (a facade over the slackline binary, with a skill, local-docs template, packaging, and gated integration tests). An Obsidian vault module gets a rename, a skill mirror switches from symlinks to real files with a guard test, an obsidian-vault-gardening skill lands, and headless split-connect-flow docs arrive. Sole author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [obra/superpowers](https://github.com/obra/superpowers)
+
+<p class="repo-desc">An agentic skills framework &amp; software development methodology that works.</p>
+
+<RepoStat org="obra" name="superpowers" week="2026-12-07" />
+
+A merged-PR wave, almost entirely a skill-fix series: worktree creation and branch-finishing guards with executors branching off main; POSIX sh/ash support in session-start hooks; brainstorming spec-commit scoping; writing-plans fresh-session handoff gating (partially reverted, then restored differently); stale code-review docs; systematic-debugging fixes; writing-skills handling of CRLF and render errors; diagnosing-superpowers draft scrubbing; SDD/executing-plans hardening; adapter Pi bootstrap stabilization; stale README and porting-guide corrections; a git worktrees quick-reference restore; and gitattributes LF pinning — plus a brainstorming tuning pass and a release-process doc, a dependabot websocket bump, and a **v7.1.0 release-notes draft**: a release being prepped, with no tag cut yet. Its stats chips read zero this week by design, not as a data error: cutoff mode counts content commits, and this window's merges carried PRs whose content commits predate the window — the merged-PR list is the activity. Contributors: **Drew Ritter (staff, `arittr`)** and **Jesse Vincent (staff, `obra`)** by PR; `dependabot[bot]` (bot, not attributed).
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/stockyard](https://github.com/prime-radiant-inc/stockyard)
+
+<p class="repo-desc">Coding-agent VM orchestrator: runs coding agents in isolated VMs — Firecracker micro-VMs on Linux (with ZFS-based audit-trail snapshots) and Apple's container tool on macOS.</p>
+
+<RepoStat org="prime-radiant-inc" name="stockyard" week="2026-12-07" />
+
+Two changes on the Apple-container track: per-task host bind mounts added to the task model, with the mounts test scoped to darwin, and the Apple container image built natively with no Docker involved. Author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/slackline](https://github.com/prime-radiant-inc/slackline)
+
+<p class="repo-desc">A single-binary Go CLI that gives AI agents a Slack identity to send messages, read channels, and stream real-time events, with admin tooling to provision new bots.</p>
+
+<RepoStat org="prime-radiant-inc" name="slackline" week="2026-12-07" />
+
+An outside contribution lands: a PR sending tokens in the Authorization header, with vault surrogates accepted. Sole author: **Tatsuhiko Miyagawa (`miyagawa`)** — an outside contributor (personal GitHub account, not on the live org roster).
+
+</article>
+
+<p class="caveat"><em>Three more repos saw single changes this window. <code>obra/blogosphere</code> merged a PR so a pasted image now uploads with the post that publishes its draft. <code>obra/dotfiles</code> learned to find <code>gh</code> on PATH for GitHub credentials, so the helper works on every machine. <code>obra/superpowers-marketplace</code> bumped its superpowers-chrome listing to v3.4.0. Sole author on all three: Jesse Vincent (staff, <code>obra</code>).</em></p>
+
+<p class="caveat"><em>Four more active repos this window had no human commits to attribute, or are this blog's own tooling — not pictured with their own stats. <code>prime-radiant-inc/terminal-bench-analysis</code> and <code>prime-radiant-inc/claude-plugin-stats</code> are bot-only, all under <code>github-actions[bot]</code> (the daily regenerate and the install-stats scrape and chart rebuild). <code>obra/muse-skills</code>' commits are again dated daily "skills snapshot" entries under a git identity called <code>file-integrity</code>, which has no linked GitHub account — still unconfirmed whether a human is behind it. Separately, <code>prime-radiant-inc/shipped</code> — this repo — committed last week's draft and its accuracy fix just after last week's cutoff, bundling the raw recon-derived <code>weekly-stats.json</code> dump; its line-count chip is suppressed here for the same kind of reason as past weeks' data-dump cells. Sole author: Ada Sen (staff).</em></p>
+
+</section>

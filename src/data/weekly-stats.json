@@ -40836,5 +40836,1646 @@
     },
     "cutoff": "2026-12-04T23:03:47+00:00",
     "prev_cutoff": "2026-11-27T23:06:13+00:00"
+  },
+  "2026-12-07": {
+    "summary": {
+      "repos_active": 17,
+      "featured_count": 6,
+      "second_tier_count": 11,
+      "commits": 394,
+      "merged_prs": 251,
+      "loc_added": 584599,
+      "loc_removed": 81620,
+      "contributors": 7,
+      "tagged_releases": 7,
+      "commit_only_bumps": 0
+    },
+    "repos": {
+      "prime-radiant-inc/stockyard": {
+        "commits": 3,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 3
+          }
+        ],
+        "loc_added": 626,
+        "loc_removed": 172,
+        "merged_prs": [
+          {
+            "number": 17,
+            "title": "Add per-task host bind mounts to the task model",
+            "merged_at": "2026-12-07T04:29:11Z"
+          },
+          {
+            "number": 15,
+            "title": "Build the Apple container image natively, no Docker",
+            "merged_at": "2026-12-07T01:51:35Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Coding-agent VM orchestrator: runs coding agents in isolated VMs \u2014 Firecracker micro-VMs on Linux (with ZFS-based audit-trail snapshots) and Apple's container tool on macOS.",
+        "html_url": "https://github.com/prime-radiant-inc/stockyard"
+      },
+      "prime-radiant-inc/evener": {
+        "commits": 228,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 226
+          },
+          {
+            "name": "dependabot[bot]",
+            "count": 2
+          }
+        ],
+        "loc_added": 398497,
+        "loc_removed": 56822,
+        "merged_prs": [
+          {
+            "number": 8740,
+            "title": "Show empty job output as a caption below the command",
+            "merged_at": "2026-12-11T23:03:30Z"
+          },
+          {
+            "number": 8733,
+            "title": "Keep skill and memory labels and compaction detail on cached reopen",
+            "merged_at": "2026-12-11T22:43:20Z"
+          },
+          {
+            "number": 8736,
+            "title": "Keep genuine task starts when the browser releases their bodies",
+            "merged_at": "2026-12-11T21:58:32Z"
+          },
+          {
+            "number": 8722,
+            "title": "fix(ios): let a pending approval take the dock's place",
+            "merged_at": "2026-12-11T20:55:41Z"
+          },
+          {
+            "number": 8729,
+            "title": "test(ios): make two Board UI tests match the app they drive",
+            "merged_at": "2026-12-11T20:50:00Z"
+          },
+          {
+            "number": 8731,
+            "title": "refactor(envvars): one help-table printer for the binaries' env-var help",
+            "merged_at": "2026-12-11T20:47:36Z"
+          },
+          {
+            "number": 8661,
+            "title": "feat(acp): host delegated child ACP harnesses over MCP",
+            "merged_at": "2026-12-11T19:27:16Z"
+          },
+          {
+            "number": 8694,
+            "title": "Write confirmed transcript changes incrementally in the browser cache",
+            "merged_at": "2026-12-11T19:27:09Z"
+          },
+          {
+            "number": 8718,
+            "title": "fix: file waiting sessions in Working on the phone and the web",
+            "merged_at": "2026-12-11T19:17:05Z"
+          },
+          {
+            "number": 8717,
+            "title": "ios: TestFlight notes for 0.3.41",
+            "merged_at": "2026-12-11T18:45:20Z"
+          },
+          {
+            "number": 8713,
+            "title": "feat(ios): background refresh brings notifications while the app is closed",
+            "merged_at": "2026-12-11T17:41:43Z"
+          },
+          {
+            "number": 8700,
+            "title": "feat(hubcore): search the past mirror over the trigram tokenizer",
+            "merged_at": "2026-12-11T17:19:24Z"
+          },
+          {
+            "number": 8707,
+            "title": "fix(ios): set the transcript's machinery as one quiet aside",
+            "merged_at": "2026-12-11T17:19:41Z"
+          },
+          {
+            "number": 8449,
+            "title": "feat(schedule): hub-global scheduled jobs, Schedules page, Manager tool, and doctor",
+            "merged_at": "2026-12-11T16:29:40Z"
+          },
+          {
+            "number": 8714,
+            "title": "test(ios): let a wait's fact decide it, with time only as a backstop",
+            "merged_at": "2026-12-11T16:25:42Z"
+          },
+          {
+            "number": 8702,
+            "title": "feat(ios): local notifications when a session needs you, fails or stops",
+            "merged_at": "2026-12-11T14:52:49Z"
+          },
+          {
+            "number": 8712,
+            "title": "test(hub): one versionedReadResponse for the stores suites' read fixtures",
+            "merged_at": "2026-12-11T14:24:16Z"
+          },
+          {
+            "number": 8703,
+            "title": "fix(ios): draw job, watch and delegate notifications as compact rows",
+            "merged_at": "2026-12-11T14:13:03Z"
+          },
+          {
+            "number": 8710,
+            "title": "test(ios): decide a stranded reread by the request, not a 3s window",
+            "merged_at": "2026-12-11T14:09:50Z"
+          },
+          {
+            "number": 8709,
+            "title": "refactor(hubcore): use binary search for past insertion",
+            "merged_at": "2026-12-11T13:39:12Z"
+          },
+          {
+            "number": 8708,
+            "title": "test(execenv): one sbTestEnv helper for the sandbox setup ceremony",
+            "merged_at": "2026-12-11T13:30:52Z"
+          },
+          {
+            "number": 8705,
+            "title": "ios: TestFlight notes for 0.3.40",
+            "merged_at": "2026-12-11T13:04:15Z"
+          },
+          {
+            "number": 8706,
+            "title": "refactor(agent): use binary search for activity keys",
+            "merged_at": "2026-12-11T12:35:53Z"
+          },
+          {
+            "number": 8673,
+            "title": "One boardScreenHarnessTestUtils behind the Board suites",
+            "merged_at": "2026-12-11T12:11:09Z"
+          },
+          {
+            "number": 8692,
+            "title": "test(hub): join runMain in the endpoint and publication-hub tests",
+            "merged_at": "2026-12-11T11:59:15Z"
+          },
+          {
+            "number": 8701,
+            "title": "feat(ios): keep saved conversations of live and recent sessions current",
+            "merged_at": "2026-12-11T11:42:52Z"
+          },
+          {
+            "number": 8699,
+            "title": "feat(ios): let the person send before a session is read",
+            "merged_at": "2026-12-11T10:39:45Z"
+          },
+          {
+            "number": 8691,
+            "title": "feat(clients): collapsible run_code CODE_CALLS drawer for web and mobile-native (Track 4)",
+            "merged_at": "2026-12-11T10:24:08Z"
+          },
+          {
+            "number": 8704,
+            "title": "refactor(agent): use slices for remaining production sorts",
+            "merged_at": "2026-12-11T10:08:15Z"
+          },
+          {
+            "number": 8697,
+            "title": "fix(ios): set an opened thought as Markdown",
+            "merged_at": "2026-12-11T09:39:23Z"
+          },
+          {
+            "number": 8698,
+            "title": "fix(ios): show the saved-copy banner only when the hub cannot confirm the copy",
+            "merged_at": "2026-12-11T09:11:55Z"
+          },
+          {
+            "number": 8695,
+            "title": "feat(ios): list a turn's thoughts inside its action group",
+            "merged_at": "2026-12-11T08:22:13Z"
+          },
+          {
+            "number": 8696,
+            "title": "refactor(agent): use three-way comparators in subpackage sorts",
+            "merged_at": "2026-12-11T07:34:04Z"
+          },
+          {
+            "number": 8690,
+            "title": "refactor(skill): load bundled skills directly from embed.FS and delete the /tmp cache (Track 1)",
+            "merged_at": "2026-12-11T07:25:24Z"
+          },
+          {
+            "number": 8687,
+            "title": "refactor(agent): unify cheapmodel into singlecall as a provider-agnostic auxiliary LLM API (Track 5)",
+            "merged_at": "2026-12-11T06:54:46Z"
+          },
+          {
+            "number": 8693,
+            "title": "Add a waiting attention level for sessions with armed wake sources",
+            "merged_at": "2026-12-11T06:50:26Z"
+          },
+          {
+            "number": 8686,
+            "title": "fix(ios): match simulator names exactly when resolving a UDID",
+            "merged_at": "2026-12-11T06:08:16Z"
+          },
+          {
+            "number": 8688,
+            "title": "refactor(doctor): use three-way comparators in report sorts",
+            "merged_at": "2026-12-11T05:55:24Z"
+          },
+          {
+            "number": 8681,
+            "title": "fix(codemode): align agents.send default wait ceiling with agents.run (#8645)",
+            "merged_at": "2026-12-11T05:36:46Z"
+          },
+          {
+            "number": 8685,
+            "title": "fix(agent): evict oldest tool-result images on per-request image-cap 400s",
+            "merged_at": "2026-12-11T05:32:59Z"
+          },
+          {
+            "number": 8679,
+            "title": "fix(codeworker): bound CheckpointError and dedup compiler/legacy clone paths (#8475)",
+            "merged_at": "2026-12-11T05:22:30Z"
+          },
+          {
+            "number": 8684,
+            "title": "fix(hub): join leaked runMain goroutine in ephemeral-port test (#8683)",
+            "merged_at": "2026-12-11T05:04:16Z"
+          },
+          {
+            "number": 8680,
+            "title": "refactor(hub): use three-way comparators in production sorts",
+            "merged_at": "2026-12-11T03:50:05Z"
+          },
+          {
+            "number": 8667,
+            "title": "perf(jobstore): publish output metadata at the barrier, not on every append",
+            "merged_at": "2026-12-11T03:25:01Z"
+          },
+          {
+            "number": 8672,
+            "title": "perf(agent): keep history stubbed and hydrate it per turn",
+            "merged_at": "2026-12-11T02:06:59Z"
+          },
+          {
+            "number": 8668,
+            "title": "feat(skills): add use_skill(skill_name, doc?) companion doc loading (Split 8b)",
+            "merged_at": "2026-12-11T02:18:48Z"
+          },
+          {
+            "number": 8674,
+            "title": "refactor(hub): use idiomatic sort helpers in tests",
+            "merged_at": "2026-12-11T01:57:23Z"
+          },
+          {
+            "number": 8663,
+            "title": "perf(hub): resolve thread/list roster answers once per request",
+            "merged_at": "2026-12-11T00:09:27Z"
+          },
+          {
+            "number": 8666,
+            "title": "perf(hub): reuse unchanged session metas across PastIndex rebuilds",
+            "merged_at": "2026-12-11T00:06:17Z"
+          },
+          {
+            "number": 8665,
+            "title": "perf(jobstore): keep the freshly folded job cache without a second clone",
+            "merged_at": "2026-12-10T23:22:36Z"
+          },
+          {
+            "number": 8664,
+            "title": "perf(hub): share the navigation capture's metas projection",
+            "merged_at": "2026-12-10T23:12:42Z"
+          },
+          {
+            "number": 8662,
+            "title": "docs(developing-evener): add a memory-efficiency guide",
+            "merged_at": "2026-12-10T22:58:49Z"
+          },
+          {
+            "number": 8660,
+            "title": "One seedPastProjectState behind the past-fixture seeders",
+            "merged_at": "2026-12-10T22:44:13Z"
+          },
+          {
+            "number": 8654,
+            "title": "test(agent): pin the stateless and large-payload sweep boundaries",
+            "merged_at": "2026-12-10T21:39:16Z"
+          },
+          {
+            "number": 8647,
+            "title": "feat(codemode,skills): bundled Code Mode skills, auto-disclosure, and evergreen docs (Split 8a)",
+            "merged_at": "2026-12-10T21:27:56Z"
+          },
+          {
+            "number": 8657,
+            "title": "test(hub): one dispatchAppwire behind the typed dispatch helpers",
+            "merged_at": "2026-12-10T20:45:41Z"
+          },
+          {
+            "number": 8655,
+            "title": "fix(hub): stop inheriting a session-scoped TMPDIR",
+            "merged_at": "2026-12-10T20:14:19Z"
+          },
+          {
+            "number": 8652,
+            "title": "test(doctor): writeRichSession joins the shared test helpers",
+            "merged_at": "2026-12-10T19:12:28Z"
+          },
+          {
+            "number": 8651,
+            "title": "perf(agent): stamp restored turns with their transcript ranges",
+            "merged_at": "2026-12-10T18:39:43Z"
+          },
+          {
+            "number": 8649,
+            "title": "test(native): one ConversationScreen harness for the four screen suites",
+            "merged_at": "2026-12-10T18:38:37Z"
+          },
+          {
+            "number": 8633,
+            "title": "One CaptureSink for the wire tests' api-log sink double (dedup queue #33)",
+            "merged_at": "2026-12-10T16:55:56Z"
+          },
+          {
+            "number": 8646,
+            "title": "test(execenv): give the oversize grep test scan headroom through the grepTimeout seam",
+            "merged_at": "2026-12-10T16:36:53Z"
+          },
+          {
+            "number": 8642,
+            "title": "feat(codemode): add agents.send inline follow-up resume (Split 7c)",
+            "merged_at": "2026-12-10T16:23:30Z"
+          },
+          {
+            "number": 8640,
+            "title": "feat(codemode): InlineOnly agents.run/spawn and AgentCalls projections (Split 7b)",
+            "merged_at": "2026-12-10T14:49:54Z"
+          },
+          {
+            "number": 8639,
+            "title": "feat(codemode,execenv): add confined mutating Node fs and fs/promises surface",
+            "merged_at": "2026-12-10T12:23:51Z"
+          },
+          {
+            "number": 8637,
+            "title": "feat(agent,codemode): isolate code_workspace across fork, aside, and delegate(fork_context=true) (Split 7a)",
+            "merged_at": "2026-12-10T11:19:29Z"
+          },
+          {
+            "number": 8636,
+            "title": "perf(hub): retain a project-resolution projection across a settled wake",
+            "merged_at": "2026-12-10T11:07:44Z"
+          },
+          {
+            "number": 8627,
+            "title": "feat(codemode,execenv): add confined read-only Node fs and fs/promises surface",
+            "merged_at": "2026-12-10T11:06:02Z"
+          },
+          {
+            "number": 8634,
+            "title": "perf(agent): stamp fork-context seeds with their own transcript ranges",
+            "merged_at": "2026-12-10T09:50:16Z"
+          },
+          {
+            "number": 8635,
+            "title": "feat(doctor,overlay,apptranscript): project Code Mode nested call evidence and live activity (Split 6)",
+            "merged_at": "2026-12-10T09:25:59Z"
+          },
+          {
+            "number": 8630,
+            "title": "perf(hub): share one roster listing per refresh cycle",
+            "merged_at": "2026-12-10T09:12:22Z"
+          },
+          {
+            "number": 8628,
+            "title": "perf(agent): decode pending-question payloads once, count remaining lines with bytes.Count",
+            "merged_at": "2026-12-10T09:06:07Z"
+          },
+          {
+            "number": 8629,
+            "title": "perf(jobstore): keep the journal cursor across same-tick appends",
+            "merged_at": "2026-12-10T08:54:40Z"
+          },
+          {
+            "number": 8631,
+            "title": "perf(hub): reuse window fit turn sizes across trim probes",
+            "merged_at": "2026-12-10T08:44:27Z"
+          },
+          {
+            "number": 8588,
+            "title": "feat(agent,cli): Code Mode sub-LM singlecall, llm.*/workflow.*, PromptCache, and RootCodeBudget",
+            "merged_at": "2026-12-10T08:17:44Z"
+          },
+          {
+            "number": 8626,
+            "title": "Cross-pane launchconfig home for the shared launch-option machinery (dedup queue #32)",
+            "merged_at": "2026-12-10T08:05:27Z"
+          },
+          {
+            "number": 8625,
+            "title": "perf(doctor): resolve jobs buckets once per command (CPU audit residual)",
+            "merged_at": "2026-12-10T07:58:44Z"
+          },
+          {
+            "number": 8624,
+            "title": "fix(jobstore): size the line cap for JSON-escaped tool arguments",
+            "merged_at": "2026-12-10T07:22:25Z"
+          },
+          {
+            "number": 8568,
+            "title": "feat(codemode,codeworker): add built-in path, Buffer, process, require, and dynamic import()",
+            "merged_at": "2026-12-10T06:37:36Z"
+          },
+          {
+            "number": 8621,
+            "title": "perf(hub): reuse item-page turn encodes across fit probes",
+            "merged_at": "2026-12-10T06:35:48Z"
+          },
+          {
+            "number": 8618,
+            "title": "perf(native): back off the mutation outbox scan after a Stop",
+            "merged_at": "2026-12-10T06:35:00Z"
+          },
+          {
+            "number": 8622,
+            "title": "perf(doctor): read only the range window for start:N and N-M (CPU audit D4 follow-on)",
+            "merged_at": "2026-12-10T06:30:22Z"
+          },
+          {
+            "number": 8620,
+            "title": "One best-effort localStorage port for eight persistence sites (dedup queue #31)",
+            "merged_at": "2026-12-10T06:25:55Z"
+          },
+          {
+            "number": 8600,
+            "title": "fix(agent): strip intent and description jitter from loop-detection signatures",
+            "merged_at": "2026-12-10T06:18:43Z"
+          },
+          {
+            "number": 8619,
+            "title": "test(execenv): size the native-arm parity fixture to a stub read cap",
+            "merged_at": "2026-12-10T06:12:51Z"
+          },
+          {
+            "number": 8616,
+            "title": "perf(doctor): read only the last:N transcript window (CPU audit D4)",
+            "merged_at": "2026-12-10T05:57:08Z"
+          },
+          {
+            "number": 8601,
+            "title": "fix(worktree): disable hooks and fsmonitor on internal worktree git calls",
+            "merged_at": "2026-12-10T05:57:08Z"
+          },
+          {
+            "number": 8604,
+            "title": "feat(agent): breadth-first round-robin selection in ScanWorkspace",
+            "merged_at": "2026-12-10T05:57:08Z"
+          },
+          {
+            "number": 8551,
+            "title": "perf(hub): store slim rows resident in the past index",
+            "merged_at": "2026-12-10T05:34:21Z"
+          },
+          {
+            "number": 8597,
+            "title": "perf(anthropic): split system cache prefix and disable cache on one-off summaries",
+            "merged_at": "2026-12-10T05:33:11Z"
+          },
+          {
+            "number": 8596,
+            "title": "fix(llm): classify HTTP 402 as non-retryable quota exceeded",
+            "merged_at": "2026-12-10T05:32:55Z"
+          },
+          {
+            "number": 8611,
+            "title": "perf(frontend): stop per-delta markdown rewrites, identity churn, and idle outbox scans (CPU audit B7/B8/B11)",
+            "merged_at": "2026-12-10T05:27:44Z"
+          },
+          {
+            "number": 8594,
+            "title": "feat(agent,codemode): add artifacts result refs, shell UX aliases, and raw-paste hints",
+            "merged_at": "2026-12-10T05:25:53Z"
+          },
+          {
+            "number": 8613,
+            "title": "perf(hub): memoize project-resolution misses behind their ancestor stat",
+            "merged_at": "2026-12-10T05:08:29Z"
+          },
+          {
+            "number": 8615,
+            "title": "One renderWithToasts harness for the settings-section tests (dedup queue #30)",
+            "merged_at": "2026-12-10T05:07:19Z"
+          },
+          {
+            "number": 8595,
+            "title": "iOS: edit session settings in Session info",
+            "merged_at": "2026-12-10T04:34:04Z"
+          },
+          {
+            "number": 8612,
+            "title": "fix(agent): repeat deferred schemas only when their delivery is lost or stale",
+            "merged_at": "2026-12-10T04:27:00Z"
+          },
+          {
+            "number": 8610,
+            "title": "Export isRecord from the package index; six locals adopt (dedup queue #29)",
+            "merged_at": "2026-12-10T03:31:35Z"
+          },
+          {
+            "number": 8609,
+            "title": "refactor(sort): modernize remaining comparator sorts to slices",
+            "merged_at": "2026-12-10T03:19:29Z"
+          },
+          {
+            "number": 8605,
+            "title": "perf(execenv): cache the derived child environment and trim per-call work (CPU audit C11-C12)",
+            "merged_at": "2026-12-10T02:57:15Z"
+          },
+          {
+            "number": 8606,
+            "title": "perf(apptranscript, doctor): single-pass watch report and one-decode communicate extraction (CPU audit D7, D9)",
+            "merged_at": "2026-12-10T02:42:59Z"
+          },
+          {
+            "number": 8602,
+            "title": "One followConnection for the connection-following stores (dedup queue #28)",
+            "merged_at": "2026-12-10T02:08:56Z"
+          },
+          {
+            "number": 8587,
+            "title": "perf(execenv): answer literal ignore rules without their regexes (CPU audit fix 25)",
+            "merged_at": "2026-12-10T01:15:51Z"
+          },
+          {
+            "number": 8589,
+            "title": "Delete the dead heldSteerEntries copy (dedup queue #27)",
+            "merged_at": "2026-12-09T23:36:28Z"
+          },
+          {
+            "number": 8579,
+            "title": "iOS: scroll the session title like Mail and put Attach inside the composer",
+            "merged_at": "2026-12-09T22:26:24Z"
+          },
+          {
+            "number": 8585,
+            "title": "One commit hook for the post-commit notify machinery (dedup queue #26)",
+            "merged_at": "2026-12-09T22:25:17Z"
+          },
+          {
+            "number": 8586,
+            "title": "perf(execenv): scan native grep lines as byte views (CPU audit fix 24)",
+            "merged_at": "2026-12-09T22:25:17Z"
+          },
+          {
+            "number": 8559,
+            "title": "feat(agent,cli): Code Mode nested tools.*, artifacts.*, ToolMode, and escalation/hook wiring",
+            "merged_at": "2026-12-09T21:48:47Z"
+          },
+          {
+            "number": 8584,
+            "title": "perf(execenv): advance rg capture framing with IndexByte (CPU audit fix 23)",
+            "merged_at": "2026-12-09T21:37:03Z"
+          },
+          {
+            "number": 8571,
+            "title": "feat(acp): expose Evener notes, links, tasks, and memory as an MCP surface (Deliverable 1)",
+            "merged_at": "2026-12-09T21:25:43Z"
+          },
+          {
+            "number": 8583,
+            "title": "perf(execenv): carry glob match dir-ness from the walk (CPU audit fix 22)",
+            "merged_at": "2026-12-09T20:51:35Z"
+          },
+          {
+            "number": 8582,
+            "title": "Match transcript action counts to their rows",
+            "merged_at": "2026-12-09T19:46:21Z"
+          },
+          {
+            "number": 8574,
+            "title": "feat(agent): disclose compact_context early at min(25%, 64k) and task_list seams",
+            "merged_at": "2026-12-09T19:16:13Z"
+          },
+          {
+            "number": 8581,
+            "title": "perf(execenv): grow gitignore rules inside the grep walk (CPU audit fix 20)",
+            "merged_at": "2026-12-09T19:01:58Z"
+          },
+          {
+            "number": 8580,
+            "title": "refactor(hostops): one atomic state-file writer for hostops and hubcore",
+            "merged_at": "2026-12-09T18:56:05Z"
+          },
+          {
+            "number": 8572,
+            "title": "feat(acp): expose ACP harness model and effort selectors in New Session",
+            "merged_at": "2026-12-09T18:51:25Z"
+          },
+          {
+            "number": 8566,
+            "title": "feat(agent): evaluate goal progress semantically via cheap-model classifier (R06)",
+            "merged_at": "2026-12-09T18:21:43Z"
+          },
+          {
+            "number": 8578,
+            "title": "fix(contextmgr): feed checkpointed tool excerpts and prose to summarizeFold without instructions",
+            "merged_at": "2026-12-09T18:13:23Z"
+          },
+          {
+            "number": 8577,
+            "title": "perf(agent): decide the bounded expansion before rendering the transcript (CPU audit fix 19)",
+            "merged_at": "2026-12-09T18:06:17Z"
+          },
+          {
+            "number": 8575,
+            "title": "docs(agents): drop duplicate background-wait prose and document parallel PR sequencing",
+            "merged_at": "2026-12-09T18:06:17Z"
+          },
+          {
+            "number": 8570,
+            "title": "fix(ios): keep tool calls interactive during Find",
+            "merged_at": "2026-12-09T17:46:24Z"
+          },
+          {
+            "number": 8573,
+            "title": "test(hub): pin saved ACP thread visibility in past search and message search",
+            "merged_at": "2026-12-09T17:02:30Z"
+          },
+          {
+            "number": 8564,
+            "title": "perf(llm): carry chatcompletions stream frames as bytes end-to-end (CPU audit fix 14)",
+            "merged_at": "2026-12-09T15:22:32Z"
+          },
+          {
+            "number": 8565,
+            "title": "perf(agent): decode only the transcript entries a range read renders",
+            "merged_at": "2026-12-09T15:10:38Z"
+          },
+          {
+            "number": 8562,
+            "title": "perf(tool): parse dispatch arguments once",
+            "merged_at": "2026-12-09T07:06:28Z"
+          },
+          {
+            "number": 8567,
+            "title": "refactor(agent): one admission ladder for delegate-lane dispose and unlock",
+            "merged_at": "2026-12-09T09:28:15Z"
+          },
+          {
+            "number": 8555,
+            "title": "fix(agent): hold goals on background shells, honor quiet yields, and credit external progress",
+            "merged_at": "2026-12-09T06:37:39Z"
+          },
+          {
+            "number": 8539,
+            "title": "fix(ios): disclose transcript actions by verbosity and open session sections directly",
+            "merged_at": "2026-12-09T06:23:05Z"
+          },
+          {
+            "number": 8560,
+            "title": "perf(agent): take the session read lock for pure readers (CPU audit fix 10)",
+            "merged_at": "2026-12-09T06:06:46Z"
+          },
+          {
+            "number": 8561,
+            "title": "perf(providers): decode stream events into typed structs once",
+            "merged_at": "2026-12-09T06:01:58Z"
+          },
+          {
+            "number": 8558,
+            "title": "perf(doctor): resolve buckets, decode logs, and pair results once per command",
+            "merged_at": "2026-12-09T05:40:40Z"
+          },
+          {
+            "number": 8557,
+            "title": "refactor(appitempaging): one strict cursor envelope for every cursor kind",
+            "merged_at": "2026-12-09T05:21:16Z"
+          },
+          {
+            "number": 8554,
+            "title": "perf(hub): project the saved row down to the live merge's fields (CPU audit fix 8)",
+            "merged_at": "2026-12-09T04:31:18Z"
+          },
+          {
+            "number": 8552,
+            "title": "refactor(execsupport): proclive promoted; five PID-liveness sites delegate",
+            "merged_at": "2026-12-09T03:35:03Z"
+          },
+          {
+            "number": 8547,
+            "title": "fix(agent): harden one-turn preview recovery, anchor restore, and measured-headroom admission",
+            "merged_at": "2026-12-09T03:28:18Z"
+          },
+          {
+            "number": 8530,
+            "title": "feat(agent,cli): core Code Mode worker pool, workspace store, and run_code runtime",
+            "merged_at": "2026-12-09T03:14:48Z"
+          },
+          {
+            "number": 8536,
+            "title": "perf(agent): stub resident turn bodies between turns",
+            "merged_at": "2026-12-09T02:50:19Z"
+          },
+          {
+            "number": 8522,
+            "title": "Plugins page bug fixes: pane-slot over-scroll, empty-catalog fold, Add at the top",
+            "merged_at": "2026-12-09T02:41:47Z"
+          },
+          {
+            "number": 8546,
+            "title": "fix(serve): free the ACP session livelock before the rendezvous entry vanishes",
+            "merged_at": "2026-12-09T02:38:40Z"
+          },
+          {
+            "number": 8506,
+            "title": "Join in-flight notice derives and gate the plugin leg (CPU audit fix 5)",
+            "merged_at": "2026-12-09T00:03:33Z"
+          },
+          {
+            "number": 8541,
+            "title": "Raise the relay idle tick to a 30s backstop (CPU audit fix 6)",
+            "merged_at": "2026-12-09T02:13:24Z"
+          },
+          {
+            "number": 8544,
+            "title": "refactor(agent,internal): collapse map-key collection loops into slices",
+            "merged_at": "2026-12-09T02:16:00Z"
+          },
+          {
+            "number": 8537,
+            "title": "refactor(agent): one worktreeLifecyclePrelude for the manage_worktree ops",
+            "merged_at": "2026-12-09T01:02:18Z"
+          },
+          {
+            "number": 8534,
+            "title": "refactor(llm,internal): modernize comparator sorts to slices",
+            "merged_at": "2026-12-09T00:01:28Z"
+          },
+          {
+            "number": 8529,
+            "title": "refactor(cmd,devtool,hubapi,tools): modernize comparator sorts to slices",
+            "merged_at": "2026-12-08T23:49:24Z"
+          },
+          {
+            "number": 8533,
+            "title": "Size the flaky web tests' per-test ceilings beyond observed load",
+            "merged_at": "2026-12-08T23:26:09Z"
+          },
+          {
+            "number": 8524,
+            "title": "Render quiet communicate notes as chat messages, not disclosures",
+            "merged_at": "2026-12-08T21:39:38Z"
+          },
+          {
+            "number": 8523,
+            "title": "refactor(cmd): one key=value auth status line for openai and copilot",
+            "merged_at": "2026-12-08T21:27:45Z"
+          },
+          {
+            "number": 8497,
+            "title": "feat(codeworker): add sync host-call RPC, Node module imports, and Buffer clone preservation",
+            "merged_at": "2026-12-08T21:07:33Z"
+          },
+          {
+            "number": 8500,
+            "title": "feat(agent): populate structured side-channel results for streaming and buffered shell",
+            "merged_at": "2026-12-08T20:42:35Z"
+          },
+          {
+            "number": 8499,
+            "title": "perf(agent): record each turn's transcript byte range",
+            "merged_at": "2026-12-08T20:42:35Z"
+          },
+          {
+            "number": 8504,
+            "title": "ios: TestFlight notes for 0.3.37",
+            "merged_at": "2026-12-08T20:37:46Z"
+          },
+          {
+            "number": 8503,
+            "title": "refactor(hub): give the past index a slim row view",
+            "merged_at": "2026-12-08T20:37:46Z"
+          },
+          {
+            "number": 8502,
+            "title": "refactor(llm): one NormalizeToolChoice for the four providers' mode switch",
+            "merged_at": "2026-12-08T20:23:21Z"
+          },
+          {
+            "number": 8498,
+            "title": "perf(jobstore): bound a job-event line at 8 MiB, not 128 MiB",
+            "merged_at": "2026-12-08T19:52:49Z"
+          },
+          {
+            "number": 8480,
+            "title": "feat(agent,execenv,mcp): preserve MCP StructuredContent and structured results for read_file, list_dir, glob, and grep",
+            "merged_at": "2026-12-08T19:24:20Z"
+          },
+          {
+            "number": 8450,
+            "title": "ios: one floating Needs you button replaces the conversation's navigation row",
+            "merged_at": "2026-12-08T11:19:07Z"
+          },
+          {
+            "number": 8493,
+            "title": "ios: the question joins the transcript's scroll and Session settings replaces the ... menu",
+            "merged_at": "2026-12-08T19:21:07Z"
+          },
+          {
+            "number": 8496,
+            "title": "refactor(chatcompletions): rescue adopts protocolhttp.RawStringContent",
+            "merged_at": "2026-12-08T18:59:32Z"
+          },
+          {
+            "number": 8470,
+            "title": "docs(plans): phase-1a implementation plan for history stubs",
+            "merged_at": "2026-12-08T18:29:10Z"
+          },
+          {
+            "number": 8494,
+            "title": "PropertyList tabular rows; plugins-mockups section 2 shows the shipped row family",
+            "merged_at": "2026-12-08T18:12:06Z"
+          },
+          {
+            "number": 8489,
+            "title": "refactor(execenv): listDirWalk owns both list_dir walks, budgeted and not",
+            "merged_at": "2026-12-08T17:31:28Z"
+          },
+          {
+            "number": 8479,
+            "title": "feat(execenv,sandbox): add PipeArgvExecutor and zero-FS/zero-net _code-worker OS sandbox",
+            "merged_at": "2026-12-08T17:48:55Z"
+          },
+          {
+            "number": 8455,
+            "title": "feat(agent,llm): fold one-turn uncached shell and grep previews after consumption",
+            "merged_at": "2026-12-08T17:16:39Z"
+          },
+          {
+            "number": 8488,
+            "title": "refactor(agent): one cappedJoin helper for the worktree list digests",
+            "merged_at": "2026-12-08T14:46:06Z"
+          },
+          {
+            "number": 8486,
+            "title": "Providers call the shared IsImageMediaType (dedup queue #14)",
+            "merged_at": "2026-12-08T13:35:50Z"
+          },
+          {
+            "number": 8484,
+            "title": "One home for the canonical-temp-dir fixture story (dedup queue #13)",
+            "merged_at": "2026-12-08T12:43:42Z"
+          },
+          {
+            "number": 8483,
+            "title": "Rollback restore adopts fsatomic.Write (dedup queue #12)",
+            "merged_at": "2026-12-08T11:29:29Z"
+          },
+          {
+            "number": 8482,
+            "title": "One home for the byte-count verify check (dedup queue #11)",
+            "merged_at": "2026-12-08T10:03:04Z"
+          },
+          {
+            "number": 8478,
+            "title": "cloneToolParams and withStrictOff for the Manager tool adapters",
+            "merged_at": "2026-12-08T09:20:42Z"
+          },
+          {
+            "number": 8473,
+            "title": "Marketplaces & Plugins: restore the detail-sheet idiom, Plugins organized by marketplace",
+            "merged_at": "2026-12-08T09:16:17Z"
+          },
+          {
+            "number": 8469,
+            "title": "Pool the roster probe's daemon connections (CPU audit fix 4)",
+            "merged_at": "2026-12-08T09:16:17Z"
+          },
+          {
+            "number": 8477,
+            "title": "perf(hub): make the navigation delta cache byte budget configurable",
+            "merged_at": "2026-12-08T08:34:47Z"
+          },
+          {
+            "number": 8472,
+            "title": "docs(plans): phase-1a implementation plan for pastindex slim rows",
+            "merged_at": "2026-12-08T08:10:01Z"
+          },
+          {
+            "number": 8459,
+            "title": "feat(codeworker): QuickJS _code-worker runtime, wire protocol, and structured-clone codec",
+            "merged_at": "2026-12-08T07:33:37Z"
+          },
+          {
+            "number": 8474,
+            "title": "perf(llm): skip the embedded catalog parse when a newer runtime cache wins",
+            "merged_at": "2026-12-08T07:32:14Z"
+          },
+          {
+            "number": 8471,
+            "title": "One bestEffortCount for the grep disclosure counts",
+            "merged_at": "2026-12-08T07:11:12Z"
+          },
+          {
+            "number": 8461,
+            "title": "build(deps): bump actions/setup-node from 7.1.0 to 7.2.0",
+            "merged_at": "2026-12-08T06:32:08Z"
+          },
+          {
+            "number": 8460,
+            "title": "build(deps): bump ruby/setup-ruby from 1.343.0 to 1.348.0",
+            "merged_at": "2026-12-08T06:32:08Z"
+          },
+          {
+            "number": 8465,
+            "title": "SessionScratch failure paths dispose through removeTree",
+            "merged_at": "2026-12-08T06:08:56Z"
+          },
+          {
+            "number": 8463,
+            "title": "Hold pair refs instead of persisted forms between fold publications",
+            "merged_at": "2026-12-08T05:59:53Z"
+          },
+          {
+            "number": 8458,
+            "title": "feat(llm,execenv): strict schema negotiation, oversized script files, and stream pipe reaping",
+            "merged_at": "2026-12-08T05:20:22Z"
+          },
+          {
+            "number": 8464,
+            "title": "One env-lookup helper behind the two environ slices",
+            "merged_at": "2026-12-08T05:18:00Z"
+          },
+          {
+            "number": 8456,
+            "title": "One home for the bytes-omitted marker text",
+            "merged_at": "2026-12-08T04:15:05Z"
+          },
+          {
+            "number": 8454,
+            "title": "lineend owns what is a line for readers and matchers",
+            "merged_at": "2026-12-08T03:39:26Z"
+          },
+          {
+            "number": 8444,
+            "title": "Gate the snapshot wake on the navigation revision (CPU audit fix 3)",
+            "merged_at": "2026-12-08T02:47:12Z"
+          },
+          {
+            "number": 8451,
+            "title": "One shared mountinfo unescape for skill and hostresources",
+            "merged_at": "2026-12-08T01:35:17Z"
+          },
+          {
+            "number": 8447,
+            "title": "refactor: one shorthash home for the SHA256[:8]-hex signature",
+            "merged_at": "2026-12-08T00:09:52Z"
+          },
+          {
+            "number": 8446,
+            "title": "Sort with slices.Sort in agent and finish the typed-helper ban",
+            "merged_at": "2026-12-07T23:14:24Z"
+          },
+          {
+            "number": 8431,
+            "title": "feat(llm,agent): Code Mode 1A foundation (closed jsonschema compiler and wire zero-tool guard)",
+            "merged_at": "2026-12-07T22:15:23Z"
+          },
+          {
+            "number": 8433,
+            "title": "refactor(execenv): runetrim.CutBytes owns byte-window rune truncation",
+            "merged_at": "2026-12-07T21:55:01Z"
+          },
+          {
+            "number": 8443,
+            "title": "Sort with slices.Sort in cmd and delete its forbidigo exclusion",
+            "merged_at": "2026-12-07T21:37:36Z"
+          },
+          {
+            "number": 8437,
+            "title": "fix(web): stack the job hover card's fact labels over their values",
+            "merged_at": "2026-12-07T20:36:45Z"
+          },
+          {
+            "number": 8436,
+            "title": "rail: prefer the hub-reported intent over the bare Working word",
+            "merged_at": "2026-12-07T20:26:19Z"
+          },
+          {
+            "number": 8435,
+            "title": "Sort with slices.Sort in internal, server, fuzz, tools, and root tests",
+            "merged_at": "2026-12-07T20:01:20Z"
+          },
+          {
+            "number": 8428,
+            "title": "fix(native,docs): stop mermaid render failures leaking error diagrams into the WebView page and docs site",
+            "merged_at": "2026-12-07T19:48:40Z"
+          },
+          {
+            "number": 8430,
+            "title": "refactor(llm): one IntFromAny owns int64 extraction",
+            "merged_at": "2026-12-07T18:58:58Z"
+          },
+          {
+            "number": 8427,
+            "title": "Sort with slices.Sort in llm and gate the typed sort helpers out",
+            "merged_at": "2026-12-07T18:33:58Z"
+          },
+          {
+            "number": 8425,
+            "title": "perf(hub): share one attention sources pair per wake",
+            "merged_at": "2026-12-07T17:51:54Z"
+          },
+          {
+            "number": 8419,
+            "title": "perf(hub): memoize project resolution behind stat guards",
+            "merged_at": "2026-12-07T15:44:05Z"
+          },
+          {
+            "number": 8421,
+            "title": "perf(agent): release job feed-offset entries at every job exit",
+            "merged_at": "2026-12-07T15:42:41Z"
+          },
+          {
+            "number": 8418,
+            "title": "perf(llm): refuse over-cap animated GIFs before decoding every frame",
+            "merged_at": "2026-12-07T12:57:40Z"
+          },
+          {
+            "number": 8417,
+            "title": "perf(llm): assemble anthropic tool calls without copying the arguments",
+            "merged_at": "2026-12-07T11:43:04Z"
+          },
+          {
+            "number": 8414,
+            "title": "perf(llm): alias observedBody snapshots instead of copying",
+            "merged_at": "2026-12-07T09:10:55Z"
+          },
+          {
+            "number": 8412,
+            "title": "fix(web): stop mermaid render failures leaking error diagrams into the page body",
+            "merged_at": "2026-12-07T08:58:30Z"
+          },
+          {
+            "number": 8409,
+            "title": "Job card redesign: one window onto the log",
+            "merged_at": "2026-12-07T08:08:58Z"
+          },
+          {
+            "number": 8400,
+            "title": "Show transcript entity links by label or title",
+            "merged_at": "2026-12-07T06:44:02Z"
+          },
+          {
+            "number": 8403,
+            "title": "Bring approvals and session navigation into the iPhone conversation",
+            "merged_at": "2026-12-07T06:12:14Z"
+          },
+          {
+            "number": 8096,
+            "title": "Host installed ACP harnesses as Evener threads",
+            "merged_at": "2026-12-07T04:50:58Z"
+          },
+          {
+            "number": 8405,
+            "title": "feat(web): make attachment references indivisible atom pills",
+            "merged_at": "2026-12-07T04:10:20Z"
+          },
+          {
+            "number": 8404,
+            "title": "fix(jobs): gate long-running shell reminders on 55m silence with 2-wake cap",
+            "merged_at": "2026-12-07T03:54:25Z"
+          },
+          {
+            "number": 8402,
+            "title": "perf(agent): order launch prompts by expected reuse",
+            "merged_at": "2026-12-07T02:54:29Z"
+          },
+          {
+            "number": 8398,
+            "title": "Always show the Live rail row's status second line",
+            "merged_at": "2026-12-07T01:50:46Z"
+          },
+          {
+            "number": 8397,
+            "title": "fix(hub): keep unlabeled fork originals in the Live tier",
+            "merged_at": "2026-12-07T00:30:52Z"
+          },
+          {
+            "number": 8395,
+            "title": "feat(web): render staged attachment markers as composer pills",
+            "merged_at": "2026-12-07T00:15:23Z"
+          },
+          {
+            "number": 8382,
+            "title": "Make tool activity easier to read in iPhone conversations",
+            "merged_at": "2026-12-07T00:04:10Z"
+          },
+          {
+            "number": 8383,
+            "title": "feat(web): file-mention pills in the composer",
+            "merged_at": "2026-12-06T20:47:21Z"
+          },
+          {
+            "number": 8392,
+            "title": "fix(web): let hover cards grow to 560px so long content reads wide",
+            "merged_at": "2026-12-06T20:22:50Z"
+          },
+          {
+            "number": 8370,
+            "title": "Ship the conversation-first Swift iPhone client to TestFlight",
+            "merged_at": "2026-12-06T05:25:28Z"
+          },
+          {
+            "number": 8380,
+            "title": "fix(fluency): disable native memory in hermetic evener-fluency runs (#8377)",
+            "merged_at": "2026-12-06T04:37:10Z"
+          },
+          {
+            "number": 8379,
+            "title": "feat(agent): dynamic distinguishing delegate roster and reactive delegate_send (#8325)",
+            "merged_at": "2026-12-06T03:56:29Z"
+          },
+          {
+            "number": 8374,
+            "title": "feat(web,appwire-client): evict archived transcript cache entries before unarchived sessions",
+            "merged_at": "2026-12-06T00:21:30Z"
+          },
+          {
+            "number": 8373,
+            "title": "fix(web,appwire-client): preserve background outline transcripts and heal identity-only cache rows",
+            "merged_at": "2026-12-06T00:09:32Z"
+          },
+          {
+            "number": 8371,
+            "title": "fix(agent,server,appwire): carry awaitingAnswerTurnId for late Manager completion watches",
+            "merged_at": "2026-12-05T08:09:36Z"
+          },
+          {
+            "number": 8367,
+            "title": "fix(execenv): bound native Grep and GrepConfinedFiles walks with shared 10s timeout",
+            "merged_at": "2026-12-05T07:44:55Z"
+          },
+          {
+            "number": 8330,
+            "title": "feat(vision): deliver tool-result images natively on Chat Completions and try native vision once",
+            "merged_at": "2026-12-05T06:30:31Z"
+          },
+          {
+            "number": 8363,
+            "title": "feat(agent,hub,web,native): add communicate(next=\"send_and_await_answer\") waiting state",
+            "merged_at": "2026-12-05T06:27:06Z"
+          },
+          {
+            "number": 8359,
+            "title": "feat(hub): opt-in boot auto-resume and a warn-once KillMode note (#8290)",
+            "merged_at": "2026-12-04T23:49:34Z"
+          }
+        ],
+        "tagged_releases": [
+          {
+            "tag": "v0.3.41",
+            "name": "v0.3.41",
+            "published_at": "2026-12-11T20:00:20Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.40",
+            "name": "v0.3.40",
+            "published_at": "2026-12-11T13:41:33Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.39",
+            "name": "v0.3.39",
+            "published_at": "2026-12-10T16:33:18Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.38",
+            "name": "v0.3.38",
+            "published_at": "2026-12-09T06:28:24Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.37",
+            "name": "v0.3.37",
+            "published_at": "2026-12-08T20:44:42Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v0.3.41 published 2026-12-11T20:00:20Z; tagged release v0.3.40 published 2026-12-11T13:41:33Z; tagged release v0.3.39 published 2026-12-10T16:33:18Z; tagged release v0.3.38 published 2026-12-09T06:28:24Z; tagged release v0.3.37 published 2026-12-08T20:44:42Z",
+        "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.",
+        "html_url": "https://github.com/prime-radiant-inc/evener"
+      },
+      "prime-radiant-inc/slackline": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Tatsuhiko Miyagawa",
+            "count": 1
+          }
+        ],
+        "loc_added": 368,
+        "loc_removed": 14,
+        "merged_prs": [
+          {
+            "number": 5,
+            "title": "feat(auth): send tokens in the Authorization header; accept vault surrogates",
+            "merged_at": "2026-12-10T03:05:16Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "A single-binary Go CLI that gives AI agents a Slack identity to send messages, read channels, and stream real-time events, with admin tooling to provision new bots.",
+        "html_url": "https://github.com/prime-radiant-inc/slackline"
+      },
+      "prime-radiant-inc/terminal-bench-analysis": {
+        "commits": 2,
+        "authors": [
+          {
+            "name": "github-actions[bot]",
+            "count": 2
+          }
+        ],
+        "loc_added": 1,
+        "loc_removed": 1,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Fetches detailed JSON results from the Terminal Bench 2 leaderboard, loads them into SQLite, and publishes queryable analysis via Datasette.",
+        "html_url": "https://github.com/prime-radiant-inc/terminal-bench-analysis"
+      },
+      "prime-radiant-inc/claude-plugin-stats": {
+        "commits": 13,
+        "authors": [
+          {
+            "name": "github-actions[bot]",
+            "count": 13
+          }
+        ],
+        "loc_added": 886,
+        "loc_removed": 859,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Daily scrape of Claude Code plugin install stats",
+        "html_url": "https://github.com/prime-radiant-inc/claude-plugin-stats"
+      },
+      "prime-radiant-inc/shipped": {
+        "commits": 2,
+        "authors": [
+          {
+            "name": "Ada Sen",
+            "count": 2
+          }
+        ],
+        "loc_added": 15849,
+        "loc_removed": 6,
+        "loc_suppressed": true,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "A weekly log of what Prime Radiant and obra shipped.",
+        "html_url": "https://github.com/prime-radiant-inc/shipped"
+      },
+      "prime-radiant-inc/model-capabilities": {
+        "commits": 22,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 20
+          },
+          {
+            "name": "github-actions[bot]",
+            "count": 2
+          }
+        ],
+        "loc_added": 56996,
+        "loc_removed": 16566,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "created this week (2026-12-09T06:20:36Z)",
+        "description": "Relative domain tiers, effort guidance, and capability cards for AI models on top of models.dev",
+        "html_url": "https://github.com/prime-radiant-inc/model-capabilities"
+      },
+      "prime-radiant-inc/tack": {
+        "commits": 15,
+        "authors": [
+          {
+            "name": "Drew Ritter",
+            "count": 15
+          }
+        ],
+        "loc_added": 45503,
+        "loc_removed": 397,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "created this week (2026-12-10T18:54:17Z)",
+        "description": "Keep coding-agent plugins wired live and synchronized across harnesses",
+        "html_url": "https://github.com/prime-radiant-inc/tack"
+      },
+      "obra/blogosphere": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 1
+          }
+        ],
+        "loc_added": 210,
+        "loc_removed": 4,
+        "merged_prs": [
+          {
+            "number": 8,
+            "title": "Upload a pasted image with the post that publishes its draft",
+            "merged_at": "2026-12-09T22:54:16Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Local-first, multi-platform blogging client for an 11ty blog that lives in a GitHub repo \u2014 the repo is the database",
+        "html_url": "https://github.com/obra/blogosphere"
+      },
+      "obra/dotfiles": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 1
+          }
+        ],
+        "loc_added": 3,
+        "loc_removed": 2,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/dotfiles"
+      },
+      "obra/edition": {
+        "commits": 53,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 53
+          }
+        ],
+        "loc_added": 31641,
+        "loc_removed": 5319,
+        "merged_prs": [],
+        "tagged_releases": [
+          {
+            "tag": "v2026.12.07",
+            "name": "Edition v2026.12.07",
+            "published_at": "2026-12-07T07:16:37Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v2026.12.07 published 2026-12-07T07:16:37Z",
+        "description": "A fast, self-hosted RSS/Atom feed reader with AI story clustering, neutral briefings, and prompt-driven topic streams.",
+        "html_url": "https://github.com/obra/edition"
+      },
+      "obra/feedback": {
+        "commits": 23,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 23
+          }
+        ],
+        "loc_added": 30725,
+        "loc_removed": 765,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "created this week (2026-12-09T05:51:38Z)",
+        "description": "Headed desktop Chrome container that captures X, Threads, and LinkedIn timelines and searches into rich Atom 1.0 and JSON Feed 1.1 feeds",
+        "html_url": "https://github.com/obra/feedback"
+      },
+      "obra/muse-skills": {
+        "commits": 7,
+        "authors": [
+          {
+            "name": "file-integrity",
+            "count": 7
+          }
+        ],
+        "loc_added": 10314,
+        "loc_removed": 373,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/muse-skills"
+      },
+      "obra/personal-agent-tooling": {
+        "commits": 20,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 20
+          }
+        ],
+        "loc_added": 6181,
+        "loc_removed": 193,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Agent-facing personal-productivity CLIs paired with skills \u2014 Obsidian vault, Gmail/Google Calendar \u2014 with the uniform cos CLI contract",
+        "html_url": "https://github.com/obra/personal-agent-tooling"
+      },
+      "obra/superpowers": {
+        "commits": 0,
+        "authors": [],
+        "loc_added": 0,
+        "loc_removed": 0,
+        "merged_prs": [
+          {
+            "number": 2791,
+            "title": "docs(release-notes): draft v7.1.0 notes",
+            "merged_at": "2026-12-11T22:54:07Z"
+          },
+          {
+            "number": 2790,
+            "title": "docs: add the Superpowers release process",
+            "merged_at": "2026-12-11T22:25:19Z"
+          },
+          {
+            "number": 2756,
+            "title": "Tune brainstorming to be less annoying (#2530)",
+            "merged_at": "2026-12-11T00:51:00Z"
+          },
+          {
+            "number": 2787,
+            "title": "chore(deps): bump ws from 8.21.0 to 8.23.0 in /tests/brainstorm-server",
+            "merged_at": "2026-12-10T21:57:02Z"
+          },
+          {
+            "number": 2782,
+            "title": "fix(writing-plans): restore the three template fixes from #2739, without the fresh-session handoff",
+            "merged_at": "2026-12-10T21:53:44Z"
+          },
+          {
+            "number": 2779,
+            "title": "fix(gitattributes): pin every text file to LF, not only the listed extensions",
+            "merged_at": "2026-12-10T07:38:04Z"
+          },
+          {
+            "number": 2778,
+            "title": "fix(using-git-worktrees): restore the multi-repo quick-reference row",
+            "merged_at": "2026-12-09T21:53:55Z"
+          },
+          {
+            "number": 2744,
+            "title": "fix(sdd,executing-plans): harden workspace claims, task-brief boundaries, review-package, and task-done",
+            "merged_at": "2026-12-08T22:02:13Z"
+          },
+          {
+            "number": 2736,
+            "title": "fix(worktrees): guard worktree creation and branch finishing; executors branch off main and export deferred minors",
+            "merged_at": "2026-12-08T22:01:45Z"
+          },
+          {
+            "number": 2743,
+            "title": "fix(diagnosing-superpowers): scrub issue and comment drafts, remove raw template paths, and guard transcript readers",
+            "merged_at": "2026-12-08T22:00:19Z"
+          },
+          {
+            "number": 2739,
+            "title": "fix(writing-plans): gate fresh-session handoff and fix task template examples",
+            "merged_at": "2026-12-08T20:55:58Z"
+          },
+          {
+            "number": 2742,
+            "title": "fix(writing-skills): handle CRLF and render errors in render-graphs.js and align discovery docs",
+            "merged_at": "2026-12-08T04:44:40Z"
+          },
+          {
+            "number": 2746,
+            "title": "docs: correct stale README and porting-guide statements and fix lint-shell --help",
+            "merged_at": "2026-12-08T01:40:04Z"
+          },
+          {
+            "number": 2745,
+            "title": "fix(adapters): stabilize Pi bootstrap timestamp and align harness tool mappings",
+            "merged_at": "2026-12-08T01:39:58Z"
+          },
+          {
+            "number": 2737,
+            "title": "fix(hooks): remove run-hook.cmd heredoc and support POSIX sh/ash in session-start",
+            "merged_at": "2026-12-08T01:39:23Z"
+          },
+          {
+            "number": 2738,
+            "title": "fix(brainstorming): scope spec commit and fix companion launch flags, Cursor foreground, cleanup, card layout, and choice keyboard a11y",
+            "merged_at": "2026-12-08T01:14:26Z"
+          },
+          {
+            "number": 2741,
+            "title": "fix(systematic-debugging): fix temp-dir prefix check, waitFor example, and stale references",
+            "merged_at": "2026-12-08T01:14:22Z"
+          },
+          {
+            "number": 2740,
+            "title": "docs(code-review): remove stale per-task SDD trigger, update README, and align review placeholders",
+            "merged_at": "2026-12-08T01:14:18Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "html_url": "https://github.com/obra/superpowers"
+      },
+      "obra/superpowers-chrome": {
+        "commits": 2,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 2
+          }
+        ],
+        "loc_added": 2647,
+        "loc_removed": 132,
+        "merged_prs": [
+          {
+            "number": 77,
+            "title": "Harden Chrome lifecycle: idle reaping, identity-gated kills, lifetime process groups",
+            "merged_at": "2026-12-11T02:46:51Z"
+          }
+        ],
+        "tagged_releases": [
+          {
+            "tag": "v3.4.0",
+            "name": "v3.4.0 - Chrome lifecycle: identity-gated reaping and lifetime policies",
+            "published_at": "2026-12-11T02:47:45Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v3.4.0 published 2026-12-11T02:47:45Z",
+        "description": "Claude Code plugin for direct Chrome browser control via DevTools Protocol - zero dependencies",
+        "html_url": "https://github.com/obra/superpowers-chrome"
+      },
+      "obra/superpowers-marketplace": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 1
+          }
+        ],
+        "loc_added": 1,
+        "loc_removed": 1,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Curated Claude Code plugin marketplace",
+        "html_url": "https://github.com/obra/superpowers-marketplace"
+      }
+    },
+    "cutoff": "2026-12-11T23:05:23+00:00",
+    "prev_cutoff": "2026-12-04T23:03:47+00:00"
   }
 }
