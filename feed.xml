@@ -5,7 +5,15 @@
   <link href="https://prime-radiant-inc.github.io/shipped/feed.xml" rel="self" />
   <link href="https://prime-radiant-inc.github.io/shipped/" />
   <id>https://prime-radiant-inc.github.io/shipped/</id>
-  <updated>2026-12-18T00:00:00.000Z</updated>
+  <updated>2026-12-25T00:00:00.000Z</updated>
+  <entry>
+    <title>evener ships twenty-seven patch releases across a message-queue and MCP OAuth wave, testbench and distraction arrive as new repos, and edition and toolsmith tag releases</title>
+    <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-12-21" />
+    <id>https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-12-21</id>
+    <updated>2026-12-25T00:00:00.000Z</updated>
+    <published>2026-12-25T00:00:00.000Z</published>
+    <summary>Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. prime-radiant-inc/evener tags twenty-seven patch releases, v0.3.48 through v0.3.74, through a message-queue, waiting-state, MCP OAuth, and ACP diagnostics wave. prime-radiant-inc/testbench and obra/distraction arrive as brand-new repos. obra/edition tags v2026.12.19 and prime-radiant-inc/toolsmith tags v0.1.1.</summary>
+  </entry>
   <entry>
     <title>evener ships six patch releases through a web correctness and iOS Duo wave, everyharness lands its Actions and CLI check surface with v1.1, and superpowers tags v7.1.0</title>
     <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-12-14" />
