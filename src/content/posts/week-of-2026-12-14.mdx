@@ -1,0 +1,158 @@
+---
+title: "evener ships six patch releases through a web correctness and iOS Duo wave, everyharness lands its Actions and CLI check surface with v1.1, and superpowers tags v7.1.0"
+week: "Week of December 14, 2026"
+dateStart: 2026-12-14
+dateEnd: 2026-12-20
+pubDate: 2026-12-18
+summary: "Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. prime-radiant-inc/evener tags six patch releases, v0.3.42 through v0.3.47, through a broad hardening wave across web, iOS, hub, agent, and security surfaces. prime-radiant-inc/everyharness tags v1.1.0 and v1.1.1, landing its read-only composite GitHub Action and umbrella CLI check surface. obra/superpowers tags v7.1.0."
+draft: true
+---
+
+import WeekSummary from '../../components/WeekSummary.astro';
+import RepoStat from '../../components/RepoStat.astro';
+
+**`prime-radiant-inc/evener`** tags six patch releases — **v0.3.42**, **v0.3.43**, and **v0.3.44** on Friday, plus **v0.3.45** and **v0.3.46** on Monday and **v0.3.47** on Tuesday — carrying a broad hardening wave across web, iOS, hub, agent, and security surfaces with TestFlight notes confirming the iOS side shipped alongside. **`prime-radiant-inc/everyharness`** tags **v1.1.0** and same-day follow-up **v1.1.1**, landing its Actions and CLI check surface. **`obra/superpowers`** tags **v7.1.0**. No new non-fork repos were created in this window. This week is still open: the data below runs cutoff-to-cutoff through Friday evening, not the full calendar week.
+
+<section class="summary">
+
+<WeekSummary week="2026-12-14" />
+
+<p class="cutoff-note">Commit identities include bot accounts.</p>
+
+</section>
+
+<section class="featured">
+
+## Featured
+
+<article class="repo">
+
+### [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener)
+
+<p class="repo-desc">A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.</p>
+
+<RepoStat org="prime-radiant-inc" name="evener" week="2026-12-14" />
+
+Six patch releases land across Friday through Tuesday — **v0.3.42** (Friday Dec 12 00:21 UTC), **v0.3.43** (Friday Dec 12 09:33 UTC), **v0.3.44** (Friday Dec 12 23:29 UTC), **v0.3.45** (Mon Dec 15 05:25 UTC), **v0.3.46** (Mon Dec 15 16:00 UTC), and **v0.3.47** (Tue Dec 16 11:54 UTC) — with TestFlight notes commits confirming the iOS side alongside. The dominant thread is **web correctness**: swept-body adoption for newer steps from "no current match", settled delegate hover-card duration from activity timestamps, sweep fallback strictly older than dropped anchor, DocPane and LinksTab pending while thread model is unconfirmed, pre-ready cache previews preserved when `clearCachedSession` fires, and previous find-pin released when adopting a keyless body — fixes by Prakhar Sharma and others via PRs #8351, #8391, #8389, #8352, #8390 and related. **iOS** ships Duo rail detection and cover placement, completion-strip glyphs aligned to ToolFamily symbols, the focused composer showing model and effort, a leading Duo rail and cover-rail placement fix, and Board UI nightly runs, with transcript tests adapted to Duo cover. **Agent/hub** ships worktree-exit refusal when restore target is unusable, live-goal resolution for queued goal wakes, keyed deferred-schema redisclosure across folds, transcript contents-alias resolution, snapshot `core.fsmonitor` disable in status probe, metadata `.meta.json` readability report, ask-answer admission while parked turn unwinds, root-directory read grant for darwin code worker, ACP fixture client decoupled from serve stop context, app tab kept alive on popout after chat closes, HTML preview versioning for interactive sessions, LMS-run-to-thread plumbing decoupled from thread tool (#8579/#8991), archived dashboard delete-after, quota (402) classified as non-retryable, and a memory-efficiency guide. **Security** hardens daemon listeners to require authentication (F-e44e0fa839), with transcript, snapshot, doctor, and schedule fixes. **Hygiene** includes schedule-dispatch target persisted, ordered dispatch kept moving, metadata-only walks skipping transcript sidecars, announcement construction guarded downstream, roster completions published together, cached conversations reused, and comma-log ordering hardened. All six tags are window-contained and in-org author **Jesse Vincent (staff, `obra`)** dominates, with outside contributors **Prakhar Sharma**, **SaladDay**, and **Asish** contributing web/docs/plugin fixes.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/everyharness](https://github.com/prime-radiant-inc/everyharness)
+
+<p class="repo-desc">Generate a coding-agent plugin for every harness from one config file</p>
+
+<RepoStat org="prime-radiant-inc" name="everyharness" week="2026-12-14" />
+
+Second featured item — a compact v1.1 cycle shipping its **Actions and CLI check surface**. Sunday Dec 14 lands **v1.1.0** (release/1.1.0 branch, PR #28) and same-day follow-up **v1.1.1** (PR #29) with a chore bump to 1.0.1 earlier in window by `obra`. The feature thread is a **GitHub Action**: a read-only composite Action with `v1` release tag and npm-staged publish gated on successful publish (PR #24, `ci(release)` plus major-tag gate). Alongside, an umbrella **CLI check** surface lands: `generate --check` in-memory freshness check (PR #22) and an umbrella `check` command with `--format github` (PR #23, feat/cli). A **Codex doc hook fix** (`fix(codex)`) reflects manifest hooks override in `installDoc` (PR #29's content commit). All non-merge authors in-window are **Drew Ritter (staff, `arittr`)** except the single 1.0.1 bump by `obra` — both in-org.
+
+</article>
+
+<article class="repo">
+
+### [obra/superpowers](https://github.com/obra/superpowers)
+
+<p class="repo-desc">An agentic skills framework &amp; software development methodology that works.</p>
+
+<RepoStat org="obra" name="superpowers" week="2026-12-14" />
+
+Third featured item — tags **v7.1.0** Friday Dec 12 (Thu Dec 11 16:00 PST, i.e. just after the exclusive-start edge, so window-contained). The release note is "fewer brainstorming questions, quicker small fixes, safer worktree cleanup" (PR #2792). Commit-wise this window is light — the release commit itself is the only default-branch commit in-window (PR #2792 merge commit landed Dec 11 16:00 PST, i.e. Dec 12 00:00 UTC), with the bulk of the eight merged PRs' content commits authored before window and counting only as PR activity per cutoff-merge-exclusion rule. The eight merged PRs in-window are #2792, #2794, #2804, #2805, #2808, #2812, #2813, #2814 — all authored by `obra`/`arittr` (in-org). In-window commit author: **Drew Ritter (staff, `arittr`)** (release bump). Its stats chips read near-zero commits by design, not as a data error: cutoff mode counts content commits, and this window's merges carried PRs whose content commits predate the window — the merged-PR list is the activity.
+
+</article>
+
+</section>
+
+<section class="second-tier">
+
+## Also shipped
+
+<article class="repo">
+
+### [prime-radiant-inc/model-capabilities](https://github.com/prime-radiant-inc/model-capabilities)
+
+<p class="repo-desc">Relative domain tiers, effort guidance, and capability cards for AI models on top of models.dev</p>
+
+<RepoStat org="prime-radiant-inc" name="model-capabilities" week="2026-12-14" />
+
+Not featured on its own this window (no new release tag in-window), but substantial activity: a **licensing wave** lands Dec 18 — CC BY data license, MIT code license, LICENSE.txt and `feat/cc-by-data-license` plus follow-on `chore(data)` commits — alongside the standing daily automation: `github-actions[bot]` daily capabilities refresh commits (Dec 12 → Dec 18) and a human updates-ledger and Pareto placement charts feature (Dec 13). Much of the LOC is generated data-file churn, not hand-authored prose — flagged same as every prior week for this repo. In-org author: **Jesse Vincent (staff, `obra`)**, plus `github-actions[bot]` daily bot.
+
+</article>
+
+<article class="repo">
+
+### [obra/dotfiles](https://github.com/obra/dotfiles)
+
+<p class="repo-desc">Jesse's personal dotfiles.</p>
+
+<RepoStat org="obra" name="dotfiles" week="2026-12-14" />
+
+Personal dotfiles with a focused **Linux onboarding and compositor** wave. Ships: `skills: add codifying-human-choices skill`; `agents: adopt line-count estimate rule`; `README: Linux onboarding covers dotfiles-private, ~/.ssh/s, and the op/bw secrets chain`; `stockyardd` LaunchAgent (apple-container backend, valid plist quiet on non-stockyard Macs, `fnox mise source` switched from `ubi:` to `github:`); `gitconfig` working on Linux as well as macOS; `CLAUDE.md` dropped journal/trivial-work/pre-commit-hook rules; `driftwm` compositor config, background shader, shortcuts; and `test: make lock-stray-zshrc and mac-bootstrap tests pass on Linux` (Dec 14 evening burst plus Dec 18 morning follow-ups). Sole in-org author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [obra/personal-agent-tooling](https://github.com/obra/personal-agent-tooling)
+
+<p class="repo-desc">Agent-facing personal-productivity CLIs paired with skills — Obsidian vault, Gmail/Google Calendar — with the uniform cos CLI contract</p>
+
+<RepoStat org="obra" name="personal-agent-tooling" week="2026-12-14" />
+
+Light follow-on after its Dec 4 creation and last week's initial push. Two in-window commits: `fastmail: preserve year mailboxes when archiving` (Sun Dec 14 16:38 PST → Mon Dec 15 00:38 UTC, so just inside window) and `fastmail: allow standing LOCAL.md auto-archive allowlists` (Wed Dec 17 19:25 PST → Thu Dec 18 03:25 UTC). Sole in-org author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/claude-plugin-stats](https://github.com/prime-radiant-inc/claude-plugin-stats)
+
+<p class="repo-desc">Daily scrape of Claude Code plugin install stats</p>
+
+<RepoStat org="prime-radiant-inc" name="claude-plugin-stats" week="2026-12-14" />
+
+Bot/unresolved-automation only, kept for completeness with standard caveats. Fourteen in-window daily commits — `github-actions[bot]` `Update plugin stats` plus `Rebuild chart data` pairs (Dec 12 → Dec 18) — no human authorship. No release tag this window.
+
+</article>
+
+<article class="repo">
+
+### [obra/muse-skills](https://github.com/obra/muse-skills)
+
+<p class="repo-desc">A collection of skills for Muse</p>
+
+<RepoStat org="obra" name="muse-skills" week="2026-12-14" />
+
+Seven `file-integrity` snapshot commits (Dec 12 → Dec 18) with no linked GitHub account to classify — flagged unresolved-automation, not attributed to a person, same convention as every recent week. No release tag this window.
+
+</article>
+
+<article class="repo">
+
+### [obra/superpowers-marketplace](https://github.com/obra/superpowers-marketplace)
+
+<p class="repo-desc">Curated Claude Code plugin marketplace</p>
+
+<RepoStat org="obra" name="superpowers-marketplace" week="2026-12-14" />
+
+Minimal. Single in-window commit: `Update superpowers to v7.1.0` (Thu Dec 11 16:04 PST → Fri Dec 12 00:04 UTC, Drew Ritter, in-org, bumping to the matching superpowers release). No release tag of its own this window.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/shipped](https://github.com/prime-radiant-inc/shipped)
+
+<p class="repo-desc">A weekly log of what Prime Radiant and obra shipped.</p>
+
+<RepoStat org="prime-radiant-inc" name="shipped" week="2026-12-14" />
+
+This blog's own repo. Single in-window commit: `week of 2026-12-07: publish post (Cadence accuracy pass approved)` by **Ada Sen (staff, `ada-sen`)** at `2026-12-11T23:41:01Z`, i.e. a few minutes after the exclusive-start edge — so it falls in *this* window's `(prev_cutoff, cutoff]` by the strict GT rule, even though it belongs conceptually to last week's publish. This is the same "post-lands-just-after-cutoff" artifact noted in prior weeks — footnote-tier only, with its line-count chip suppressed here for the same reason as past weeks' data-dump cells.
+
+</article>
+
+<p class="caveat"><em>Three more repos showed <code>pushed_at</code> after <code>prev_cutoff</code> but zero default-branch commits — <code>prime-radiant-inc/toolsmith</code>, <code>prime-radiant-inc/superpowers-evals</code>, and <code>obra/winpepper</code> — branch-only activity (feature branches, not merged to main), correctly zero under gather.py's default-branch rule; not a clone or API error (verified via both shallow and full <code>git clone</code> plus <code>git log</code>). The only fork among the pushed repos, <code>obra/lunatic-local</code> (fork of <code>lunaroute/lunatic-local</code>, created 2026-12-11), shows <code>fork: true</code> with <code>ahead_by: 0</code> on its compare and no in-window commits — correctly not featured as a new repo and not counted.</em></p>
+
+<p class="caveat"><em>No generated-LOC spikes in product repos: evener's churn is in line with its own recent weeks. The only caveat-worthy cells are the standing ones: <code>shipped</code> (committed data dump — suppressed), <code>muse-skills</code> (automation snapshots), and <code>model-capabilities</code> (data-file churn alongside real authorship).</em></p>
+
+</section>

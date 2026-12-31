@@ -42477,5 +42477,1271 @@
     },
     "cutoff": "2026-12-11T23:05:23+00:00",
     "prev_cutoff": "2026-12-04T23:03:47+00:00"
+  },
+  "2026-12-14": {
+    "summary": {
+      "repos_active": 10,
+      "featured_count": 3,
+      "second_tier_count": 7,
+      "commits": 239,
+      "merged_prs": 194,
+      "loc_added": 179154,
+      "loc_removed": 60706,
+      "contributors": 11,
+      "tagged_releases": 9,
+      "commit_only_bumps": 1
+    },
+    "repos": {
+      "prime-radiant-inc/evener": {
+        "commits": 180,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 170
+          },
+          {
+            "name": "Prakhar Sharma",
+            "count": 7
+          },
+          {
+            "name": "Asish",
+            "count": 2
+          },
+          {
+            "name": "SaladDay",
+            "count": 1
+          }
+        ],
+        "loc_added": 88507,
+        "loc_removed": 33382,
+        "merged_prs": [
+          {
+            "number": 9037,
+            "title": "fix(acp): connect to operator-installed harnesses, manage only ACP connectors",
+            "merged_at": "2026-12-18T07:34:40Z"
+          },
+          {
+            "number": 9036,
+            "title": "docs: align pr-shepherding and AGENTS.md with standing review and queue rules",
+            "merged_at": "2026-12-18T03:53:38Z"
+          },
+          {
+            "number": 9030,
+            "title": "fix(agent): refuse worktree exit when restore target is unusable",
+            "merged_at": "2026-12-18T01:14:57Z"
+          },
+          {
+            "number": 9034,
+            "title": "fix(agent): resolve live goal for queued goal wakes",
+            "merged_at": "2026-12-18T01:05:03Z"
+          },
+          {
+            "number": 9033,
+            "title": "fix(agent): redisclose keyed deferred schemas across folds",
+            "merged_at": "2026-12-18T00:54:31Z"
+          },
+          {
+            "number": 9032,
+            "title": "fix(transcripts): resolve contents alias and update stale message examples",
+            "merged_at": "2026-12-18T00:52:34Z"
+          },
+          {
+            "number": 9031,
+            "title": "fix(snapshot): disable core.fsmonitor in snapshotGit status probe",
+            "merged_at": "2026-12-18T00:35:48Z"
+          },
+          {
+            "number": 9029,
+            "title": "fix(doctor): report directory .meta.json as unreadable metadata",
+            "merged_at": "2026-12-18T00:31:53Z"
+          },
+          {
+            "number": 9028,
+            "title": "test(ios): adapt transcript tests to the Duo cover",
+            "merged_at": "2026-12-17T20:37:12Z"
+          },
+          {
+            "number": 9027,
+            "title": "fix(agent): admit ask answers while the parked turn unwinds",
+            "merged_at": "2026-12-17T20:14:33Z"
+          },
+          {
+            "number": 9026,
+            "title": "fix(ios): detect a leading Duo rail and cover rail placement",
+            "merged_at": "2026-12-17T19:41:06Z"
+          },
+          {
+            "number": 9025,
+            "title": "fix(test): decouple ACP fixture client from serve stop context",
+            "merged_at": "2026-12-17T18:48:43Z"
+          },
+          {
+            "number": 9024,
+            "title": "fix(sandbox): grant root directory read to darwin code worker",
+            "merged_at": "2026-12-17T19:11:26Z"
+          },
+          {
+            "number": 9000,
+            "title": "Keep HTML app popouts working after the chat closes",
+            "merged_at": "2026-12-17T06:38:00Z"
+          },
+          {
+            "number": 9012,
+            "title": "fix(provider,web): full-ID fallback availability, ModelIDs visibility, typed Vertex refusal (#8895, #8319, #8320)",
+            "merged_at": "2026-12-16T21:56:38Z"
+          },
+          {
+            "number": 9005,
+            "title": "ios: align completion strip glyphs with ToolFamily symbols",
+            "merged_at": "2026-12-16T21:56:38Z"
+          },
+          {
+            "number": 9010,
+            "title": "fix(hub,acp): archive recovery guidance, outline targets, tombstone gate, listener lifetime (#8097, #8734, #8753, #8960)",
+            "merged_at": "2026-12-16T21:54:39Z"
+          },
+          {
+            "number": 9006,
+            "title": "fix(hub): persist schedule dispatch target, keep ordered dispatch moving under slow-read saturation, refresh MCP tool inventory (#8423, #8840, #8948)",
+            "merged_at": "2026-12-16T21:54:39Z"
+          },
+          {
+            "number": 9016,
+            "title": "fix(hub): synchronize roster hook registration with publication (#8999)",
+            "merged_at": "2026-12-16T21:14:32Z"
+          },
+          {
+            "number": 9014,
+            "title": "web: keep composer for own-daemon delegates when disconnected",
+            "merged_at": "2026-12-16T21:14:32Z"
+          },
+          {
+            "number": 9015,
+            "title": "fix(agent): preserve signal-interrupted client turns for restore (#8361)",
+            "merged_at": "2026-12-16T21:09:31Z"
+          },
+          {
+            "number": 9013,
+            "title": "iOS: run the full Board UI suite nightly",
+            "merged_at": "2026-12-16T21:00:55Z"
+          },
+          {
+            "number": 9011,
+            "title": "fix(agent): name live direct-child delegates in end_turn warning (Refs #785)",
+            "merged_at": "2026-12-16T20:41:35Z"
+          },
+          {
+            "number": 9008,
+            "title": "fix(web): allow Create & start with unresolved provider availability (#8904)",
+            "merged_at": "2026-12-16T20:16:54Z"
+          },
+          {
+            "number": 9003,
+            "title": "web: replace retained-session composer with parent handoff",
+            "merged_at": "2026-12-16T19:39:25Z"
+          },
+          {
+            "number": 9002,
+            "title": "web, ios: swap delegate, job, and skill transcript icons",
+            "merged_at": "2026-12-16T18:49:40Z"
+          },
+          {
+            "number": 9001,
+            "title": "docs(ios): TestFlight notes for 0.3.47",
+            "merged_at": "2026-12-16T11:48:15Z"
+          },
+          {
+            "number": 8991,
+            "title": "feat(navigation): fold archived sessions by date and coalesce repositories",
+            "merged_at": "2026-12-16T10:23:26Z"
+          },
+          {
+            "number": 8995,
+            "title": "iPhone: show outgoing agent messages and whiteboard updates in the transcript",
+            "merged_at": "2026-12-16T08:57:34Z"
+          },
+          {
+            "number": 8996,
+            "title": "fix(agent): preload memory and URL tools in interactive root sessions",
+            "merged_at": "2026-12-16T08:34:11Z"
+          },
+          {
+            "number": 8820,
+            "title": "Add versioned HTML previews to interactive sessions",
+            "merged_at": "2026-12-16T08:22:36Z"
+          },
+          {
+            "number": 8994,
+            "title": "fix(agent): scope urls_add file links to the hub's served roots",
+            "merged_at": "2026-12-16T08:13:18Z"
+          },
+          {
+            "number": 8993,
+            "title": "fix(web): show armed and ended watch states in rows",
+            "merged_at": "2026-12-16T08:07:34Z"
+          },
+          {
+            "number": 8985,
+            "title": "fix(schedule): attempt busy fires with interrupt, ask queue, and outcome notices (Refs #8982)",
+            "merged_at": "2026-12-16T02:57:50Z"
+          },
+          {
+            "number": 8987,
+            "title": "fix(ios): full failed-step error, paged job log, send recovery, quote/flake fixes (#8771/#8761/#8754/#8487/#8823)",
+            "merged_at": "2026-12-16T00:20:42Z"
+          },
+          {
+            "number": 8986,
+            "title": "fix(ios): retained selection gate, foreign-harness commands, resume header, saved-copy race (#8396/#8385/#8384/#8723)",
+            "merged_at": "2026-12-16T00:12:17Z"
+          },
+          {
+            "number": 8984,
+            "title": "fix(hub): rank waiting sessions with working and release deploy gate before terminal record (#8769, #8800)",
+            "merged_at": "2026-12-15T22:35:47Z"
+          },
+          {
+            "number": 8981,
+            "title": "Simplify New session on iPhone and update selected hubs on iPhone and web",
+            "merged_at": "2026-12-15T22:21:30Z"
+          },
+          {
+            "number": 8983,
+            "title": "test(web,hub): replace timeout ceilings with deterministic synchronization and lighter fixtures (Refs #8109/#8520/#8466/#8538)",
+            "merged_at": "2026-12-15T21:44:29Z"
+          },
+          {
+            "number": 8975,
+            "title": "docs(ios): update TestFlight notes for 0.3.46",
+            "merged_at": "2026-12-15T15:55:03Z"
+          },
+          {
+            "number": 8969,
+            "title": "fix(ios): widen active composer and trail user bubbles",
+            "merged_at": "2026-12-15T10:40:41Z"
+          },
+          {
+            "number": 8974,
+            "title": "test(appserver): wait for slot phase before queue saturation refusal (Refs #8972)",
+            "merged_at": "2026-12-15T09:44:42Z"
+          },
+          {
+            "number": 8970,
+            "title": "Refresh the sidebar when a session accepts an answer or changes status",
+            "merged_at": "2026-12-15T09:29:34Z"
+          },
+          {
+            "number": 8963,
+            "title": "memory_write, notes_agent_set, delegate_send, communicate: unify the payload argument on content",
+            "merged_at": "2026-12-15T09:25:56Z"
+          },
+          {
+            "number": 8971,
+            "title": "test(web): use real view transition in transcript anchor reflow test (Refs #8814)",
+            "merged_at": "2026-12-15T09:08:05Z"
+          },
+          {
+            "number": 8968,
+            "title": "test(hub): walk only metadata files and skip transcript index sidecars (Refs #8837)",
+            "merged_at": "2026-12-15T08:05:15Z"
+          },
+          {
+            "number": 8965,
+            "title": "fix(ios): keep failed tool calls inside action groups",
+            "merged_at": "2026-12-15T07:58:52Z"
+          },
+          {
+            "number": 8967,
+            "title": "fix(ios): remove commands and file mentions from the add menu",
+            "merged_at": "2026-12-15T07:57:40Z"
+          },
+          {
+            "number": 8964,
+            "title": "tool: describe grep/memory_search pattern as an RE2 regex",
+            "merged_at": "2026-12-15T07:57:40Z"
+          },
+          {
+            "number": 8959,
+            "title": "test(web): flush scroll steps before alias switch in reflow test (Refs #8814)",
+            "merged_at": "2026-12-15T06:41:36Z"
+          },
+          {
+            "number": 8958,
+            "title": "test(hub): bound schedule wait polls and capture idle state on timeout (Refs #8947)",
+            "merged_at": "2026-12-15T07:08:56Z"
+          },
+          {
+            "number": 8957,
+            "title": "test(cmd/evener): wait for the first parent turn before starting the next ACP delegation turn (Refs #8945)",
+            "merged_at": "2026-12-15T06:39:03Z"
+          },
+          {
+            "number": 8956,
+            "title": "fix(ios): align composer indicators to the trailing edge",
+            "merged_at": "2026-12-15T07:08:56Z"
+          },
+          {
+            "number": 8894,
+            "title": "fix(security): require authentication on daemon listeners (F-e44e0fa839)",
+            "merged_at": "2026-12-15T06:52:58Z"
+          },
+          {
+            "number": 8887,
+            "title": "fix(security): mask Evener state root in sandboxed modes (X-0a59445a39)",
+            "merged_at": "2026-12-15T06:13:40Z"
+          },
+          {
+            "number": 8906,
+            "title": "fix(security): skip registry user config without a resolved root (X-b63cbc4a60)",
+            "merged_at": "2026-12-15T05:36:32Z"
+          },
+          {
+            "number": 8954,
+            "title": "fix(web): center the desktop Live row action menu",
+            "merged_at": "2026-12-15T05:28:37Z"
+          },
+          {
+            "number": 8953,
+            "title": "ios: TestFlight notes for 0.3.45",
+            "merged_at": "2026-12-15T05:18:52Z"
+          },
+          {
+            "number": 8952,
+            "title": "Stop reading folded agent history once all running branches are visible",
+            "merged_at": "2026-12-15T05:09:13Z"
+          },
+          {
+            "number": 8892,
+            "title": "fix(security): mask hub state and enforce the host sandbox floor (X-8b8e1152ea)",
+            "merged_at": "2026-12-15T05:09:13Z"
+          },
+          {
+            "number": 8950,
+            "title": "feat(web): sidebar session order controls and Live row polish",
+            "merged_at": "2026-12-15T04:57:27Z"
+          },
+          {
+            "number": 8908,
+            "title": "fix(security): validate browser helper port and private state directory (X-07fe6dbd76)",
+            "merged_at": "2026-12-15T04:46:08Z"
+          },
+          {
+            "number": 8905,
+            "title": "fix(security): validate transcript sidecar names during load (F-0231abf84c)",
+            "merged_at": "2026-12-15T04:45:51Z"
+          },
+          {
+            "number": 8901,
+            "title": "fix(security): restrict hub self-update to supported channels (F-9ac0035a5e)",
+            "merged_at": "2026-12-15T04:45:51Z"
+          },
+          {
+            "number": 8893,
+            "title": "fix(security): restrict transcript images to supported media types (X-bf1f4fe236)",
+            "merged_at": "2026-12-15T04:44:22Z"
+          },
+          {
+            "number": 8941,
+            "title": "feat(ios): show model and effort in the focused composer",
+            "merged_at": "2026-12-15T04:23:05Z"
+          },
+          {
+            "number": 8946,
+            "title": "fix(security): give synthetic daemon fixtures a process identity (F-9c36bfad68)",
+            "merged_at": "2026-12-15T04:17:59Z"
+          },
+          {
+            "number": 8923,
+            "title": "fix(web): cold recovery read adoption, pending refusal handoff, and convergence location retention",
+            "merged_at": "2026-12-15T01:05:23Z"
+          },
+          {
+            "number": 8920,
+            "title": "fix(web): restore user-message newlines, omitted task outlines, and hidden hovercard Escape",
+            "merged_at": "2026-12-15T03:16:37Z"
+          },
+          {
+            "number": 8919,
+            "title": "fix(plugins): guard late add results, filtered fold empty state, and filter row fill",
+            "merged_at": "2026-12-15T00:41:05Z"
+          },
+          {
+            "number": 8939,
+            "title": "test(agent): warm memory eval Go build cache across stage deadlines (Refs #8453)",
+            "merged_at": "2026-12-15T03:05:19Z"
+          },
+          {
+            "number": 8938,
+            "title": "test(agent,server): remove history-sweep and publication-length test races (Refs #8935/#8485)",
+            "merged_at": "2026-12-15T02:41:26Z"
+          },
+          {
+            "number": 8929,
+            "title": "test(web): remove deterministic timing races in browser and docs tests",
+            "merged_at": "2026-12-15T01:05:06Z"
+          },
+          {
+            "number": 8928,
+            "title": "fix(hub): remove test wall deadlines and missed relay retirement behind flakes",
+            "merged_at": "2026-12-15T01:05:06Z"
+          },
+          {
+            "number": 8927,
+            "title": "test/fix(agent): deterministic flake fixes for code-mode ordering, ACP stop join, goal event capture",
+            "merged_at": "2026-12-15T01:27:30Z"
+          },
+          {
+            "number": 8922,
+            "title": "fix(web): compact narrow composers, gate ACP file staging, single SSH user field, sheet footer clearance",
+            "merged_at": "2026-12-15T01:05:23Z"
+          },
+          {
+            "number": 8921,
+            "title": "fix(web): palette session rows, remote session links, welcome focus, and served file links",
+            "merged_at": "2026-12-15T00:41:22Z"
+          },
+          {
+            "number": 8944,
+            "title": "test(cmd/evener): hold shutdown drain while probing ACP delegation fence (Refs #8943)",
+            "merged_at": "2026-12-15T03:05:19Z"
+          },
+          {
+            "number": 8937,
+            "title": "build(lint): isolate Go-backed lint caches from ambient GOCACHE cleaning (#8545)",
+            "merged_at": "2026-12-15T02:41:27Z"
+          },
+          {
+            "number": 8930,
+            "title": "fix(cmd/evener): answer cancels in delegation tests without waiting the 5s budget",
+            "merged_at": "2026-12-15T01:38:44Z"
+          },
+          {
+            "number": 8926,
+            "title": "fix(docs,scenarios): shared mermaid sanitization, AppWire v7 runbook, real deletion decisions",
+            "merged_at": "2026-12-15T01:28:06Z"
+          },
+          {
+            "number": 8925,
+            "title": "fix(mergeq,tool-fluency): identify failed checks and confine default probe sandbox",
+            "merged_at": "2026-12-15T01:05:06Z"
+          },
+          {
+            "number": 8924,
+            "title": "fix(test,lint): make host fixtures umask-hermetic and exclude iOS build output from gitleaks",
+            "merged_at": "2026-12-15T00:52:26Z"
+          },
+          {
+            "number": 8934,
+            "title": "Show session tools in the About pane",
+            "merged_at": "2026-12-15T02:54:27Z"
+          },
+          {
+            "number": 8931,
+            "title": "fix(web): tighten desktop Live rail rows",
+            "merged_at": "2026-12-15T02:38:54Z"
+          },
+          {
+            "number": 8936,
+            "title": "Share job status across collapsed shell rows and sample only live pages",
+            "merged_at": "2026-12-15T02:08:16Z"
+          },
+          {
+            "number": 8932,
+            "title": "Clone only the requested job on daemon metadata and output reads",
+            "merged_at": "2026-12-15T01:50:39Z"
+          },
+          {
+            "number": 8933,
+            "title": "fix(web): hide composer chrome while a question is pending",
+            "merged_at": "2026-12-15T01:46:15Z"
+          },
+          {
+            "number": 8918,
+            "title": "job_status/job_stop: rename the target argument to job_id",
+            "merged_at": "2026-12-15T00:21:34Z"
+          },
+          {
+            "number": 8916,
+            "title": "Per-tool argument aliases; job_watch heals job_id/target to source",
+            "merged_at": "2026-12-14T22:15:37Z"
+          },
+          {
+            "number": 8917,
+            "title": "Log what holds up the worker when the inbound queue fills",
+            "merged_at": "2026-12-14T21:49:40Z"
+          },
+          {
+            "number": 8844,
+            "title": "Failed-job evidence in notifications; run-bare output discipline at prompt sites",
+            "merged_at": "2026-12-14T19:03:51Z"
+          },
+          {
+            "number": 8914,
+            "title": "Reclaim the obsolete session-search copy on the first hub upgrade",
+            "merged_at": "2026-12-14T19:07:03Z"
+          },
+          {
+            "number": 8913,
+            "title": "Target session search writes by rowid and order matches once",
+            "merged_at": "2026-12-14T18:58:41Z"
+          },
+          {
+            "number": 8909,
+            "title": "Publish roster completions together and avoid repeated work on hub reads",
+            "merged_at": "2026-12-14T12:37:25Z"
+          },
+          {
+            "number": 8852,
+            "title": "Add provider instance availability controls",
+            "merged_at": "2026-12-14T11:55:45Z"
+          },
+          {
+            "number": 8897,
+            "title": "Avoid repeated sidebar and transcript scans during browser updates",
+            "merged_at": "2026-12-14T11:53:51Z"
+          },
+          {
+            "number": 8896,
+            "title": "Keep archive confirmation and history reads independent of sidebar and search stalls",
+            "merged_at": "2026-12-14T11:30:26Z"
+          },
+          {
+            "number": 8886,
+            "title": "test(agent): consolidate goal-handoff tests into table-driven cases (-152 LOC)",
+            "merged_at": "2026-12-14T11:00:36Z"
+          },
+          {
+            "number": 8891,
+            "title": "test(web): retire cssBlock CSS-text pin tests and icon-family contract (-8,369 LOC)",
+            "merged_at": "2026-12-14T11:00:36Z"
+          },
+          {
+            "number": 8889,
+            "title": "test(stores): share IndexedDB cache test scaffolding (-431 LOC)",
+            "merged_at": "2026-12-14T10:58:06Z"
+          },
+          {
+            "number": 8391,
+            "title": "fix(web): adopt swept body on newer step from no current match",
+            "merged_at": "2026-12-14T10:58:06Z"
+          },
+          {
+            "number": 8387,
+            "title": "fix(web): resolve location after rail unarchive when session lands beyond Recent page",
+            "merged_at": "2026-12-14T10:58:06Z"
+          },
+          {
+            "number": 8338,
+            "title": "fix(web): derive settled delegate hover-card duration from activity timestamps",
+            "merged_at": "2026-12-14T10:41:28Z"
+          },
+          {
+            "number": 8885,
+            "title": "test(cmd/evener): consolidate 32 fragmented ACP delegation test files into 5 suites (-573 LOC)",
+            "merged_at": "2026-12-14T10:14:51Z"
+          },
+          {
+            "number": 8389,
+            "title": "fix(web): keep Older sweep fallback strictly older than dropped anchor",
+            "merged_at": "2026-12-14T10:14:51Z"
+          },
+          {
+            "number": 8884,
+            "title": "test(acpdelegate): consolidate 12 fragmented test files into 5 suites (-806 LOC)",
+            "merged_at": "2026-12-14T09:22:51Z"
+          },
+          {
+            "number": 8879,
+            "title": "refactor(hubcore): delete revisionedStore generic spine and restore concrete stores",
+            "merged_at": "2026-12-14T09:06:55Z"
+          },
+          {
+            "number": 8878,
+            "title": "Fix Code Mode worker RSS accounting and concurrent workspace copies",
+            "merged_at": "2026-12-14T09:05:02Z"
+          },
+          {
+            "number": 8880,
+            "title": "frontend(markdown): remove unreachable compact density on MarkdownBubble",
+            "merged_at": "2026-12-14T08:58:21Z"
+          },
+          {
+            "number": 8881,
+            "title": "test(hub): trim schedule test fixtures and drop stale research memo",
+            "merged_at": "2026-12-14T08:57:10Z"
+          },
+          {
+            "number": 8882,
+            "title": "revert(agent): drop #8628 zero-profile-sample pending-question decoder",
+            "merged_at": "2026-12-14T08:56:30Z"
+          },
+          {
+            "number": 8877,
+            "title": "docs(workflow): tighten issue-filing bar, shared-helper guard, and triage vocabulary",
+            "merged_at": "2026-12-14T08:53:10Z"
+          },
+          {
+            "number": 8678,
+            "title": "fix(registry): use MiniMax-M3.1-Flash as the minimax cheap model",
+            "merged_at": "2026-12-14T08:45:45Z"
+          },
+          {
+            "number": 8340,
+            "title": "fix(web): keep DocPane and LinksTab pending while thread model is an unconfirmed pre-ready cache preview",
+            "merged_at": "2026-12-14T08:44:48Z"
+          },
+          {
+            "number": 8366,
+            "title": "docs(ops): say the PR watchdog can re-dispatch a dropped ci.yml run (#8103)",
+            "merged_at": "2026-12-14T08:39:14Z"
+          },
+          {
+            "number": 8876,
+            "title": "agent: reuse a durably saved delegate notice across release drift",
+            "merged_at": "2026-12-14T08:28:58Z"
+          },
+          {
+            "number": 8365,
+            "title": "fix(plugins): keep a source symlink to a directory as a link when copying (#8362)",
+            "merged_at": "2026-12-14T08:28:58Z"
+          },
+          {
+            "number": 8872,
+            "title": "Keep archived folders separate and clear deleted projects on iOS",
+            "merged_at": "2026-12-14T07:32:54Z"
+          },
+          {
+            "number": 8871,
+            "title": "Hub tests: drain the history writer before checking a saved turn",
+            "merged_at": "2026-12-14T05:56:49Z"
+          },
+          {
+            "number": 8867,
+            "title": "Retire Test runs across the hub, web, React Native and iOS",
+            "merged_at": "2026-12-14T05:42:13Z"
+          },
+          {
+            "number": 8869,
+            "title": "Hub: show where stalled history reads are waiting",
+            "merged_at": "2026-12-14T04:57:11Z"
+          },
+          {
+            "number": 8868,
+            "title": "Resume ongoing goal work without appending another reminder",
+            "merged_at": "2026-12-14T03:29:07Z"
+          },
+          {
+            "number": 8854,
+            "title": "Reuse cached conversations and cut redundant navigation and activity reads",
+            "merged_at": "2026-12-14T00:53:01Z"
+          },
+          {
+            "number": 8853,
+            "title": "fix(ios): keep the answer and Send in the scrolling question card",
+            "merged_at": "2026-12-14T00:01:14Z"
+          },
+          {
+            "number": 8848,
+            "title": "fix: use Evener shared widgets for ACP surfaces",
+            "merged_at": "2026-12-13T22:35:58Z"
+          },
+          {
+            "number": 8841,
+            "title": "hub: keep used remote idle sessions from showing Not started",
+            "merged_at": "2026-12-13T20:35:30Z"
+          },
+          {
+            "number": 8843,
+            "title": "iOS: Keep the stalled retry duration visible on narrow screens",
+            "merged_at": "2026-12-13T20:09:10Z"
+          },
+          {
+            "number": 8842,
+            "title": "web: derive background stream turns on first read",
+            "merged_at": "2026-12-13T19:40:31Z"
+          },
+          {
+            "number": 8834,
+            "title": "Self-heal tool-call failures: fold redisclosure, arg aliases, delegate starter kit",
+            "merged_at": "2026-12-13T19:24:16Z"
+          },
+          {
+            "number": 8826,
+            "title": "ios: fold adjacent actions, reveal times on a pull and show activity once",
+            "merged_at": "2026-12-13T18:09:34Z"
+          },
+          {
+            "number": 8838,
+            "title": "Read the transcript width once per render for offscreen estimates",
+            "merged_at": "2026-12-13T10:49:44Z"
+          },
+          {
+            "number": 8836,
+            "title": "Group streaming transcript renders and skip unchanged queue work",
+            "merged_at": "2026-12-13T09:51:18Z"
+          },
+          {
+            "number": 8835,
+            "title": "Fix Codex Responses Lite 400s when switching models with saved reasoning",
+            "merged_at": "2026-12-13T09:11:11Z"
+          },
+          {
+            "number": 8825,
+            "title": "Keep an agent message visible as recorded history replaces its preview",
+            "merged_at": "2026-12-13T07:04:16Z"
+          },
+          {
+            "number": 8821,
+            "title": "Skip repeated history scans while streaming and watch only visible delegate cards",
+            "merged_at": "2026-12-13T07:00:22Z"
+          },
+          {
+            "number": 8819,
+            "title": "ios: TestFlight notes for 0.3.44",
+            "merged_at": "2026-12-13T00:25:29Z"
+          },
+          {
+            "number": 8817,
+            "title": "ios: align the write-preview test with the step's glyph column",
+            "merged_at": "2026-12-12T22:28:16Z"
+          },
+          {
+            "number": 8815,
+            "title": "web: skip hidden transcript rows and reuse settled history while streaming",
+            "merged_at": "2026-12-12T21:39:05Z"
+          },
+          {
+            "number": 8813,
+            "title": "ios: lead each tool call with its kind's glyph",
+            "merged_at": "2026-12-12T20:19:28Z"
+          },
+          {
+            "number": 8812,
+            "title": "fix(agent): disclose delegate_send after nested run_code delegate",
+            "merged_at": "2026-12-12T15:42:00Z"
+          },
+          {
+            "number": 8808,
+            "title": "web: limit live update work to changed sessions and visible rows",
+            "merged_at": "2026-12-12T13:34:46Z"
+          },
+          {
+            "number": 8809,
+            "title": "web: pace offscreen history recovery without holding up the open conversation",
+            "merged_at": "2026-12-12T13:13:20Z"
+          },
+          {
+            "number": 8805,
+            "title": "Keep session search rebuilds from blocking archive writes",
+            "merged_at": "2026-12-12T13:10:00Z"
+          },
+          {
+            "number": 8807,
+            "title": "test(agent): remove fork-context seed-range flake",
+            "merged_at": "2026-12-12T12:30:29Z"
+          },
+          {
+            "number": 8782,
+            "title": "fix(ios): evict deleted sessions from partial tree deletes",
+            "merged_at": "2026-12-12T10:58:08Z"
+          },
+          {
+            "number": 8803,
+            "title": "web: adopt Lucide as the hub's icon family",
+            "merged_at": "2026-12-12T10:54:42Z"
+          },
+          {
+            "number": 8801,
+            "title": "release the provision host gate before the terminal record write (#8372)",
+            "merged_at": "2026-12-12T10:23:30Z"
+          },
+          {
+            "number": 8799,
+            "title": "hub: ink the entity-link glyph with the words it introduces",
+            "merged_at": "2026-12-12T09:30:43Z"
+          },
+          {
+            "number": 8798,
+            "title": "transcript-display adopts the revisioned-store spine (\u00a7D.6, PR 2 of 2)",
+            "merged_at": "2026-12-12T09:00:33Z"
+          },
+          {
+            "number": 8794,
+            "title": "fix(ios): run the conversation cache's blocking writes off the shared async threads",
+            "merged_at": "2026-12-12T08:58:26Z"
+          },
+          {
+            "number": 8796,
+            "title": "Use a supported remote target in deploy tests on macOS",
+            "merged_at": "2026-12-12T07:49:15Z"
+          },
+          {
+            "number": 8795,
+            "title": "revisioned-store spine; keybindings adopts (\u00a7D.6, PR 1 of 2)",
+            "merged_at": "2026-12-12T07:23:25Z"
+          },
+          {
+            "number": 8783,
+            "title": "web,ios: give waiting sessions their own Live band",
+            "merged_at": "2026-12-12T06:58:09Z"
+          },
+          {
+            "number": 8793,
+            "title": "Use the current session\u2019s saved title after Clear",
+            "merged_at": "2026-12-12T06:34:29Z"
+          },
+          {
+            "number": 8791,
+            "title": "one wire-fields walker for both emitters (\u00a7D.8)",
+            "merged_at": "2026-12-12T06:27:59Z"
+          },
+          {
+            "number": 8789,
+            "title": "fix(acp): keep child stop available after a parent harness exit",
+            "merged_at": "2026-12-12T05:49:55Z"
+          },
+          {
+            "number": 8788,
+            "title": "Fix automatic session titles and refresh the sidebar when they arrive",
+            "merged_at": "2026-12-12T05:21:54Z"
+          },
+          {
+            "number": 8781,
+            "title": "Reuse unchanged resident message bodies on live history updates",
+            "merged_at": "2026-12-12T05:15:34Z"
+          },
+          {
+            "number": 8777,
+            "title": "Stop reloading session history every two seconds for a parked send",
+            "merged_at": "2026-12-12T05:14:49Z"
+          },
+          {
+            "number": 8746,
+            "title": "fix(ios): tidy transcript rows seen on a real hub",
+            "merged_at": "2026-12-12T04:55:52Z"
+          },
+          {
+            "number": 8775,
+            "title": "feat(web): show project on three-line Live rail rows",
+            "merged_at": "2026-12-12T04:48:17Z"
+          },
+          {
+            "number": 8784,
+            "title": "One union row and limit chains for both /v1/models routes (\u00a7D.2)",
+            "merged_at": "2026-12-12T04:42:23Z"
+          },
+          {
+            "number": 8773,
+            "title": "ios: TestFlight notes for 0.3.43",
+            "merged_at": "2026-12-12T04:18:16Z"
+          },
+          {
+            "number": 8778,
+            "title": "Honor remote session Rename in the sidebar",
+            "merged_at": "2026-12-12T03:44:20Z"
+          },
+          {
+            "number": 8772,
+            "title": "fix(acpdelegate): skip deleted children and reap vendor groups at reconcile",
+            "merged_at": "2026-12-12T03:42:28Z"
+          },
+          {
+            "number": 8749,
+            "title": "feat(ios): draw mermaid diagrams in replies",
+            "merged_at": "2026-12-12T03:07:02Z"
+          },
+          {
+            "number": 8774,
+            "title": "Memory absence canonical + one walk per cgroup hierarchy family (\u00a7D.4)",
+            "merged_at": "2026-12-12T03:05:03Z"
+          },
+          {
+            "number": 8750,
+            "title": "One post-commit sink for the host store (\u00a7D.9, hostreg half)",
+            "merged_at": "2026-12-12T02:05:29Z"
+          },
+          {
+            "number": 8339,
+            "title": "fix(web): preserve already-painted pre-ready cache previews when clearCachedSessions aborts",
+            "merged_at": "2026-12-12T01:46:09Z"
+          },
+          {
+            "number": 8390,
+            "title": "fix(web): release previous find pin when adopting a keyless body",
+            "merged_at": "2026-12-12T01:45:53Z"
+          },
+          {
+            "number": 8752,
+            "title": "refactor(hub): make the admission paths trust a healthy FTS answer",
+            "merged_at": "2026-12-12T01:34:34Z"
+          },
+          {
+            "number": 8745,
+            "title": "feat(ios): readable job links in replies; code spans link only real file names",
+            "merged_at": "2026-12-12T01:16:24Z"
+          },
+          {
+            "number": 8748,
+            "title": "fix(ios): float jump to latest at the trailing edge, above the Needs you arrow",
+            "merged_at": "2026-12-12T01:01:35Z"
+          },
+          {
+            "number": 8741,
+            "title": "fix(acpdelegate): surface teardown failures from permanent stop",
+            "merged_at": "2026-12-12T00:43:58Z"
+          },
+          {
+            "number": 8724,
+            "title": "perf(hub): slim past rows and make the FTS mirror authoritative for search",
+            "merged_at": "2026-12-12T00:09:48Z"
+          },
+          {
+            "number": 8747,
+            "title": "Skip unchanged composer queue reads during streamed replies",
+            "merged_at": "2026-12-12T00:14:08Z"
+          },
+          {
+            "number": 8737,
+            "title": "Local-path images: named on the chat wire, one reader for the providers that inline them",
+            "merged_at": "2026-12-11T23:48:59Z"
+          },
+          {
+            "number": 8742,
+            "title": "ios: TestFlight notes for 0.3.42",
+            "merged_at": "2026-12-11T23:41:13Z"
+          },
+          {
+            "number": 8721,
+            "title": "feat(ios): notification rows that go where they point, and thoughts that show their opening words",
+            "merged_at": "2026-12-11T23:07:09Z"
+          }
+        ],
+        "tagged_releases": [
+          {
+            "tag": "v0.3.47",
+            "name": "v0.3.47",
+            "published_at": "2026-12-16T11:54:01Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.46",
+            "name": "v0.3.46",
+            "published_at": "2026-12-15T16:00:40Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.45",
+            "name": "v0.3.45",
+            "published_at": "2026-12-15T05:25:18Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.44",
+            "name": "v0.3.44",
+            "published_at": "2026-12-12T23:29:14Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.43",
+            "name": "v0.3.43",
+            "published_at": "2026-12-12T09:33:50Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.42",
+            "name": "v0.3.42",
+            "published_at": "2026-12-12T00:21:03Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v0.3.47 published 2026-12-16T11:54:01Z; tagged release v0.3.46 published 2026-12-15T16:00:40Z; tagged release v0.3.45 published 2026-12-15T05:25:18Z; tagged release v0.3.44 published 2026-12-12T23:29:14Z; tagged release v0.3.43 published 2026-12-12T09:33:50Z; tagged release v0.3.42 published 2026-12-12T00:21:03Z",
+        "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.",
+        "html_url": "https://github.com/prime-radiant-inc/evener"
+      },
+      "prime-radiant-inc/everyharness": {
+        "commits": 8,
+        "authors": [
+          {
+            "name": "Drew Ritter",
+            "count": 7
+          },
+          {
+            "name": "Jesse Vincent",
+            "count": 1
+          }
+        ],
+        "loc_added": 23847,
+        "loc_removed": 149,
+        "merged_prs": [
+          {
+            "number": 29,
+            "title": "fix(codex): reflect manifest hooks override in installDoc (v1.1.1)",
+            "merged_at": "2026-12-14T18:15:16Z"
+          },
+          {
+            "number": 28,
+            "title": "chore(release): bump version to 1.1.0",
+            "merged_at": "2026-12-14T17:55:38Z"
+          },
+          {
+            "number": 24,
+            "title": "feat(action): add read-only composite GitHub Action and v1 release tag",
+            "merged_at": "2026-12-14T17:55:12Z"
+          },
+          {
+            "number": 22,
+            "title": "feat(cli): add generate --check in-memory freshness check",
+            "merged_at": "2026-12-14T17:54:26Z"
+          },
+          {
+            "number": 23,
+            "title": "feat(cli): add umbrella check command with --format github",
+            "merged_at": "2026-12-14T17:54:43Z"
+          }
+        ],
+        "tagged_releases": [
+          {
+            "tag": "v1.1.1",
+            "name": "v1.1.1",
+            "published_at": "2026-12-14T18:19:17Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v1.1.0",
+            "name": "v1.1.0",
+            "published_at": "2026-12-14T18:07:05Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [
+          {
+            "sha": "54587fbe01c10c2a98d1a3da7c652f74d9451c68",
+            "date": "2026-12-11T16:30:01-08:00",
+            "subject": "chore: bump version to 1.0.1",
+            "version": "1.0.1"
+          }
+        ],
+        "featured": true,
+        "featured_reason": "tagged release v1.1.1 published 2026-12-14T18:19:17Z; tagged release v1.1.0 published 2026-12-14T18:07:05Z",
+        "description": "Generate a coding-agent plugin for every harness from one config file",
+        "html_url": "https://github.com/prime-radiant-inc/everyharness"
+      },
+      "obra/superpowers": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Drew Ritter",
+            "count": 1
+          }
+        ],
+        "loc_added": 40381,
+        "loc_removed": 0,
+        "merged_prs": [
+          {
+            "number": 2812,
+            "title": "Keep plan headers in task briefs when the title starts with a phase",
+            "merged_at": "2026-12-18T17:52:19Z"
+          },
+          {
+            "number": 2813,
+            "title": "Keep lists, labels and examples distinct in rendered skills and templates",
+            "merged_at": "2026-12-18T01:26:20Z"
+          },
+          {
+            "number": 2814,
+            "title": "Use Git Bash\u2019s working directory in the SDD ownership test",
+            "merged_at": "2026-12-18T01:25:17Z"
+          },
+          {
+            "number": 2808,
+            "title": "Record custom Visual Companion choices",
+            "merged_at": "2026-12-18T00:35:27Z"
+          },
+          {
+            "number": 2805,
+            "title": "Keep the Visual Companion running after file errors and escape launcher error JSON",
+            "merged_at": "2026-12-17T23:35:23Z"
+          },
+          {
+            "number": 2804,
+            "title": "Preserve Visual Companion project sessions under /tmp",
+            "merged_at": "2026-12-15T22:05:08Z"
+          },
+          {
+            "number": 2794,
+            "title": "Build Codex portal packages without a previous release",
+            "merged_at": "2026-12-15T22:04:32Z"
+          },
+          {
+            "number": 2792,
+            "title": "Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup",
+            "merged_at": "2026-12-12T00:00:16Z"
+          }
+        ],
+        "tagged_releases": [
+          {
+            "tag": "v7.1.0",
+            "name": "v7.1.0",
+            "published_at": "2026-12-12T00:03:32Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v7.1.0 published 2026-12-12T00:03:32Z",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "html_url": "https://github.com/obra/superpowers"
+      },
+      "prime-radiant-inc/model-capabilities": {
+        "commits": 15,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 8
+          },
+          {
+            "name": "github-actions[bot]",
+            "count": 7
+          }
+        ],
+        "loc_added": 6868,
+        "loc_removed": 1469,
+        "merged_prs": [
+          {
+            "number": 1,
+            "title": "License generated data under CC BY 4.0 and code under MIT",
+            "merged_at": "2026-12-18T19:06:20Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Relative domain tiers, effort guidance, and capability cards for AI models on top of models.dev",
+        "html_url": "https://github.com/prime-radiant-inc/model-capabilities"
+      },
+      "prime-radiant-inc/claude-plugin-stats": {
+        "commits": 14,
+        "authors": [
+          {
+            "name": "github-actions[bot]",
+            "count": 14
+          }
+        ],
+        "loc_added": 763,
+        "loc_removed": 612,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Daily scrape of Claude Code plugin install stats",
+        "html_url": "https://github.com/prime-radiant-inc/claude-plugin-stats"
+      },
+      "prime-radiant-inc/shipped": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Ada Sen",
+            "count": 1
+          }
+        ],
+        "loc_added": 715909,
+        "loc_removed": 0,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "A weekly log of what Prime Radiant and obra shipped.",
+        "html_url": "https://github.com/prime-radiant-inc/shipped",
+        "loc_suppressed": true
+      },
+      "obra/dotfiles": {
+        "commits": 10,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 10
+          }
+        ],
+        "loc_added": 510,
+        "loc_removed": 53,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/dotfiles"
+      },
+      "obra/personal-agent-tooling": {
+        "commits": 2,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 2
+          }
+        ],
+        "loc_added": 12389,
+        "loc_removed": 2,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Agent-facing personal-productivity CLIs paired with skills \u2014 Obsidian vault, Gmail/Google Calendar \u2014 with the uniform cos CLI contract",
+        "html_url": "https://github.com/obra/personal-agent-tooling"
+      },
+      "obra/muse-skills": {
+        "commits": 7,
+        "authors": [
+          {
+            "name": "file-integrity",
+            "count": 7
+          }
+        ],
+        "loc_added": 5888,
+        "loc_removed": 25038,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/muse-skills"
+      },
+      "obra/superpowers-marketplace": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Drew Ritter",
+            "count": 1
+          }
+        ],
+        "loc_added": 1,
+        "loc_removed": 1,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Curated Claude Code plugin marketplace",
+        "html_url": "https://github.com/obra/superpowers-marketplace"
+      }
+    },
+    "cutoff": "2026-12-18T23:30:00+00:00",
+    "prev_cutoff": "2026-12-11T23:05:23+00:00"
   }
 }
