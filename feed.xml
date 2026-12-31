@@ -5,7 +5,15 @@
   <link href="https://prime-radiant-inc.github.io/shipped/feed.xml" rel="self" />
   <link href="https://prime-radiant-inc.github.io/shipped/" />
   <id>https://prime-radiant-inc.github.io/shipped/</id>
-  <updated>2026-12-11T00:00:00.000Z</updated>
+  <updated>2026-12-18T00:00:00.000Z</updated>
+  <entry>
+    <title>evener ships six patch releases through a web correctness and iOS Duo wave, everyharness lands its Actions and CLI check surface with v1.1, and superpowers tags v7.1.0</title>
+    <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-12-14" />
+    <id>https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-12-14</id>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <published>2026-12-18T00:00:00.000Z</published>
+    <summary>Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. prime-radiant-inc/evener tags six patch releases, v0.3.42 through v0.3.47, through a broad hardening wave across web, iOS, hub, agent, and security surfaces. prime-radiant-inc/everyharness tags v1.1.0 and v1.1.1, landing its read-only composite GitHub Action and umbrella CLI check surface. obra/superpowers tags v7.1.0.</summary>
+  </entry>
   <entry>
     <title>evener ships five patch releases as its Code Mode build-out lands end-to-end, three new repos debut — model-capabilities, tack, and feedback — and edition&apos;s Social Voices reaches release</title>
     <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-12-07" />
