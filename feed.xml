@@ -5,7 +5,15 @@
   <link href="https://prime-radiant-inc.github.io/shipped/feed.xml" rel="self" />
   <link href="https://prime-radiant-inc.github.io/shipped/" />
   <id>https://prime-radiant-inc.github.io/shipped/</id>
-  <updated>2026-12-25T00:00:00.000Z</updated>
+  <updated>2027-01-01T00:00:00.000Z</updated>
+  <entry>
+    <title>evener ships six patch releases through an agent runtime extraction and test-suite consolidation wave, and p-doom arrives as a new browser game</title>
+    <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-12-28" />
+    <id>https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-12-28</id>
+    <updated>2027-01-01T00:00:00.000Z</updated>
+    <published>2027-01-01T00:00:00.000Z</published>
+    <summary>Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. prime-radiant-inc/evener tags six patch releases, v0.3.75 through v0.3.80, through an agent runtime extraction and test-suite consolidation wave. obra/p-doom arrives as a brand-new browser game repo.</summary>
+  </entry>
   <entry>
     <title>evener ships twenty-seven patch releases across a message-queue and MCP OAuth wave, testbench and distraction arrive as new repos, and edition and toolsmith tag releases</title>
     <link href="https://prime-radiant-inc.github.io/shipped/posts/week-of-2026-12-21" />
