@@ -1,0 +1,170 @@
+---
+title: "evener ships six patch releases through an agent runtime extraction and test-suite consolidation wave, and p-doom arrives as a new browser game"
+week: "Week of December 28, 2026"
+dateStart: 2026-12-28
+dateEnd: 2027-01-03
+pubDate: 2027-01-01
+summary: "Partial week — data runs cutoff-to-cutoff through Friday evening, not the full calendar week. prime-radiant-inc/evener tags six patch releases, v0.3.75 through v0.3.80, through an agent runtime extraction and test-suite consolidation wave. obra/p-doom arrives as a brand-new browser game repo."
+draft: false
+---
+
+import WeekSummary from '../../components/WeekSummary.astro';
+import RepoStat from '../../components/RepoStat.astro';
+
+**`prime-radiant-inc/evener`** is the week's flagship again with **six patch releases** from **v0.3.75** (Sat Dec 26 14:11 UTC) through **v0.3.80** (Thu Jan 1 17:06 UTC), roughly one per day with a New Year's Day capstone. The underlying wave is the densest **agent runtime extraction** and **test-suite consolidation** yet — notes, hub, goal, Code Mode, and memory runtimes pulled into dedicated `internal/` packages, paired with sweeping test-suite consolidations across delegate, MCP, tool, sandbox, execenv, and transcript surfaces. **`obra/p-doom`** arrives Dec 29 as a brand-new browser game repo, "P(DOOM): a first-person browser game about p(doom)." This week is still open: the data below runs cutoff-to-cutoff through Friday evening, not the full calendar week.
+
+<section class="summary">
+
+<WeekSummary week="2026-12-28" />
+
+<p class="cutoff-note">Cutoff window is Friday Dec 25 23:30 UTC to Friday Jan 1 23:30 UTC (exclusive start, inclusive end). Commit identities include bot accounts.</p>
+
+</section>
+
+<section class="featured">
+
+## Featured
+
+<article class="repo">
+
+### [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener)
+
+<p class="repo-desc">A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.</p>
+
+<RepoStat org="prime-radiant-inc" name="evener" week="2026-12-28" />
+
+The week's flagship for a fourth straight week, with six tagged releases **v0.3.75** through **v0.3.80** from Dec 26 to Jan 1 — one per day with a New Year's Day capstone. The underlying wave is the densest **agent runtime extraction** and **test-suite consolidation** yet in the blog's history. The arc opens with a fix for idle-history compression after delegate launch failures (`fix(hub): let idle histories compress after a delegate failed to launch`), then moves into a sustained extraction series: notes runtime and tools into `internal/notes` (#10611), hub/manager runtime into `internal/hubtool` (#10606), goal runtime into `internal/goal` (#10605), Code Mode session runtime into `internal/codemode` (#10602), and memory runtime into `internal/memoryview` (#10599). Between those extractions sits a parallel **test consolidation** sweep: consolidating delegatestore / worktree / admission / watch suites (#10609), eliminating root `cov`/`task`-named test files (#10607), consolidating MCP / hooks / plugin / skill suites (#10608), tool / repair / schema suites (#10604), hub suites with subpackage coverage purges, sandbox suites (87 files into 23 suites, #10595), `execenv` (145 → 34 suites, #10597) and `contextmgr` (49 → 11 suites, #10601) suites, plus transcript/doctor, restore/steering, and tool/MCP journey groupings. Supporting fixes include idle-compression and idle-daemon retirement, transcript timeout handling, startup hook continuity, appwire client topics, sandbox repairs, CLI and web perf passes, and docs explaining browser/plugin/queue/session mechanics. iOS ships fixes for hub-name line-wrapping and attachment handling. CI trims coverage roots and adds ceiling-only structure ratchets via `repoaudit` (#10594). In-org authorship: **Jesse Vincent (staff, `obra`)** for the overwhelming majority; plus `dependabot[bot]` bumping `ruby/setup-ruby` and a single outside contribution from **Jay Chauhan** (`JayChauhan2`) on a web test-harness bound — see Contributors. Every release tag's `published_at` falls after `prev_cutoff` and before `cutoff`, and each was published on the default branch; they are featured for being tagged, not for line churn.
+
+</article>
+
+<article class="repo">
+
+### [obra/p-doom](https://github.com/obra/p-doom)
+
+<p class="repo-desc">A first-person browser game about p(doom). Six chapters, five endings, and Claude in your headset.</p>
+
+<RepoStat org="obra" name="p-doom" week="2026-12-28" />
+
+Brand-new repo created Mon Dec 29 13:55 UTC: "P(DOOM): a first-person browser game about p(doom)." Ships its initial public push in three commits: `P(DOOM): a first-person browser game about AI risk`, `Shrink textures to WebP and prefetch the next chapter`, and `Add the original prompt to the README`. Featured for being newly created (non-fork); no releases yet. Sole in-window author: **Jesse Vincent (staff, `obra`)**. The added lines reflect a first-day push with vendored assets, not a data-churn anomaly.
+
+</article>
+
+</section>
+
+<section class="second-tier">
+
+## Also shipped
+
+<article class="repo">
+
+### [obra/photo-management](https://github.com/obra/photo-management)
+
+<RepoStat org="obra" name="photo-management" week="2026-12-28" />
+
+The week's second-largest wave, anchored to **Review / Reads optics** work on the photo manager. The window is a sustained pass through catalog navigation, video receipts, compact Review fit, and similarity/search correctness: restoring a Reads pause that reclaims compact Review photo fit, sizing corrected optics exports, stabilizing catalog navigation and import receipts and similarity ownership, keeping the selected import receipt visible before history controls, calling the pinned egui overscroll accessor in the filmstrip guard, fixing far-filmstrip follow and disclosure of excluded movies while retiring stale similarity results, reserving responsive Review dock controls and keeping the selected Review photo ready while Reads are paused, requiring a fresh explicit keeper in a corrupt-epoch HDR regression, reproducing paused-Reads blocking a selected Review picture, implementing recorded-offset burst boundaries and frozen Review decision protection, plus viewport arbitration across host frames and startup/Library continuity refinements. Merged PRs in-window include fixes for Review dock overlap, catalog/import/similarity stabilization, and Review optics restoration — all authored in-window. Authors in-window include **Jesse Vincent (staff, `obra`)** for review/catalog logic, plus a distinct automation-style author **Teststrip Dot / Dot / dot** — see Contributors caveat; those Dot-named commits carry the filmstrip and import-test scaffolding and appear with no linked GitHub login.
+
+</article>
+
+<article class="repo">
+
+### [obra/distraction](https://github.com/obra/distraction)
+
+<p class="repo-desc">E-ink firmware for the Metalio E-Ink 4 Plus. Read EPUBs, catch up on Edition, and follow Evener sessions over Tailscale.</p>
+
+<RepoStat org="obra" name="distraction" week="2026-12-28" />
+
+The Metalio E-Ink reading app continues its early-life hardening with a display-tuning and exposure wave. Work spans Plus panel modes (restoring standard GL16, entering Snow Crash Home, skipping scheduled full refreshes, describing reading weight and illustrated page cache), Edition font preference regression tests, selectable anti-aliased text rendering, camera-crop and exposure mask replay, four-page ink exposure probing during split-gray busy intervals, measurement of residual ink at multiple heights, white recovery and split-gray pulse comparisons, overlapping text isolation, EEGO trial recordings and upper-strip glare isolation, and systematic A4 gray-plane planning (classifying dots, checking limiting dimensions, matching preview/completion times and upper-paper residuals, publishing confirmed gray edges, using octal RAM). No releases or PRs this window — active for default-branch commits only. Sole in-window author: **Jesse Vincent (staff, `obra`)**.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/claude-plugin-stats](https://github.com/prime-radiant-inc/claude-plugin-stats)
+
+<p class="repo-desc">Daily scrape of Claude Code plugin install stats</p>
+
+<RepoStat org="prime-radiant-inc" name="claude-plugin-stats" week="2026-12-28" />
+
+Bot-only: eleven daily commits — `github-actions[bot]` "Rebuild chart data" and "Update plugin stats" pairs (Dec 26 → Jan 1) with a duplicate rebuild on Jan 1. No human-authored changes in-window. Standing footnote-tier, caveat: chart data is generated output.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/model-capabilities](https://github.com/prime-radiant-inc/model-capabilities)
+
+<p class="repo-desc">Relative domain tiers, effort guidance, and capability cards for AI models on top of models.dev</p>
+
+<RepoStat org="prime-radiant-inc" name="model-capabilities" week="2026-12-28" />
+
+Seven bot daily-refresh commits — `chore(data): daily capabilities refresh (2026-12-26 → 2027-01-01)` via `github-actions[bot]`. No human-authored changes in-window beyond the refresh. Standing data-churn caveat: part of this repo's LOC is generated data files and dist output.
+
+</article>
+
+<article class="repo">
+
+### [obra/muse-skills](https://github.com/obra/muse-skills)
+
+<p class="repo-desc">A collection of skills for Muse</p>
+
+<RepoStat org="obra" name="muse-skills" week="2026-12-28" />
+
+Four `file-integrity` snapshot commits (Dec 26 → Dec 31) with no linked GitHub account to classify — flagged unresolved-automation, not attributed to a person, same convention as every recent week. No release tag this window.
+
+</article>
+
+<article class="repo">
+
+### [obra/dotfiles](https://github.com/obra/dotfiles)
+
+<p class="repo-desc">Jesse's personal dotfiles.</p>
+
+<RepoStat org="obra" name="dotfiles" week="2026-12-28" />
+
+Two in-window commits by **Jesse Vincent (staff, `obra`)** refining Muse/Codex instructions: fixing drift, elevating standing-directions, adding a pre-ask rule, and keeping the total production diff guard at the agreed threshold. No releases.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/testbench](https://github.com/prime-radiant-inc/testbench)
+
+<p class="repo-desc">Compare coding agents, models, and Superpowers versions on the same tasks. Measure token use, cost, and time, then grade the results with hidden tests.</p>
+
+<RepoStat org="prime-radiant-inc" name="testbench" week="2026-12-28" />
+
+Single in-window commit (counted) plus its merged PR **#5** (`Detect new Superpowers skills in opened_skills()`) by **Drew Ritter (staff, `arittr`)** — detecting new Superpowers skills in `opened_skills()` and its test cover. No new release this window; the initial Dec 21 public release remains the featured event for that week.
+
+</article>
+
+<article class="repo">
+
+### [obra/superpowers-chrome](https://github.com/obra/superpowers-chrome)
+
+<p class="repo-desc">Claude Code plugin for direct Chrome browser control via DevTools Protocol - zero dependencies</p>
+
+<RepoStat org="obra" name="superpowers-chrome" week="2026-12-28" />
+
+Single in-window commit by **Jesse Vincent (staff, `obra`)** — `fix(browsing): find listening pid without unbounded synchronous lsof on Linux (#78)` — and its merged PR #78. No release tag this window.
+
+</article>
+
+<article class="repo">
+
+### [prime-radiant-inc/shipped](https://github.com/prime-radiant-inc/shipped)
+
+<p class="repo-desc">A weekly log of what Prime Radiant and obra shipped.</p>
+
+<RepoStat org="prime-radiant-inc" name="shipped" week="2026-12-28" />
+
+This blog's own repo. Four in-window commits by **Ada Sen (staff, `ada-sen`)**: `draft: week of 2026-12-14 (shipped/week-of-2026-12-14) — Cadence review`, `publish: week of 2026-12-14 (draft: false, Cadence PASS)`, `draft: week of 2026-12-21 (shipped/week-of-2026-12-21) — Cadence review`, and `publish: week of 2026-12-21 (draft: false, Cadence PASS)` — draft and publish work for two prior weeks. Footnote-only this window, with its line-count chip suppressed here for the same reason as past weeks' data-dump cells.
+
+</article>
+
+<p class="caveat"><em>No new forks were created in-window. Two forks among the pushed candidates — <code>obra/crosspoint-reader</code> (fork of <code>crosspoint-reader/crosspoint-reader</code>) and <code>obra/freeink-sdk</code> — plus the two standing December forks (<code>prime-radiant-inc/acp-go-sdk</code> of <code>coder/acp-go-sdk</code>, created Dec 5, and <code>obra/lunatic-local</code> of <code>lunaroute/lunatic-local</code>, created Dec 11) all show <code>fork: true</code> with <code>ahead_by: 0</code> on their compare and no in-window commits — correctly not featured as new repos (per the <code>created_this_week &amp;&amp; !is_fork</code> rule) and not counted. No other repo among the 306 scanned satisfies either featured trigger this week. <code>obra/photo-management</code> (created <code>2026-12-24T19:42:38Z</code>) falls just before <code>prev_cutoff</code> (<code>2026-12-25T23:30:00Z</code>) and is therefore correctly not featured as "created this week" — its creation belongs to last week's window.</em></p>
+
+<p class="caveat"><em>Two identities need Jesse's call before the post can definitively label them — flagged as <strong>pending</strong> for Cadence handoff: <strong>Dot-family</strong> on <code>obra/photo-management</code> (<code>Teststrip Dot</code> / <code>Dot</code> / <code>dot</code>, 332 commits combined — <code>login: null</code> on every commit, no org-roster match) remains <strong>unresolved-automation, not attributed to a person</strong> pending Jesse's confirmation of whether this is a local test harness under a synthetic identity or a separate contributor. <strong>Jay Chauhan</strong> (<code>JayChauhan2</code>) on <code>prime-radiant-inc/evener</code> (single commit <code>test(web): bound silent Vitest stalls…</code> Dec 27, personal <code>users.noreply.github.com</code> email, not on live org roster) is classified <strong>outside</strong> for now, pending Jesse's confirmation if this is a new hire/contractor whose org invite post-dates the commit. Every other human commit resolves cleanly to the live org roster: <code>ada-sen</code>, <code>arittr</code>, <code>obra</code>. Bot accounts (<code>dependabot[bot]</code>, <code>github-actions[bot]</code>, <code>file-integrity</code>) are not persons; contributor attribution uses GitHub login when available, falling back to normalized email.</em></p>
+
+<p class="caveat"><em>Bot-only and unresolved-automation repos are kept in the active set with caveat-footnote treatment only, same convention as every recent week: <code>prime-radiant-inc/claude-plugin-stats</code> (<code>github-actions[bot]</code> only), <code>prime-radiant-inc/model-capabilities</code> (<code>github-actions[bot]</code> only), and <code>obra/muse-skills</code> (unresolved <code>file-integrity</code> automation). <code>obra/photo-management</code> also has substantial human authorship alongside the unresolved Dot-family automation, so it gets a normal write-up with the Dot caveat called out inline. <code>prime-radiant-inc/chao</code> and <code>prime-radiant-inc/sen-core-v2</code> are private repos and out of scope for this blog by definition (public-repo activity only). This post is number-free by convention — all counts, LOC, and release tallies render from the <code>WeekSummary</code> / <code>RepoStat</code> widgets off <code>src/data/weekly-stats.json</code>.</em></p>
+
+</section>

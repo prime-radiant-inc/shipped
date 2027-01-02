@@ -44068,5 +44068,4644 @@
     },
     "cutoff": "2026-12-25T23:30:00+00:00",
     "prev_cutoff": "2026-12-18T23:30:00+00:00"
+  },
+  "2026-12-28": {
+    "summary": {
+      "repos_active": 11,
+      "featured_count": 2,
+      "second_tier_count": 9,
+      "commits": 1810,
+      "merged_prs": 871,
+      "loc_added": 1105719,
+      "loc_removed": 795652,
+      "contributors": 11,
+      "tagged_releases": 6,
+      "commit_only_bumps": 0
+    },
+    "repos": {
+      "prime-radiant-inc/evener": {
+        "commits": 799,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 797
+          },
+          {
+            "name": "dependabot[bot]",
+            "count": 1
+          },
+          {
+            "name": "Jay Chauhan",
+            "count": 1
+          }
+        ],
+        "loc_added": 841549,
+        "loc_removed": 771397,
+        "merged_prs": [
+          {
+            "number": 10611,
+            "title": "refactor(agent): extract notes runtime and tools into internal/notes",
+            "merged_at": "2027-01-01T23:27:38Z"
+          },
+          {
+            "number": 10610,
+            "title": "Allow up to five pre-PR code review rounds",
+            "merged_at": "2027-01-01T23:15:23Z"
+          },
+          {
+            "number": 10609,
+            "title": "test(agent): consolidate delegatestore, worktree, admission, and watch suites",
+            "merged_at": "2027-01-01T23:11:51Z"
+          },
+          {
+            "number": 10607,
+            "title": "test(agent): eliminate 38 root cov/task-named test files",
+            "merged_at": "2027-01-01T23:05:21Z"
+          },
+          {
+            "number": 10608,
+            "title": "test(agent): consolidate mcp, hooks, plugin, and skill test suites",
+            "merged_at": "2027-01-01T23:02:12Z"
+          },
+          {
+            "number": 10606,
+            "title": "refactor(agent): extract hub/manager runtime into internal/hubtool",
+            "merged_at": "2027-01-01T22:49:26Z"
+          },
+          {
+            "number": 10605,
+            "title": "refactor(agent): extract goal runtime and tools into internal/goal",
+            "merged_at": "2027-01-01T22:47:06Z"
+          },
+          {
+            "number": 10604,
+            "title": "test(agent): consolidate tool, repair, and schema test suites",
+            "merged_at": "2027-01-01T22:38:40Z"
+          },
+          {
+            "number": 10603,
+            "title": "iOS: keep long hub names on one line on the Board",
+            "merged_at": "2027-01-01T22:37:32Z"
+          },
+          {
+            "number": 10602,
+            "title": "refactor(agent): extract Code Mode session runtime into internal/codemode",
+            "merged_at": "2027-01-01T22:29:30Z"
+          },
+          {
+            "number": 10597,
+            "title": "test(execenv): consolidate 145 test files into 34 topical suites",
+            "merged_at": "2027-01-01T22:26:29Z"
+          },
+          {
+            "number": 10601,
+            "title": "test(contextmgr): consolidate 49 test files into 11 topical suites",
+            "merged_at": "2027-01-01T22:11:11Z"
+          },
+          {
+            "number": 10598,
+            "title": "test(agent): consolidate transcript & doctor test suites (93 \u2192 28 files, -930 LOC)",
+            "merged_at": "2027-01-01T22:08:23Z"
+          },
+          {
+            "number": 10599,
+            "title": "refactor(agent): extract memory runtime and tools into internal/memoryview",
+            "merged_at": "2027-01-01T22:05:13Z"
+          },
+          {
+            "number": 10600,
+            "title": "web: remove the Steer and Queue legend above the composer",
+            "merged_at": "2027-01-01T22:01:11Z"
+          },
+          {
+            "number": 10596,
+            "title": "test(agent): consolidate jobstore suites and purge 13 subpackage cov files",
+            "merged_at": "2027-01-01T21:54:21Z"
+          },
+          {
+            "number": 10594,
+            "title": "repoaudit: add ceiling-only agent structure ratchets",
+            "merged_at": "2027-01-01T21:12:38Z"
+          },
+          {
+            "number": 10595,
+            "title": "refactor(sandbox): consolidate 87 test files into 23 topical suites and table-drive duplicates",
+            "merged_at": "2027-01-01T21:10:36Z"
+          },
+          {
+            "number": 10593,
+            "title": "iOS: Keep attachment and quote saves off the main thread",
+            "merged_at": "2027-01-01T20:48:19Z"
+          },
+          {
+            "number": 10592,
+            "title": "Run an unvouched provider-only effort at the model default on every row",
+            "merged_at": "2027-01-01T19:05:05Z"
+          },
+          {
+            "number": 10590,
+            "title": "test(agent): group restore and steering tests by session lifetime",
+            "merged_at": "2027-01-01T19:02:16Z"
+          },
+          {
+            "number": 10589,
+            "title": "test(agent): share provider and media fixtures by transport and persistence path",
+            "merged_at": "2027-01-01T18:51:22Z"
+          },
+          {
+            "number": 10583,
+            "title": "refactor(agent): build recorded user turns and validate staged paths in admission",
+            "merged_at": "2027-01-01T18:41:10Z"
+          },
+          {
+            "number": 10588,
+            "title": "Compress idle transcripts after a delegate failed before launch",
+            "merged_at": "2027-01-01T18:28:05Z"
+          },
+          {
+            "number": 10587,
+            "title": "test(agent): group tool and MCP journeys by execution path",
+            "merged_at": "2027-01-01T18:26:10Z"
+          },
+          {
+            "number": 10580,
+            "title": "Accept reasoning effort levels the chosen model advertises",
+            "merged_at": "2027-01-01T18:20:03Z"
+          },
+          {
+            "number": 10585,
+            "title": "Allow idle transcript compression while another session adds delegates",
+            "merged_at": "2027-01-01T18:21:26Z"
+          },
+          {
+            "number": 10586,
+            "title": "agent: keep reply decisions, reminders and attention state with their owners",
+            "merged_at": "2027-01-01T18:19:46Z"
+          },
+          {
+            "number": 10584,
+            "title": "agent: separate run settlement from delegate execution",
+            "merged_at": "2027-01-01T17:25:38Z"
+          },
+          {
+            "number": 10572,
+            "title": "agent: put drain progress and background escalation in supervision",
+            "merged_at": "2027-01-01T17:25:38Z"
+          },
+          {
+            "number": 10578,
+            "title": "iOS: keep the typing caret in place and save live drafts off the main thread",
+            "merged_at": "2027-01-01T16:55:48Z"
+          },
+          {
+            "number": 10577,
+            "title": "agent: keep launch prompt selection, caching and assembly tests together",
+            "merged_at": "2027-01-01T16:54:24Z"
+          },
+          {
+            "number": 10573,
+            "title": "docs(internals): enumerate the files a session and the hub read and write",
+            "merged_at": "2027-01-01T16:16:55Z"
+          },
+          {
+            "number": 10576,
+            "title": "agent: keep historical job and delegate folds with their stores and activity summaries with their readers",
+            "merged_at": "2027-01-01T16:04:41Z"
+          },
+          {
+            "number": 10574,
+            "title": "agent: share delegate role preloads, capability tags and result schemas",
+            "merged_at": "2027-01-01T15:48:40Z"
+          },
+          {
+            "number": 10575,
+            "title": "test(agent): group history, startup and ask tests by the behavior they exercise",
+            "merged_at": "2027-01-01T15:36:13Z"
+          },
+          {
+            "number": 10571,
+            "title": "agent: keep steering recovery and input composition with their owners",
+            "merged_at": "2027-01-01T15:30:28Z"
+          },
+          {
+            "number": 10570,
+            "title": "agent: separate stream attempts, quota waits and reduced-image retries from Session",
+            "merged_at": "2027-01-01T14:32:50Z"
+          },
+          {
+            "number": 10567,
+            "title": "agent: group turn, wake, restore and fallback tests by Session lifecycle",
+            "merged_at": "2027-01-01T14:26:17Z"
+          },
+          {
+            "number": 10568,
+            "title": "agent: consolidate delegate send, delivery and stop tests",
+            "merged_at": "2027-01-01T14:19:08Z"
+          },
+          {
+            "number": 10569,
+            "title": "agent: group notes mutations, frontier bindings and transcript references with their owners",
+            "merged_at": "2027-01-01T13:54:54Z"
+          },
+          {
+            "number": 10565,
+            "title": "agent: move inline waits and nested result handling into code mode",
+            "merged_at": "2027-01-01T13:43:37Z"
+          },
+          {
+            "number": 10566,
+            "title": "Compress idle transcript families when an API log is missing",
+            "merged_at": "2027-01-01T13:41:50Z"
+          },
+          {
+            "number": 10564,
+            "title": "agent: keep history retention, fold markers and delegate recording with their owners",
+            "merged_at": "2027-01-01T13:32:30Z"
+          },
+          {
+            "number": 10563,
+            "title": "agent: group job and delegate tests around their live fixtures",
+            "merged_at": "2027-01-01T12:42:16Z"
+          },
+          {
+            "number": 10562,
+            "title": "agent: keep read, wait and tool-result decisions with their owners",
+            "merged_at": "2027-01-01T11:28:34Z"
+          },
+          {
+            "number": 10560,
+            "title": "agent: move notification drive reservations and release signals into supervision",
+            "merged_at": "2027-01-01T10:41:44Z"
+          },
+          {
+            "number": 10561,
+            "title": "agent: resolve model effort, plugin selection and reply boundaries in model",
+            "merged_at": "2027-01-01T10:23:41Z"
+          },
+          {
+            "number": 10559,
+            "title": "test(agent): group extension and turn lifecycle tests with their fixtures",
+            "merged_at": "2027-01-01T09:46:59Z"
+          },
+          {
+            "number": 10557,
+            "title": "test(agent): group note, refresh, activity and transcript tests by behavior",
+            "merged_at": "2027-01-01T09:32:28Z"
+          },
+          {
+            "number": 10556,
+            "title": "test(agent): group session recovery, attention and delivery by behavior",
+            "merged_at": "2027-01-01T09:06:33Z"
+          },
+          {
+            "number": 10555,
+            "title": "agent: group media, streaming and request tests with their behavior owners",
+            "merged_at": "2027-01-01T08:39:47Z"
+          },
+          {
+            "number": 10554,
+            "title": "test(agent): group job output, watch and delegate supervision by behavior",
+            "merged_at": "2027-01-01T08:28:31Z"
+          },
+          {
+            "number": 10553,
+            "title": "agent: give restored history and input measurements to their owners",
+            "merged_at": "2027-01-01T08:04:20Z"
+          },
+          {
+            "number": 10552,
+            "title": "test(agent): group Session journeys around worktrees, requests and recovery",
+            "merged_at": "2027-01-01T06:43:03Z"
+          },
+          {
+            "number": 10548,
+            "title": "Let idle histories compress while unrelated older session servers run",
+            "merged_at": "2027-01-01T06:42:46Z"
+          },
+          {
+            "number": 10551,
+            "title": "agent: recover run order and stop admission from the delegate journal",
+            "merged_at": "2027-01-01T06:22:23Z"
+          },
+          {
+            "number": 10550,
+            "title": "agent: group shell and watch tests around delivery and handoff",
+            "merged_at": "2027-01-01T06:22:06Z"
+          },
+          {
+            "number": 10549,
+            "title": "agent: give admission the pending queue views and recovery claims",
+            "merged_at": "2027-01-01T05:52:27Z"
+          },
+          {
+            "number": 10547,
+            "title": "test(hub): make the installed transcript fixture available on Linux arm64",
+            "merged_at": "2027-01-01T05:51:11Z"
+          },
+          {
+            "number": 10546,
+            "title": "agent: prepare new checkouts and clean up failed creation in internal/worktree",
+            "merged_at": "2027-01-01T05:20:10Z"
+          },
+          {
+            "number": 10544,
+            "title": "agent: let the job registry share completion attempts and replay recorded finishes",
+            "merged_at": "2027-01-01T04:57:57Z"
+          },
+          {
+            "number": 10545,
+            "title": "agent: let the watch ledger plan pending sends and settle replacements",
+            "merged_at": "2027-01-01T04:50:12Z"
+          },
+          {
+            "number": 10542,
+            "title": "devtool: trace Go test dependencies through package helpers",
+            "merged_at": "2027-01-01T04:48:34Z"
+          },
+          {
+            "number": 10541,
+            "title": "agent: group supervision tests around five behaviors",
+            "merged_at": "2027-01-01T04:31:46Z"
+          },
+          {
+            "number": 10540,
+            "title": "agent: consolidate Session suites and move fallback and empty-response journeys to their owners",
+            "merged_at": "2027-01-01T04:22:21Z"
+          },
+          {
+            "number": 10534,
+            "title": "Keep a deleted directory's project for peers rows and project sends",
+            "merged_at": "2027-01-01T03:46:09Z"
+          },
+          {
+            "number": 10536,
+            "title": "Keep startup hook context across retirement before the first prompt",
+            "merged_at": "2027-01-01T03:11:55Z"
+          },
+          {
+            "number": 10539,
+            "title": "agent: join running jobs and journal rows in supervision/job",
+            "merged_at": "2027-01-01T03:05:43Z"
+          },
+          {
+            "number": 10526,
+            "title": "agent: put consumed output folding and tool previews with their replay owners",
+            "merged_at": "2027-01-01T03:05:43Z"
+          },
+          {
+            "number": 10538,
+            "title": "agent: let stored delegate records answer restore questions",
+            "merged_at": "2027-01-01T03:02:33Z"
+          },
+          {
+            "number": 10537,
+            "title": "agent: keep worktree removal checks with the worktree owner",
+            "merged_at": "2027-01-01T02:56:13Z"
+          },
+          {
+            "number": 10535,
+            "title": "agent: resolve retained jobs and their output records in jobview",
+            "merged_at": "2027-01-01T02:52:28Z"
+          },
+          {
+            "number": 10533,
+            "title": "test(agent): isolate fork write-failure rollback from parallel metadata writers",
+            "merged_at": "2027-01-01T02:49:48Z"
+          },
+          {
+            "number": 10525,
+            "title": "agent: compose queued steering inputs in admission",
+            "merged_at": "2027-01-01T02:47:43Z"
+          },
+          {
+            "number": 10531,
+            "title": "agent: keep active and detached watch membership in supervision/watch",
+            "merged_at": "2027-01-01T02:45:44Z"
+          },
+          {
+            "number": 10532,
+            "title": "Preserve daemon idle time when delegate cleanup declines to release",
+            "merged_at": "2027-01-01T02:45:28Z"
+          },
+          {
+            "number": 10529,
+            "title": "Let idle compression create missing metadata locks for historical sessions",
+            "merged_at": "2027-01-01T02:26:46Z"
+          },
+          {
+            "number": 10519,
+            "title": "agent: apply model image limits to replayed requests in model/replay",
+            "merged_at": "2027-01-01T02:24:08Z"
+          },
+          {
+            "number": 10523,
+            "title": "agent: recognize retired delegate journal records in supervision/job",
+            "merged_at": "2027-01-01T02:14:56Z"
+          },
+          {
+            "number": 10522,
+            "title": "agent: keep a delegate\u2019s artifact directory with its store",
+            "merged_at": "2027-01-01T02:04:28Z"
+          },
+          {
+            "number": 10521,
+            "title": "agent: select delegate fork context in conversation/branch",
+            "merged_at": "2027-01-01T01:58:24Z"
+          },
+          {
+            "number": 10520,
+            "title": "agent: normalize restored notes in model replay",
+            "merged_at": "2027-01-01T01:50:16Z"
+          },
+          {
+            "number": 10517,
+            "title": "agent: keep repeated job-status reads in supervision",
+            "merged_at": "2027-01-01T01:45:10Z"
+          },
+          {
+            "number": 10518,
+            "title": "agent: parse skill reload selections in skillstate",
+            "merged_at": "2027-01-01T01:44:14Z"
+          },
+          {
+            "number": 10516,
+            "title": "agent: select compaction replay entries in contextmgr",
+            "merged_at": "2027-01-01T01:43:31Z"
+          },
+          {
+            "number": 10509,
+            "title": "agent: move the running-job registry into supervision/job",
+            "merged_at": "2027-01-01T01:26:54Z"
+          },
+          {
+            "number": 10514,
+            "title": "Let idle daemons retire after shared workspace and watch cleanup",
+            "merged_at": "2027-01-01T01:24:02Z"
+          },
+          {
+            "number": 10513,
+            "title": "Label rail projects that share a path by host",
+            "merged_at": "2027-01-01T01:13:13Z"
+          },
+          {
+            "number": 10427,
+            "title": "docs: keep repository-based project identity in the product guides",
+            "merged_at": "2027-01-01T01:13:29Z"
+          },
+          {
+            "number": 10515,
+            "title": "Archive idle transcripts even when allocated block counts stay equal",
+            "merged_at": "2027-01-01T01:01:41Z"
+          },
+          {
+            "number": 10510,
+            "title": "Record the last provider response when a delegate stops without reporting",
+            "merged_at": "2027-01-01T00:52:24Z"
+          },
+          {
+            "number": 10512,
+            "title": "transcript: release the test stage lock before closing a fork-shared descriptor",
+            "merged_at": "2027-01-01T00:24:51Z"
+          },
+          {
+            "number": 10503,
+            "title": "Code Mode: reject direct queries inside llm.map prompt builders before dispatch",
+            "merged_at": "2027-01-01T00:14:26Z"
+          },
+          {
+            "number": 10502,
+            "title": "agent: make the detailed MCP status reader a function",
+            "merged_at": "2027-01-01T00:03:01Z"
+          },
+          {
+            "number": 10506,
+            "title": "hub: wait for the first published roster on reconnect",
+            "merged_at": "2027-01-01T00:02:45Z"
+          },
+          {
+            "number": 10508,
+            "title": "Reduce transcript test CPU while preserving byte and concurrency boundaries",
+            "merged_at": "2026-12-31T23:44:41Z"
+          },
+          {
+            "number": 10507,
+            "title": "Keep privileged Linux services from stalling transcript compression",
+            "merged_at": "2026-12-31T23:37:42Z"
+          },
+          {
+            "number": 10482,
+            "title": "Name the sending hub and let a Manager reply to a peer (repository identity 4 of 4)",
+            "merged_at": "2026-12-31T23:23:05Z"
+          },
+          {
+            "number": 10479,
+            "title": "Send one message to a project's running sessions (repository identity 3 of 4)",
+            "merged_at": "2026-12-31T21:20:55Z"
+          },
+          {
+            "number": 10476,
+            "title": "See a project's sessions across hubs (repository identity 2 of 4)",
+            "merged_at": "2026-12-31T17:52:00Z"
+          },
+          {
+            "number": 10453,
+            "title": "Resolve and show a project by its git repository (repository identity, PR 1 of 4)",
+            "merged_at": "2026-12-31T16:05:09Z"
+          },
+          {
+            "number": 10504,
+            "title": "Test pending watch delivery after orphaned tool repair",
+            "merged_at": "2026-12-31T23:23:49Z"
+          },
+          {
+            "number": 10499,
+            "title": "agent: observe job manager state through its methods in session and delegate tests",
+            "merged_at": "2026-12-31T22:21:00Z"
+          },
+          {
+            "number": 10466,
+            "title": "Compress idle transcripts automatically while protecting surviving writers",
+            "merged_at": "2026-12-31T21:54:59Z"
+          },
+          {
+            "number": 10498,
+            "title": "agent: read journaled job records through loadStoredJob in tests",
+            "merged_at": "2026-12-31T21:31:13Z"
+          },
+          {
+            "number": 10492,
+            "title": "Resolve local Markdown links from the open document",
+            "merged_at": "2026-12-31T21:13:02Z"
+          },
+          {
+            "number": 10496,
+            "title": "agent: observe job state through manager methods in job tests",
+            "merged_at": "2026-12-31T21:10:16Z"
+          },
+          {
+            "number": 10497,
+            "title": "agent: observe job manager state through its methods in watch tests",
+            "merged_at": "2026-12-31T20:56:56Z"
+          },
+          {
+            "number": 10495,
+            "title": "Reap direct children inherited across hub restarts",
+            "merged_at": "2026-12-31T20:51:04Z"
+          },
+          {
+            "number": 10493,
+            "title": "agent: move the capability facts and profile tool registry seeding into toolcatalog",
+            "merged_at": "2026-12-31T20:27:10Z"
+          },
+          {
+            "number": 10494,
+            "title": "Count coalesced roster changes and preserve events after long notes",
+            "merged_at": "2026-12-31T20:04:48Z"
+          },
+          {
+            "number": 10491,
+            "title": "agent: lift conversation provenance state into agent/internal/conversation",
+            "merged_at": "2026-12-31T19:51:12Z"
+          },
+          {
+            "number": 10489,
+            "title": "fix(hubcore): align project-map clean-then-resolve order, guard cross-UID submodules, and allow first-refusal search retry",
+            "merged_at": "2026-12-31T19:39:49Z"
+          },
+          {
+            "number": 10490,
+            "title": "Stop warning when DeepSeek streams its weights name for the requested model",
+            "merged_at": "2026-12-31T19:28:39Z"
+          },
+          {
+            "number": 10488,
+            "title": "agent: group job watch, disposal and retirement tests with their owners and drive them from job manager fixtures",
+            "merged_at": "2026-12-31T18:54:07Z"
+          },
+          {
+            "number": 10487,
+            "title": "perf(agent,cmd): share full probed sandbox HostFacts across provision, code mode, and delegates",
+            "merged_at": "2026-12-31T18:54:06Z"
+          },
+          {
+            "number": 10486,
+            "title": "perf(hub): probe only live working dirs every 5s and historical dirs on 60s backstop",
+            "merged_at": "2026-12-31T18:42:40Z"
+          },
+          {
+            "number": 10485,
+            "title": "test(agent): derive tight context windows dynamically in TestToolOutputFold_LocalContextBudgetAdmissionRetriesWithDigest",
+            "merged_at": "2026-12-31T18:32:16Z"
+          },
+          {
+            "number": 10475,
+            "title": "perf: eliminate CPU hotspots across hub, agent, registry, llm, web, and iOS",
+            "merged_at": "2026-12-31T18:06:37Z"
+          },
+          {
+            "number": 10483,
+            "title": "agent: own generated app disclosures in conversation",
+            "merged_at": "2026-12-31T17:59:39Z"
+          },
+          {
+            "number": 10484,
+            "title": "agent: move model selection ordering into internal model",
+            "merged_at": "2026-12-31T17:58:55Z"
+          },
+          {
+            "number": 10481,
+            "title": "agent: move job and watch facts into their owning packages and share supervision test fixtures",
+            "merged_at": "2026-12-31T17:58:55Z"
+          },
+          {
+            "number": 9743,
+            "title": "test(agent): replace eight fixed-scenario fuzz targets with ordinary tests",
+            "merged_at": "2026-12-26T07:19:46Z"
+          },
+          {
+            "number": 10480,
+            "title": "agent: give delivery ownership of terminal job notification rendering and settlement",
+            "merged_at": "2026-12-31T17:19:27Z"
+          },
+          {
+            "number": 10478,
+            "title": "perf(agent): settle unsynced transcript debt instead of unconditional fsync on terminal job results",
+            "merged_at": "2026-12-31T17:07:40Z"
+          },
+          {
+            "number": 10477,
+            "title": "perf(appwire): replace ref part regexp with ASCII lookup table",
+            "merged_at": "2026-12-31T17:07:23Z"
+          },
+          {
+            "number": 10467,
+            "title": "fix(web): keep a recorded shortcut when a press lands beside the controls",
+            "merged_at": "2026-12-31T15:33:28Z"
+          },
+          {
+            "number": 10474,
+            "title": "test(sandbox): skip live git tests when host git config points outside the sandbox",
+            "merged_at": "2026-12-31T15:19:50Z"
+          },
+          {
+            "number": 10473,
+            "title": "fix(cli): emit the verbose scratch warning as an NDJSON event",
+            "merged_at": "2026-12-31T15:05:14Z"
+          },
+          {
+            "number": 10471,
+            "title": "fix(agent): report live delegate turn and drive occupancy in job_list and status",
+            "merged_at": "2026-12-31T14:55:15Z"
+          },
+          {
+            "number": 10469,
+            "title": "fix(web): search shortcuts by their displayed label and keep the touch conflict test focused",
+            "merged_at": "2026-12-31T14:49:12Z"
+          },
+          {
+            "number": 10472,
+            "title": "fix(contextmgr): disclose assumed window when a session percentage overrides the model threshold",
+            "merged_at": "2026-12-31T14:40:26Z"
+          },
+          {
+            "number": 10470,
+            "title": "test(agent): lock the continuation history fixture and average the job_list allocation measurement",
+            "merged_at": "2026-12-31T14:33:22Z"
+          },
+          {
+            "number": 10462,
+            "title": "perf(registry): load embedded model catalogs lazily per provider",
+            "merged_at": "2026-12-31T06:26:20Z"
+          },
+          {
+            "number": 10465,
+            "title": "Group seven agent runtime suites by the behavior they exercise",
+            "merged_at": "2026-12-31T05:49:24Z"
+          },
+          {
+            "number": 10456,
+            "title": "Keep live job observations, watch recovery and publication with their owners",
+            "merged_at": "2026-12-31T05:13:31Z"
+          },
+          {
+            "number": 10464,
+            "title": "Save local session links and warn when their targets are unavailable",
+            "merged_at": "2026-12-31T05:08:13Z"
+          },
+          {
+            "number": 10461,
+            "title": "perf(agent,appserver): bound daemon job-lineage and notifier history retention",
+            "merged_at": "2026-12-31T04:50:48Z"
+          },
+          {
+            "number": 10463,
+            "title": "perf(hub): bound turn/paging caches and navigation tombstones",
+            "merged_at": "2026-12-31T04:41:26Z"
+          },
+          {
+            "number": 10460,
+            "title": "perf(agent): stream compaction replay-tail selection without buffering transcript",
+            "merged_at": "2026-12-31T04:25:24Z"
+          },
+          {
+            "number": 10447,
+            "title": "Consolidate Harbor guidance and decouple web styling from labels and test IDs",
+            "merged_at": "2026-12-31T03:08:44Z"
+          },
+          {
+            "number": 10458,
+            "title": "fix(web): open saved local files from their row and show added time under every link",
+            "merged_at": "2026-12-31T02:51:01Z"
+          },
+          {
+            "number": 10457,
+            "title": "Persist normalized provider finish reasons on assistant turns",
+            "merged_at": "2026-12-31T02:44:48Z"
+          },
+          {
+            "number": 10454,
+            "title": "Bring Harbor to the native iPhone app",
+            "merged_at": "2026-12-31T02:20:45Z"
+          },
+          {
+            "number": 10449,
+            "title": "fix(sandbox): auto-dispose child scratch on lane disposal and sweep aged empty dirs",
+            "merged_at": "2026-12-31T02:00:01Z"
+          },
+          {
+            "number": 10452,
+            "title": "Honor the session compaction percentage and show its actual trigger",
+            "merged_at": "2026-12-31T01:55:35Z"
+          },
+          {
+            "number": 10444,
+            "title": "Report failing subtests in mutation results",
+            "merged_at": "2026-12-31T01:13:51Z"
+          },
+          {
+            "number": 10424,
+            "title": "Read archived transcripts and restore JSONL before appending",
+            "merged_at": "2026-12-31T01:10:09Z"
+          },
+          {
+            "number": 10451,
+            "title": "Group agent runtime tests around their session lifetimes",
+            "merged_at": "2026-12-31T00:24:44Z"
+          },
+          {
+            "number": 10445,
+            "title": "Keep the recorded shortcut keycap after tapping Shift",
+            "merged_at": "2026-12-30T23:59:17Z"
+          },
+          {
+            "number": 10420,
+            "title": "fix(daemonprocess,hub): use single owner-only socket root with flock reaping and graceful test teardown",
+            "merged_at": "2026-12-30T23:54:42Z"
+          },
+          {
+            "number": 10443,
+            "title": "Keep the header and composer visible above the iPhone Safari keyboard",
+            "merged_at": "2026-12-30T23:49:35Z"
+          },
+          {
+            "number": 10440,
+            "title": "Agent: separate shell requests and preserve job and watch ownership across rebinds",
+            "merged_at": "2026-12-30T23:47:43Z"
+          },
+          {
+            "number": 10441,
+            "title": "Focus folded Agents history when it is the only keyboard target",
+            "merged_at": "2026-12-30T23:35:50Z"
+          },
+          {
+            "number": 10442,
+            "title": "Keep literal note markers in quoted Ask recaps",
+            "merged_at": "2026-12-30T23:33:32Z"
+          },
+          {
+            "number": 10439,
+            "title": "Agent: group related session and delegate tests by lifecycle",
+            "merged_at": "2026-12-30T22:55:06Z"
+          },
+          {
+            "number": 10435,
+            "title": "fix(spawn): preserve literal markers and mention identity during saved-form cleanup",
+            "merged_at": "2026-12-30T22:25:44Z"
+          },
+          {
+            "number": 10434,
+            "title": "Keep hardware shortcuts working after a touch modifier edit",
+            "merged_at": "2026-12-30T22:25:44Z"
+          },
+          {
+            "number": 10437,
+            "title": "Agent: keep native rounds and model recovery with their input",
+            "merged_at": "2026-12-30T22:23:21Z"
+          },
+          {
+            "number": 10436,
+            "title": "Agent: share tool requests, peer admission and workspace instruction discovery",
+            "merged_at": "2026-12-30T22:23:05Z"
+          },
+          {
+            "number": 10432,
+            "title": "Keep option boundaries visible in Hub answer receipts",
+            "merged_at": "2026-12-30T21:53:40Z"
+          },
+          {
+            "number": 10415,
+            "title": "fix(web): keep one saved prompt across spawn projects and hosts",
+            "merged_at": "2026-12-30T21:25:43Z"
+          },
+          {
+            "number": 10347,
+            "title": "Bring Harbor to the Hub on desktop and mobile",
+            "merged_at": "2026-12-30T20:46:29Z"
+          },
+          {
+            "number": 10419,
+            "title": "Agent: bind shell starts, watch recovery and lane probes to their owners",
+            "merged_at": "2026-12-30T20:40:59Z"
+          },
+          {
+            "number": 10421,
+            "title": "test(cli): skip TestMain host temp setup for all self-exec ACP peers",
+            "merged_at": "2026-12-30T20:39:20Z"
+          },
+          {
+            "number": 10418,
+            "title": "Group Go, web and Swift tests by behavior and fixture lifetime",
+            "merged_at": "2026-12-30T20:01:46Z"
+          },
+          {
+            "number": 10417,
+            "title": "Render saved HTML previews without waiting for a WebRTC report",
+            "merged_at": "2026-12-30T19:52:00Z"
+          },
+          {
+            "number": 10416,
+            "title": "Agent: group memory, task and hook tests with their owners",
+            "merged_at": "2026-12-30T19:27:50Z"
+          },
+          {
+            "number": 10412,
+            "title": "Agent: separate live activity, watch evidence and supervised work from Session",
+            "merged_at": "2026-12-30T19:01:58Z"
+          },
+          {
+            "number": 10414,
+            "title": "Agent: keep repeated calls with each input and partial streams with each model attempt",
+            "merged_at": "2026-12-30T18:00:08Z"
+          },
+          {
+            "number": 10413,
+            "title": "docs(pr-shepherding): codify Draft hold contract, round-5 rule, and relocated test ratio",
+            "merged_at": "2026-12-30T17:29:53Z"
+          },
+          {
+            "number": 10410,
+            "title": "Group related Go, web and Swift tests around their shared fixtures",
+            "merged_at": "2026-12-30T17:19:13Z"
+          },
+          {
+            "number": 10411,
+            "title": "Agent: separate attachment staging, skill documents, schema identity and output digests",
+            "merged_at": "2026-12-30T16:41:52Z"
+          },
+          {
+            "number": 10409,
+            "title": "Agent: separate native rounds, sandbox grants and stored attention recovery",
+            "merged_at": "2026-12-30T16:06:34Z"
+          },
+          {
+            "number": 10408,
+            "title": "Agent: exercise fork, aside and model journeys through public callers",
+            "merged_at": "2026-12-30T15:12:16Z"
+          },
+          {
+            "number": 10407,
+            "title": "Agent: separate transcript, Manager, doctor and vision tool owners",
+            "merged_at": "2026-12-30T14:47:25Z"
+          },
+          {
+            "number": 10406,
+            "title": "Agent: separate drain decisions and exercise admission and turns through public callers",
+            "merged_at": "2026-12-30T13:29:31Z"
+          },
+          {
+            "number": 10405,
+            "title": "Agent: separate watch requests, job selection and child result validation",
+            "merged_at": "2026-12-30T11:41:57Z"
+          },
+          {
+            "number": 10404,
+            "title": "Agent: separate child sandbox decisions, retirement evidence and drain grace",
+            "merged_at": "2026-12-30T11:05:15Z"
+          },
+          {
+            "number": 10402,
+            "title": "Agent: separate goal, shared note and skill handoffs from live sessions",
+            "merged_at": "2026-12-30T10:40:13Z"
+          },
+          {
+            "number": 10401,
+            "title": "Agent: let worktree prepare and run managed Git commands",
+            "merged_at": "2026-12-30T09:42:36Z"
+          },
+          {
+            "number": 10400,
+            "title": "Agent: share tool preparation and separate the advertised catalog",
+            "merged_at": "2026-12-30T09:42:19Z"
+          },
+          {
+            "number": 10399,
+            "title": "refactor(agent): recover and branch stored conversations without a live session",
+            "merged_at": "2026-12-30T09:05:16Z"
+          },
+          {
+            "number": 10398,
+            "title": "test(agent): group startup, schema visibility, roster and note scenarios",
+            "merged_at": "2026-12-30T08:29:49Z"
+          },
+          {
+            "number": 10396,
+            "title": "refactor(agent): separate Git snapshots, stored job output and activity reads",
+            "merged_at": "2026-12-30T08:22:13Z"
+          },
+          {
+            "number": 10397,
+            "title": "refactor(agent): let model sequence provider attempts and plan Responses continuations",
+            "merged_at": "2026-12-30T07:59:44Z"
+          },
+          {
+            "number": 10394,
+            "title": "refactor(agent): let admission own questions, commands and turn claims",
+            "merged_at": "2026-12-30T07:35:22Z"
+          },
+          {
+            "number": 10395,
+            "title": "refactor(agent): separate child, shell job and watch lifetimes",
+            "merged_at": "2026-12-30T07:05:28Z"
+          },
+          {
+            "number": 10392,
+            "title": "refactor(agent): separate model attempts and replay from live turn execution",
+            "merged_at": "2026-12-30T05:43:51Z"
+          },
+          {
+            "number": 10393,
+            "title": "docs: clean up test setup and group related cases on every edit",
+            "merged_at": "2026-12-30T05:24:51Z"
+          },
+          {
+            "number": 10390,
+            "title": "Recover when tool images exceed a provider\u2019s request byte limit",
+            "merged_at": "2026-12-30T04:31:26Z"
+          },
+          {
+            "number": 10391,
+            "title": "refactor(agent): move workspace file tools and task list handling to their owners",
+            "merged_at": "2026-12-30T04:29:03Z"
+          },
+          {
+            "number": 10388,
+            "title": "refactor(agent): search stored transcripts without a live session",
+            "merged_at": "2026-12-30T03:59:26Z"
+          },
+          {
+            "number": 10389,
+            "title": "refactor(agent): separate Stop reservations and job delivery from the session",
+            "merged_at": "2026-12-30T02:56:44Z"
+          },
+          {
+            "number": 10387,
+            "title": "test(execenv): read the directory after optional ripgrep flags",
+            "merged_at": "2026-12-30T02:52:29Z"
+          },
+          {
+            "number": 10386,
+            "title": "refactor(agent): give web fetch its own tool family",
+            "merged_at": "2026-12-30T02:14:25Z"
+          },
+          {
+            "number": 10379,
+            "title": "Keep the transcript reader on the same tool as groups change",
+            "merged_at": "2026-12-30T01:33:39Z"
+          },
+          {
+            "number": 10385,
+            "title": "Wait for iOS momentum to settle before restoring a split transcript turn",
+            "merged_at": "2026-12-30T01:09:29Z"
+          },
+          {
+            "number": 10384,
+            "title": "Agent: keep ordered history and transcript recording together",
+            "merged_at": "2026-12-30T01:04:41Z"
+          },
+          {
+            "number": 10377,
+            "title": "Agent: give accepted input and steering one inbox owner",
+            "merged_at": "2026-12-30T00:41:52Z"
+          },
+          {
+            "number": 10373,
+            "title": "Release abandoned inline deliveries when teardown races publication",
+            "merged_at": "2026-12-30T00:38:37Z"
+          },
+          {
+            "number": 10383,
+            "title": "Agent: share argument decoding across tool families",
+            "merged_at": "2026-12-30T00:33:46Z"
+          },
+          {
+            "number": 10378,
+            "title": "Agent: separate stored job queries and live activity views from Session",
+            "merged_at": "2026-12-30T00:14:44Z"
+          },
+          {
+            "number": 10382,
+            "title": "Wait for cancellation before the abandoned MCP test dial returns",
+            "merged_at": "2026-12-30T00:12:44Z"
+          },
+          {
+            "number": 10381,
+            "title": "agent: give each native input its own round budget and response decisions",
+            "merged_at": "2026-12-30T00:08:20Z"
+          },
+          {
+            "number": 10376,
+            "title": "Agent: separate retry timing from completion delivery",
+            "merged_at": "2026-12-29T23:55:32Z"
+          },
+          {
+            "number": 10372,
+            "title": "Return built-in registration errors from session construction",
+            "merged_at": "2026-12-29T23:52:19Z"
+          },
+          {
+            "number": 10375,
+            "title": "Explain why a Go launcher symlink can fail in a restricted workspace",
+            "merged_at": "2026-12-29T23:49:27Z"
+          },
+          {
+            "number": 10374,
+            "title": "Document the deadline for a full local agent package run",
+            "merged_at": "2026-12-29T23:48:37Z"
+          },
+          {
+            "number": 10366,
+            "title": "Give the nested scratch test a lasting temporary base",
+            "merged_at": "2026-12-29T23:24:00Z"
+          },
+          {
+            "number": 10371,
+            "title": "Keep null-device Git overrides out of sandbox read grants",
+            "merged_at": "2026-12-29T23:15:37Z"
+          },
+          {
+            "number": 10367,
+            "title": "Bound the close and event drain in the pending diagnostic test",
+            "merged_at": "2026-12-29T23:15:20Z"
+          },
+          {
+            "number": 10370,
+            "title": "Reserve a resume-with child before publishing its transcript",
+            "merged_at": "2026-12-29T23:03:01Z"
+          },
+          {
+            "number": 10369,
+            "title": "Keep the injected watch row pending during the filtered-fold test",
+            "merged_at": "2026-12-29T23:00:09Z"
+          },
+          {
+            "number": 10368,
+            "title": "Batch syncs while seeding the observation pagination test",
+            "merged_at": "2026-12-29T22:54:19Z"
+          },
+          {
+            "number": 10363,
+            "title": "Restore interrupted queued prompt text when Stop beats transcript sync",
+            "merged_at": "2026-12-29T22:47:03Z"
+          },
+          {
+            "number": 10365,
+            "title": "Agent: separate delegate attention coverage from the live session",
+            "merged_at": "2026-12-29T22:45:54Z"
+          },
+          {
+            "number": 10364,
+            "title": "Merge demo playback updates without rereading the thread",
+            "merged_at": "2026-12-29T22:29:32Z"
+          },
+          {
+            "number": 10360,
+            "title": "Honor explicit project MCP trust in full-mode ACP and correct the serve reference",
+            "merged_at": "2026-12-29T22:29:33Z"
+          },
+          {
+            "number": 10362,
+            "title": "Keep UTF-8 intact when clipping agent diagnostics and checkpoint text",
+            "merged_at": "2026-12-29T22:19:08Z"
+          },
+          {
+            "number": 10361,
+            "title": "Allow removing a queued ACP message after the harness exits",
+            "merged_at": "2026-12-29T22:14:42Z"
+          },
+          {
+            "number": 10359,
+            "title": "agent: separate workspace scanning from the live session",
+            "merged_at": "2026-12-29T22:07:45Z"
+          },
+          {
+            "number": 10358,
+            "title": "agent: separate delegate grants, title decisions, skill receipts and drain policy",
+            "merged_at": "2026-12-29T20:14:25Z"
+          },
+          {
+            "number": 10357,
+            "title": "fix(agent): keep inline tool selection in force on delegate resume",
+            "merged_at": "2026-12-29T19:25:05Z"
+          },
+          {
+            "number": 10334,
+            "title": "test(hub): end the voice bridge before journaling an intent to recover",
+            "merged_at": "2026-12-29T18:18:05Z"
+          },
+          {
+            "number": 10333,
+            "title": "test(appserver): let any waiting slow read take the freed slot",
+            "merged_at": "2026-12-29T18:18:05Z"
+          },
+          {
+            "number": 10332,
+            "title": "test(agent): compare system prompts as of one day",
+            "merged_at": "2026-12-29T18:17:30Z"
+          },
+          {
+            "number": 10331,
+            "title": "test(sandbox): wait for the process a stopped launcher left to be gone",
+            "merged_at": "2026-12-29T18:16:48Z"
+          },
+          {
+            "number": 10330,
+            "title": "test(agent): copy a live session's state with the crash-image helper",
+            "merged_at": "2026-12-29T18:16:48Z"
+          },
+          {
+            "number": 10298,
+            "title": "chore(deps): Bump ruby/setup-ruby from 1.349.0 to 1.351.0",
+            "merged_at": "2026-12-29T18:12:51Z"
+          },
+          {
+            "number": 10355,
+            "title": "agent: separate request measurement, Responses replay and tool result history",
+            "merged_at": "2026-12-29T17:00:11Z"
+          },
+          {
+            "number": 10354,
+            "title": "agent: separate transcript hydration, request coverage and execution announcements",
+            "merged_at": "2026-12-29T16:36:45Z"
+          },
+          {
+            "number": 10049,
+            "title": "issue 9699 WB-17c, remove the pure styling checks from the rail, session menu and widget tests",
+            "merged_at": "2026-12-29T16:09:38Z"
+          },
+          {
+            "number": 10351,
+            "title": "issue 9699 KT-05 (decision), retire the agent deadline audit and its marked comment paragraphs",
+            "merged_at": "2026-12-29T15:07:25Z"
+          },
+          {
+            "number": 10346,
+            "title": "issue 9699 WB-19 (remaining web test files), drop history labels from the composer submit, skill document, provider connection, url prefill, command palette, host operations and thread store test names and comments",
+            "merged_at": "2026-12-29T13:03:37Z"
+          },
+          {
+            "number": 10344,
+            "title": "issue 9699 WB-19 (shell, composer and widgets), drop history labels from the shell, composer, widget, pending turns and launch form test names and comments",
+            "merged_at": "2026-12-29T12:03:40Z"
+          },
+          {
+            "number": 10339,
+            "title": "issue 9699 XT-02 (generation echo part), drop the hand-written request generations from the web thread read handlers, the shared read helper and the testing guide",
+            "merged_at": "2026-12-29T11:56:21Z"
+          },
+          {
+            "number": 10343,
+            "title": "Docs: explain when job completion retries stop",
+            "merged_at": "2026-12-29T11:48:32Z"
+          },
+          {
+            "number": 10342,
+            "title": "issue 9699 WB-19 (transcript tools and messages), drop history labels from the web tools, notification card, subagent module, steering item and image gallery test names and comments",
+            "merged_at": "2026-12-29T11:42:13Z"
+          },
+          {
+            "number": 10340,
+            "title": "agent: separate job delivery and delegate attention coverage from Session",
+            "merged_at": "2026-12-29T11:30:46Z"
+          },
+          {
+            "number": 10341,
+            "title": "issue 9699 WB-19 (spawn pane), drop history labels from the spawn submit, start thread, access mode and preflight test names and comments",
+            "merged_at": "2026-12-29T11:24:31Z"
+          },
+          {
+            "number": 10338,
+            "title": "issue 9699 XT-02 (storage installs part: the session pane tests), drop the once-per-file local storage installs from fifteen session test files",
+            "merged_at": "2026-12-29T10:38:06Z"
+          },
+          {
+            "number": 10337,
+            "title": "issue 9699 XT-02 (storage installs part: root, notification, spawn and store tests), drop the once-per-file local storage installs",
+            "merged_at": "2026-12-29T10:32:15Z"
+          },
+          {
+            "number": 10336,
+            "title": "issue 9699 XT-02 (storage installs part: the shell tests), drop the once-per-file local storage installs from seven shell test files",
+            "merged_at": "2026-12-29T10:29:22Z"
+          },
+          {
+            "number": 10335,
+            "title": "agent: separate file history, memory refresh and committed notes from Session",
+            "merged_at": "2026-12-29T10:22:21Z"
+          },
+          {
+            "number": 10329,
+            "title": "issue 9699 XT-02 (storage installs pilot part), drop the once-per-file local storage installs from the settings tests",
+            "merged_at": "2026-12-29T09:46:22Z"
+          },
+          {
+            "number": 10327,
+            "title": "agent: give prepared calls, media replay and tool advertisements distinct owners",
+            "merged_at": "2026-12-29T09:32:39Z"
+          },
+          {
+            "number": 10322,
+            "title": "issue 9699 WB-19 (transcript scroll part), drop history labels from the transcript scroll test names and comments",
+            "merged_at": "2026-12-29T09:15:27Z"
+          },
+          {
+            "number": 10319,
+            "title": "issue 9699 HB-43, state invariants in the hub test comments and drop history labels",
+            "merged_at": "2026-12-29T09:14:35Z"
+          },
+          {
+            "number": 10328,
+            "title": "issue 9699 WB-19 (keybindings and credential stores part), drop history labels from the keybindings and credentials test names and comments",
+            "merged_at": "2026-12-29T09:11:03Z"
+          },
+          {
+            "number": 10326,
+            "title": "issue 9699 HB-43 (other files part), state invariants in five more hub test files' comments and drop history labels",
+            "merged_at": "2026-12-29T09:11:03Z"
+          },
+          {
+            "number": 10325,
+            "title": "issue 9699 XL-05 (zero-timeout twin part), remove the direct zero-timeout daemon retirement test covered by its hub twin",
+            "merged_at": "2026-12-29T08:41:16Z"
+          },
+          {
+            "number": 10324,
+            "title": "issue 9699 WB-17a (unstamped retry part), build the unstamped retry notifications through the existing helper",
+            "merged_at": "2026-12-29T08:32:58Z"
+          },
+          {
+            "number": 10323,
+            "title": "issue 9699 XT-03 (helper self-tests part), remove the tests of test-only helpers and an unused fixture",
+            "merged_at": "2026-12-29T08:31:50Z"
+          },
+          {
+            "number": 10321,
+            "title": "issue 9699 WB-09d (rail host part), install the mobile viewport through the existing helper in three rail host tests",
+            "merged_at": "2026-12-29T08:24:42Z"
+          },
+          {
+            "number": 10318,
+            "title": "issue 9699 WB-19 (spawn part), drop history labels from the spawn test names and comments",
+            "merged_at": "2026-12-29T07:46:46Z"
+          },
+          {
+            "number": 10317,
+            "title": "issue 9699 WB-09a (turn start answers part), register the composer tests' turn start answers through one helper",
+            "merged_at": "2026-12-29T07:17:00Z"
+          },
+          {
+            "number": 10316,
+            "title": "issue 9699 WB-17a (think block part), fold four duration tests into one table and share the display configuration",
+            "merged_at": "2026-12-29T07:06:35Z"
+          },
+          {
+            "number": 10314,
+            "title": "issue 9699 WB-17a (retry text part), fold six retry text tests into one table and build two retry notifications through the existing helper",
+            "merged_at": "2026-12-29T06:53:05Z"
+          },
+          {
+            "number": 10312,
+            "title": "issue 9699 HB-32a (first part), wait for the roster to drop a daemon through the existing helper",
+            "merged_at": "2026-12-29T06:12:17Z"
+          },
+          {
+            "number": 10311,
+            "title": "issue 9699 HB-26b (first part), share the config-write failure and OAuth record path setups in the instances tests",
+            "merged_at": "2026-12-29T05:27:55Z"
+          },
+          {
+            "number": 10309,
+            "title": "issue 9699 XL-06 (spawn start thread part), fold the three marker translation tests into one table",
+            "merged_at": "2026-12-29T05:17:18Z"
+          },
+          {
+            "number": 10308,
+            "title": "issue 9699 XT-01 (location seeding part), share the navigation location seeding helper between two transcript test files",
+            "merged_at": "2026-12-29T05:17:18Z"
+          },
+          {
+            "number": 10306,
+            "title": "issue 9699 HB-32a (end-to-end part), start live threads through the existing helper in the turn control tests",
+            "merged_at": "2026-12-29T05:09:31Z"
+          },
+          {
+            "number": 10307,
+            "title": "issue 9699 WB-09d (routed session part), render the resume tests' routed sessions through one helper",
+            "merged_at": "2026-12-29T05:07:38Z"
+          },
+          {
+            "number": 10304,
+            "title": "issue 9699 HB-31, build the fake evener script with one function",
+            "merged_at": "2026-12-29T04:51:01Z"
+          },
+          {
+            "number": 10305,
+            "title": "Keep refreshed models and saved switches in sync",
+            "merged_at": "2026-12-29T04:51:01Z"
+          },
+          {
+            "number": 10302,
+            "title": "issue 9699 HB-24b, share the credential probe endings and drop the duplicate rejection test",
+            "merged_at": "2026-12-29T04:39:56Z"
+          },
+          {
+            "number": 10303,
+            "title": "issue 9699 WB-12d (transcript body hydration part), build the hydration test hydrators and bodies through two functions",
+            "merged_at": "2026-12-29T04:38:59Z"
+          },
+          {
+            "number": 10301,
+            "title": "Keep disabled Copilot models available to re-enable in Settings",
+            "merged_at": "2026-12-29T04:38:59Z"
+          },
+          {
+            "number": 10300,
+            "title": "issue 9699 HB-28a, share the host record test boot, capture and hook helpers",
+            "merged_at": "2026-12-29T04:31:21Z"
+          },
+          {
+            "number": 10299,
+            "title": "issue 9699 WB-12d (notification card part), build the delegate-report notifications through one function and drop the unused user-event drivers",
+            "merged_at": "2026-12-29T04:22:17Z"
+          },
+          {
+            "number": 10297,
+            "title": "issue 9699 HB-29a (manage file part), join the teardown-remnant tests and share the retained-facts setup",
+            "merged_at": "2026-12-29T04:14:01Z"
+          },
+          {
+            "number": 10296,
+            "title": "issue 9699 WB-09h (hold hints and cheatsheet part), use the shared mobile viewport stub in the hold hints and cheatsheet tests",
+            "merged_at": "2026-12-29T04:06:20Z"
+          },
+          {
+            "number": 10294,
+            "title": "issue 9699 WB-09e (StackHost part), share the scroll pane, mobile notes and host edge setup helpers",
+            "merged_at": "2026-12-29T03:47:22Z"
+          },
+          {
+            "number": 10292,
+            "title": "issue 9699 HB-27b, share the restart-attach fixture across the host deploy tests",
+            "merged_at": "2026-12-29T03:46:34Z"
+          },
+          {
+            "number": 10293,
+            "title": "issue 9699 WB-08b (session chrome part), share one thread model fixture across the session chrome tests",
+            "merged_at": "2026-12-29T03:43:36Z"
+          },
+          {
+            "number": 10276,
+            "title": "Show the resolved model and effort in the composer",
+            "merged_at": "2026-12-29T03:42:37Z"
+          },
+          {
+            "number": 10287,
+            "title": "issue 9699 HB-26a1, share the instances removal opening and drop the fingerprint duplicate test",
+            "merged_at": "2026-12-29T03:39:46Z"
+          },
+          {
+            "number": 10290,
+            "title": "issue 9699 HB-29b, share the host manage test setup and fold the remove tests",
+            "merged_at": "2026-12-29T03:24:43Z"
+          },
+          {
+            "number": 10289,
+            "title": "issue 9699 WB-09e (Session.states part), call the existing history update helper in the session state tests",
+            "merged_at": "2026-12-29T03:05:40Z"
+          },
+          {
+            "number": 10286,
+            "title": "Give worktree Git, lock and cleanup decisions to agent/internal/worktree",
+            "merged_at": "2026-12-29T02:33:48Z"
+          },
+          {
+            "number": 10285,
+            "title": "issue 9699 HB-29a, remove the settings-pane allow-list names test the catalog test covers",
+            "merged_at": "2026-12-29T02:03:25Z"
+          },
+          {
+            "number": 10284,
+            "title": "issue 9699 WB-12f (third part), one teardown for the transcript anchors tests",
+            "merged_at": "2026-12-29T02:02:33Z"
+          },
+          {
+            "number": 10283,
+            "title": "issue 9699 WB-09c, share one render helper across four Session test files",
+            "merged_at": "2026-12-29T01:19:16Z"
+          },
+          {
+            "number": 10281,
+            "title": "issue 9699 WB-12f (second part), share three fixture builders across the transcript anchors tests",
+            "merged_at": "2026-12-29T01:06:40Z"
+          },
+          {
+            "number": 10282,
+            "title": "Update ws to 8.23.4 in AppWire and the hub frontend",
+            "merged_at": "2026-12-29T01:02:36Z"
+          },
+          {
+            "number": 10280,
+            "title": "issue 9699 HB-27a1, share the host deploy and restart test setup and calls",
+            "merged_at": "2026-12-29T00:41:03Z"
+          },
+          {
+            "number": 10279,
+            "title": "refactor(agent): separate stored transcript reading from live sessions",
+            "merged_at": "2026-12-29T00:33:57Z"
+          },
+          {
+            "number": 10278,
+            "title": "issue 9699 WB-12e2, share the transcript paging test helpers and fold the in-flight tests into one table",
+            "merged_at": "2026-12-29T00:23:45Z"
+          },
+          {
+            "number": 10277,
+            "title": "issue 9699 WB-12f1, share one read-only transcript body mount helper",
+            "merged_at": "2026-12-29T00:23:45Z"
+          },
+          {
+            "number": 10275,
+            "title": "issue 9699 WB-09b, share suite installers across the Session and Composer tests",
+            "merged_at": "2026-12-29T00:07:20Z"
+          },
+          {
+            "number": 10274,
+            "title": "issue 9699 WB-09f, share one lifecycle installer across the thread store tests",
+            "merged_at": "2026-12-28T23:59:04Z"
+          },
+          {
+            "number": 10271,
+            "title": "refactor(agent): give live queues and steering receipts one inbox",
+            "merged_at": "2026-12-28T23:49:08Z"
+          },
+          {
+            "number": 10273,
+            "title": "issue 9699 WB-09g, share one suite lifecycle installer across the AppShell tests",
+            "merged_at": "2026-12-28T23:33:42Z"
+          },
+          {
+            "number": 10270,
+            "title": "refactor(agent): give durable client mutations an internal journal",
+            "merged_at": "2026-12-28T23:31:04Z"
+          },
+          {
+            "number": 10269,
+            "title": "refactor(agent): give pending questions and answer holds one owner",
+            "merged_at": "2026-12-28T22:54:33Z"
+          },
+          {
+            "number": 10268,
+            "title": "refactor(agent): separate session startup, restoration, plugins and MCP",
+            "merged_at": "2026-12-28T22:31:50Z"
+          },
+          {
+            "number": 10266,
+            "title": "issue 9699 CL-15b (join ladder part), test the delegate join rule directly in tables",
+            "merged_at": "2026-12-28T22:12:02Z"
+          },
+          {
+            "number": 10265,
+            "title": "refactor(agent): give each native input a turn runner",
+            "merged_at": "2026-12-28T22:05:55Z"
+          },
+          {
+            "number": 10264,
+            "title": "refactor(agent): separate event delivery and turn recording from Session",
+            "merged_at": "2026-12-28T21:52:34Z"
+          },
+          {
+            "number": 10263,
+            "title": "issue 9699 CL-15a (warning fold part), move the reducer's warning fold tests to the fold's test file",
+            "merged_at": "2026-12-28T21:33:55Z"
+          },
+          {
+            "number": 10262,
+            "title": "Retire superseded root specs and keep shipped behavior in the guides",
+            "merged_at": "2026-12-28T20:53:06Z"
+          },
+          {
+            "number": 10261,
+            "title": "refactor(agent): give model selection one owner",
+            "merged_at": "2026-12-28T20:51:07Z"
+          },
+          {
+            "number": 10252,
+            "title": "Fix first-use provider feedback, Access and demo ordering, and clarify setup",
+            "merged_at": "2026-12-28T19:58:53Z"
+          },
+          {
+            "number": 10258,
+            "title": "issue 9699 CL-15a (warning fold part), assert the warning fold's length limit on the folded result",
+            "merged_at": "2026-12-28T19:43:44Z"
+          },
+          {
+            "number": 10260,
+            "title": "Move repository-wide Go tests out of the root and into test/repo",
+            "merged_at": "2026-12-28T19:40:09Z"
+          },
+          {
+            "number": 10256,
+            "title": "issue 9699 CL-24a (activity rows part), compare the whole indexed row with the whole panel row",
+            "merged_at": "2026-12-28T19:16:12Z"
+          },
+          {
+            "number": 10257,
+            "title": "issue 9699 CL-23 (reset test part), remove the test of the test-only reset method",
+            "merged_at": "2026-12-28T19:16:12Z"
+          },
+          {
+            "number": 10255,
+            "title": "issue 9699 CL-24a (file mention part), fold the parse assertions into tables and share the search argument",
+            "merged_at": "2026-12-28T19:14:37Z"
+          },
+          {
+            "number": 10249,
+            "title": "issue 9699 CL-19b (outrun writes part), write the two list-write tests once in the shared lifecycle contract",
+            "merged_at": "2026-12-28T19:07:47Z"
+          },
+          {
+            "number": 10254,
+            "title": "issue 9699 CL-15b (fold-step part), start the turn and fold one item through two local functions",
+            "merged_at": "2026-12-28T19:07:30Z"
+          },
+          {
+            "number": 10253,
+            "title": "issue 9699 CL-24a (entity view part), build the entity view with one local function",
+            "merged_at": "2026-12-28T19:04:41Z"
+          },
+          {
+            "number": 10251,
+            "title": "issue 9699 CL-24a (path rows part), build the path rows input with one local function",
+            "merged_at": "2026-12-28T18:55:53Z"
+          },
+          {
+            "number": 10250,
+            "title": "issue 9699 HB-15c, move the scripted app source into a helpers file",
+            "merged_at": "2026-12-28T18:51:16Z"
+          },
+          {
+            "number": 10248,
+            "title": "issue 9699 CL-24a (composer recovery part), build the empty composer composition with one local function",
+            "merged_at": "2026-12-28T18:29:27Z"
+          },
+          {
+            "number": 10247,
+            "title": "issue 9699 HB-15d, move the schedule fixtures into the schedule helpers file",
+            "merged_at": "2026-12-28T18:20:51Z"
+          },
+          {
+            "number": 10246,
+            "title": "issue 9699 CL-24a (chord overlap part), fold the chord overlap tests into one table",
+            "merged_at": "2026-12-28T18:18:47Z"
+          },
+          {
+            "number": 10245,
+            "title": "issue 9699 CL-24a (ask-shared part), build the asked call and the answering reply with local functions",
+            "merged_at": "2026-12-28T18:18:00Z"
+          },
+          {
+            "number": 10241,
+            "title": "issue 9699 HB-42a, fold the hub spawn argument tests into a table and move the redaction check",
+            "merged_at": "2026-12-28T18:11:54Z"
+          },
+          {
+            "number": 10244,
+            "title": "issue 9699 CL-24a (file references part), build the expected file references with one local function",
+            "merged_at": "2026-12-28T18:11:54Z"
+          },
+          {
+            "number": 10242,
+            "title": "issue 9699 CL-17b, share the thread, escalation and resync stubs in the session activity store tests",
+            "merged_at": "2026-12-28T18:08:51Z"
+          },
+          {
+            "number": 10243,
+            "title": "issue 9699 CL-15c, reword comments and titles that name review rounds, issue numbers and plan sections",
+            "merged_at": "2026-12-28T18:06:51Z"
+          },
+          {
+            "number": 10238,
+            "title": "issue 9699 CL-23 (draft port part), remove the tests of the memory draft storage test helper",
+            "merged_at": "2026-12-28T17:58:34Z"
+          },
+          {
+            "number": 10239,
+            "title": "issue 9699 CL-19b (friendly error part), write the failed-list error table once in the shared lifecycle contract",
+            "merged_at": "2026-12-28T17:57:49Z"
+          },
+          {
+            "number": 10237,
+            "title": "issue 9699 CL-15b (reducer part), fold the thread-guard tests and the failure-count tests into tables",
+            "merged_at": "2026-12-28T17:48:16Z"
+          },
+          {
+            "number": 10236,
+            "title": "issue 9699 CL-19a (pending messages part), share the refused-promote record and the flag pair helpers",
+            "merged_at": "2026-12-28T17:44:33Z"
+          },
+          {
+            "number": 10235,
+            "title": "issue 9699 CL-19a (codec part), fold the session-field flag tests into tables and remove a repeated test",
+            "merged_at": "2026-12-28T17:42:03Z"
+          },
+          {
+            "number": 10233,
+            "title": "issue 9699 HB-41a, swap the hub restart seam through the shared swap helper",
+            "merged_at": "2026-12-28T17:29:31Z"
+          },
+          {
+            "number": 10232,
+            "title": "issue 9699 CL-17a, share the delegates page stub and the store owner helper in the session activity tests",
+            "merged_at": "2026-12-28T17:20:22Z"
+          },
+          {
+            "number": 10231,
+            "title": "issue 9699 HB-41b, join the remote session row tests into one file and a table",
+            "merged_at": "2026-12-28T17:20:22Z"
+          },
+          {
+            "number": 10230,
+            "title": "issue 9699 CL-23a, share the wedge-palette set-up in the keybindings store tests and remove one duplicate test",
+            "merged_at": "2026-12-28T17:13:43Z"
+          },
+          {
+            "number": 10229,
+            "title": "issue 9699 HB-33d1, share one queued-row relay harness between the promote and cancel tests",
+            "merged_at": "2026-12-28T17:11:04Z"
+          },
+          {
+            "number": 10220,
+            "title": "test(agent): enforce the session lock orders and remove the retirement lock nesting",
+            "merged_at": "2026-12-28T17:05:53Z"
+          },
+          {
+            "number": 10223,
+            "title": "issue 9699 HB-33e, fold the hub session-image web tests onto a saved-session helper and a table",
+            "merged_at": "2026-12-28T16:55:26Z"
+          },
+          {
+            "number": 10224,
+            "title": "issue 9699 CL-24b, fold four small copied-test families of the appwire client into tables",
+            "merged_at": "2026-12-28T16:55:43Z"
+          },
+          {
+            "number": 10222,
+            "title": "issue 9699 HB-34b, share one daemon stack kit across the hub observation tests",
+            "merged_at": "2026-12-28T16:53:13Z"
+          },
+          {
+            "number": 10221,
+            "title": "issue 9699 CL-21a, share one checkpoint round-trip helper across the current transcript tests",
+            "merged_at": "2026-12-28T16:52:37Z"
+          },
+          {
+            "number": 10219,
+            "title": "issue 9699 CL-21b, fold the activity data rejection tests into one table",
+            "merged_at": "2026-12-28T16:43:47Z"
+          },
+          {
+            "number": 10218,
+            "title": "issue 9699 HB-34a1, share one remote-hub RPC helper across the hub remote source tests",
+            "merged_at": "2026-12-28T16:27:03Z"
+          },
+          {
+            "number": 10217,
+            "title": "issue 9699 HB-33c2, fold the hub archive-rule live-entry tests into one table",
+            "merged_at": "2026-12-28T16:15:40Z"
+          },
+          {
+            "number": 10211,
+            "title": "issue 9699 HB-24a, fold the hub auth and credential test setup onto shared helpers and tables",
+            "merged_at": "2026-12-28T16:09:09Z"
+          },
+          {
+            "number": 10216,
+            "title": "issue 9699 HB-33c1, fold the hub attention roster tests onto one helper and into one file",
+            "merged_at": "2026-12-28T16:03:32Z"
+          },
+          {
+            "number": 10215,
+            "title": "issue 9699 HB-35a1, fold the hub navigation service test setup onto shared helpers and a table",
+            "merged_at": "2026-12-28T15:49:41Z"
+          },
+          {
+            "number": 10203,
+            "title": "issue 9699 KT-08c, share one TLS client helper across the agent MCP tests",
+            "merged_at": "2026-12-28T15:37:14Z"
+          },
+          {
+            "number": 10214,
+            "title": "issue 9699 HB-33b, fold the hub config tests onto one write-and-load helper and a table",
+            "merged_at": "2026-12-28T15:34:03Z"
+          },
+          {
+            "number": 10213,
+            "title": "issue 9699 AS-05b, use the shared permission probes in the plugins, acpinstall and migrate tests",
+            "merged_at": "2026-12-28T15:08:17Z"
+          },
+          {
+            "number": 10212,
+            "title": "issue 9699 HB-26d, fold the hub bounded window-read tests onto shared helpers and a table",
+            "merged_at": "2026-12-28T14:49:50Z"
+          },
+          {
+            "number": 10210,
+            "title": "issue 9699 HB-21b, fold the hub thread-read test setup onto shared helpers",
+            "merged_at": "2026-12-28T14:13:42Z"
+          },
+          {
+            "number": 10208,
+            "title": "issue 9699 HB-20c1, fold the hub resume tests into a table and onto the shared fixture",
+            "merged_at": "2026-12-28T13:57:06Z"
+          },
+          {
+            "number": 10209,
+            "title": "issue 9699 HB-29c, fold the hub host-attach failure tests into one table",
+            "merged_at": "2026-12-28T13:55:40Z"
+          },
+          {
+            "number": 10205,
+            "title": "issue 9699 AS-05, move the permission-probe helper to the root module and drop its copies",
+            "merged_at": "2026-12-28T13:41:24Z"
+          },
+          {
+            "number": 10206,
+            "title": "issue 9699 HB-27c, fold the hub host restart and recovery test setup onto one fixture",
+            "merged_at": "2026-12-28T13:41:24Z"
+          },
+          {
+            "number": 10204,
+            "title": "issue 9699 HB-23b, fold the hub page-fit tests into tables and remove one redundant test",
+            "merged_at": "2026-12-28T13:12:49Z"
+          },
+          {
+            "number": 10202,
+            "title": "issue 9699 HB-20b, fold the hub RPC adoption, capability-gate and correlation tests into tables",
+            "merged_at": "2026-12-28T11:31:29Z"
+          },
+          {
+            "number": 10201,
+            "title": "issue 9699 HB-20e, fold the hub RPC setup onto shared helpers and tables",
+            "merged_at": "2026-12-28T11:13:52Z"
+          },
+          {
+            "number": 10194,
+            "title": "test(agent): trace the job manager and delegate controller locks across a session tree",
+            "merged_at": "2026-12-28T11:11:25Z"
+          },
+          {
+            "number": 10200,
+            "title": "issue 9699 KT-02a4, use the shared receive helper for channel waits in eleven agent test files",
+            "merged_at": "2026-12-28T11:10:16Z"
+          },
+          {
+            "number": 10197,
+            "title": "issue 9699 AS-43f, check errors by sentinel and type instead of by their text in five agent packages",
+            "merged_at": "2026-12-28T11:02:50Z"
+          },
+          {
+            "number": 10199,
+            "title": "issue 9699 KT-02a5, use the shared receive helper for channel waits in six agent test files",
+            "merged_at": "2026-12-28T10:54:21Z"
+          },
+          {
+            "number": 10195,
+            "title": "issue 9699 AS-07, take needless cost out of test fixtures and waits in four agent packages",
+            "merged_at": "2026-12-28T10:43:37Z"
+          },
+          {
+            "number": 10193,
+            "title": "issue 9699 KT-02a6, use the shared receive helper for one channel wait in the delegate supervision tests",
+            "merged_at": "2026-12-28T10:22:25Z"
+          },
+          {
+            "number": 10192,
+            "title": "issue 9699 KT-02a3, use the shared receive helper for channel waits in one agent test file",
+            "merged_at": "2026-12-28T10:08:13Z"
+          },
+          {
+            "number": 10191,
+            "title": "issue 9699 KT-02a1, use the shared receive helper for channel waits in two agent test files",
+            "merged_at": "2026-12-28T09:35:04Z"
+          },
+          {
+            "number": 10190,
+            "title": "issue 9699 KT-02d3, use the shared receive helper for channel waits in five hub test files",
+            "merged_at": "2026-12-28T09:21:41Z"
+          },
+          {
+            "number": 10188,
+            "title": "issue 9699 KT-02d10, use the shared receive helper for channel waits in eleven hub test files",
+            "merged_at": "2026-12-28T08:42:11Z"
+          },
+          {
+            "number": 10187,
+            "title": "issue 9699 KT-02d8, use the shared receive helper for a channel wait in one hub test file",
+            "merged_at": "2026-12-28T07:27:41Z"
+          },
+          {
+            "number": 10186,
+            "title": "issue 9699 KT-02d7, use the shared receive helper for a channel wait in one hub test helper",
+            "merged_at": "2026-12-28T07:10:00Z"
+          },
+          {
+            "number": 10185,
+            "title": "issue 9699 KT-02d2, use the shared receive helper for channel waits in six hub test files",
+            "merged_at": "2026-12-28T07:06:01Z"
+          },
+          {
+            "number": 10178,
+            "title": "issue 9699 KT-02d1, use the shared receive helper for channel waits in four hub test files",
+            "merged_at": "2026-12-28T07:04:49Z"
+          },
+          {
+            "number": 10184,
+            "title": "issue 9699 KT-09a3, use the shared swap helper in one agent test file",
+            "merged_at": "2026-12-28T06:48:19Z"
+          },
+          {
+            "number": 10180,
+            "title": "test(agent): enforce the subagent manager lock order with a traced mutex",
+            "merged_at": "2026-12-28T06:38:44Z"
+          },
+          {
+            "number": 10183,
+            "title": "issue 9699 KT-02d6, use the shared receive helper for channel waits in ten hub test files",
+            "merged_at": "2026-12-28T06:32:05Z"
+          },
+          {
+            "number": 10181,
+            "title": "issue 9699 KT-02d5, use the shared receive helper for channel waits in eight hub test files",
+            "merged_at": "2026-12-28T06:26:26Z"
+          },
+          {
+            "number": 10149,
+            "title": "docs(product): condense subsystem map rows into guide links",
+            "merged_at": "2026-12-28T06:06:19Z"
+          },
+          {
+            "number": 10179,
+            "title": "issue 9699 KT-02a2, use the shared receive helper for a channel wait in the delegate tree retirement tests",
+            "merged_at": "2026-12-28T05:43:15Z"
+          },
+          {
+            "number": 10176,
+            "title": "issue 9699 KT-02d4, use the shared receive helper for channel waits in five hub test files",
+            "merged_at": "2026-12-28T05:16:06Z"
+          },
+          {
+            "number": 10172,
+            "title": "Split the browser threads store into five internal modules",
+            "merged_at": "2026-12-28T04:14:04Z"
+          },
+          {
+            "number": 10171,
+            "title": "issue 9699 KT-02n1, use the shared receive helper for channel waits in the exec environment tests",
+            "merged_at": "2026-12-28T04:10:45Z"
+          },
+          {
+            "number": 10175,
+            "title": "issue 9699 KT-02t1, use the shared receive helper for channel waits in the session schema tests",
+            "merged_at": "2026-12-28T03:51:41Z"
+          },
+          {
+            "number": 10174,
+            "title": "issue 9699 KT-02s1, use the shared receive helper for channel waits in the hub endpoint and rendezvous tests",
+            "merged_at": "2026-12-28T03:49:56Z"
+          },
+          {
+            "number": 10173,
+            "title": "issue 9699 KT-10b, move the transcript seeder into a public test package",
+            "merged_at": "2026-12-28T03:37:40Z"
+          },
+          {
+            "number": 10170,
+            "title": "refactor(llm): share typed RPC error refinement for Google HTTP failures",
+            "merged_at": "2026-12-28T03:18:39Z"
+          },
+          {
+            "number": 9937,
+            "title": "Let enabled sessions start independent sessions in their project",
+            "merged_at": "2026-12-28T02:57:06Z"
+          },
+          {
+            "number": 10169,
+            "title": "issue 9699 KT-02p1, use the shared receive helper for a channel wait in the hub core tests",
+            "merged_at": "2026-12-28T02:44:30Z"
+          },
+          {
+            "number": 10161,
+            "title": "Keep the Manager link when the iOS demo delivers a queued message",
+            "merged_at": "2026-12-28T02:38:08Z"
+          },
+          {
+            "number": 10168,
+            "title": "issue 9699 KT-02q1, use the shared receive helper for channel waits in the agent delegate and job store tests",
+            "merged_at": "2026-12-28T02:36:45Z"
+          },
+          {
+            "number": 10167,
+            "title": "issue 9699 KT-02i1, use the shared receive helper for channel waits in the hub app-source tests",
+            "merged_at": "2026-12-28T02:36:45Z"
+          },
+          {
+            "number": 10166,
+            "title": "issue 9699 KT-02g1, use the shared receive helper for channel waits in the cmd/evener tests",
+            "merged_at": "2026-12-28T02:30:49Z"
+          },
+          {
+            "number": 10164,
+            "title": "issue 9699 KT-02g2, use the shared receive helper for channel waits in three small packages",
+            "merged_at": "2026-12-28T02:29:20Z"
+          },
+          {
+            "number": 10144,
+            "title": "test(agent): inventory production lock fields and pin rule classes",
+            "merged_at": "2026-12-28T02:29:20Z"
+          },
+          {
+            "number": 10165,
+            "title": "issue 9699 KT-09a2, use the shared swap helper in the hub restart and update-prefix tests",
+            "merged_at": "2026-12-28T02:21:50Z"
+          },
+          {
+            "number": 10163,
+            "title": "issue 9699 KT-02j1, use the shared receive helper for channel waits in the hub SSH connection tests",
+            "merged_at": "2026-12-28T02:21:13Z"
+          },
+          {
+            "number": 10162,
+            "title": "issue 9699 KT-02k1, use the shared receive helper for channel waits in the agent MCP tests",
+            "merged_at": "2026-12-28T02:18:41Z"
+          },
+          {
+            "number": 10140,
+            "title": "test(agent): record the owner of every Session field",
+            "merged_at": "2026-12-28T02:18:24Z"
+          },
+          {
+            "number": 10150,
+            "title": "issue 9699 KT-02h1, use the shared receive helper for channel waits in the appwire tests",
+            "merged_at": "2026-12-28T02:06:28Z"
+          },
+          {
+            "number": 10160,
+            "title": "issue 9699 KT-02h3, use the shared receive helper for channel waits in the appserver tests",
+            "merged_at": "2026-12-28T02:04:30Z"
+          },
+          {
+            "number": 10157,
+            "title": "refactor(agent): split RestoreSessionFromMetaWithConfig into named stages",
+            "merged_at": "2026-12-28T02:01:04Z"
+          },
+          {
+            "number": 10145,
+            "title": "Open the sending Manager from web and iOS messages",
+            "merged_at": "2026-12-28T01:17:24Z"
+          },
+          {
+            "number": 10158,
+            "title": "issue 9699 KT-02h2, use the shared receive helper for channel waits in the server tests",
+            "merged_at": "2026-12-28T01:52:51Z"
+          },
+          {
+            "number": 10143,
+            "title": "test(repo): enforce package layer order with a shrinking test-import baseline",
+            "merged_at": "2026-12-28T01:48:27Z"
+          },
+          {
+            "number": 10156,
+            "title": "issue 9699 AS-26d, check injected errors and the breaker park flag instead of matching message text",
+            "merged_at": "2026-12-28T01:44:33Z"
+          },
+          {
+            "number": 10155,
+            "title": "issue 9699 AS-20b, run 22 execenv glob tests in parallel and state why 25 stay serial",
+            "merged_at": "2026-12-28T01:43:28Z"
+          },
+          {
+            "number": 10148,
+            "title": "refactor(agent): split processOneInput into named stages",
+            "merged_at": "2026-12-28T01:42:52Z"
+          },
+          {
+            "number": 10154,
+            "title": "issue 9699 AS-20c, run eight execenv grep tests in parallel and state why seven stay serial",
+            "merged_at": "2026-12-28T01:36:22Z"
+          },
+          {
+            "number": 10153,
+            "title": "issue 9699 KT-10c, use the hub dial and server-start helpers in five test files",
+            "merged_at": "2026-12-28T01:35:48Z"
+          },
+          {
+            "number": 10152,
+            "title": "docs(internals): state three thread replacement effects conditionally",
+            "merged_at": "2026-12-28T01:35:48Z"
+          },
+          {
+            "number": 10151,
+            "title": "issue 9699 KT-08a2, call the shared test file writer directly and delete three wrappers",
+            "merged_at": "2026-12-28T01:33:42Z"
+          },
+          {
+            "number": 10142,
+            "title": "issue 9699 AS-43e, fold the SessionMeta and Turn field round-trip tests into two tables",
+            "merged_at": "2026-12-28T01:25:24Z"
+          },
+          {
+            "number": 10147,
+            "title": "docs(internals): map the daemon thread-clear replacement exits",
+            "merged_at": "2026-12-28T01:21:02Z"
+          },
+          {
+            "number": 10146,
+            "title": "issue 9699 AS-26c1, split the mcp OAuth session tests into subject-named files",
+            "merged_at": "2026-12-28T01:17:40Z"
+          },
+          {
+            "number": 10141,
+            "title": "issue 9699 AS-40d, run five htmlapps store tests in parallel and state why two stay serial",
+            "merged_at": "2026-12-28T01:06:01Z"
+          },
+          {
+            "number": 10137,
+            "title": "refactor(appwire): generate MaxIntentRunes into both clients",
+            "merged_at": "2026-12-28T01:06:01Z"
+          },
+          {
+            "number": 10139,
+            "title": "issue 9699 AS-43d, share one skill-file writer, remove three repeated skill tests and fold the load recovery tests",
+            "merged_at": "2026-12-28T00:58:14Z"
+          },
+          {
+            "number": 10135,
+            "title": "issue 9699 KT-08a1, add a shared test file writer and use it in five small packages",
+            "merged_at": "2026-12-28T00:57:58Z"
+          },
+          {
+            "number": 10133,
+            "title": "issue 9699 AS-40a, fold the doctor report fixtures and cancellation tests into tables and share its helpers",
+            "merged_at": "2026-12-28T00:56:15Z"
+          },
+          {
+            "number": 10136,
+            "title": "refactor(agent): split ExecuteCell into named stages",
+            "merged_at": "2026-12-28T00:56:51Z"
+          },
+          {
+            "number": 10134,
+            "title": "issue 9699 HB-21a, share the hub thread-read fixtures and helpers",
+            "merged_at": "2026-12-28T00:39:07Z"
+          },
+          {
+            "number": 10132,
+            "title": "issue 9699 AS-20a, rename the coverage-labelled execenv tests and share one inert command-runtime fake",
+            "merged_at": "2026-12-28T00:21:32Z"
+          },
+          {
+            "number": 10131,
+            "title": "issue 9699 KT-08b1, delete the unused scripted transport from the appwire test kit",
+            "merged_at": "2026-12-28T00:20:13Z"
+          },
+          {
+            "number": 10130,
+            "title": "issue 9699 AS-26a, move the mcp coverage-labelled tests into behaviour-named files and remove three duplicates",
+            "merged_at": "2026-12-28T00:09:31Z"
+          },
+          {
+            "number": 10121,
+            "title": "issue 9699 HB-40b, check the hub internal package refusals by error value and state",
+            "merged_at": "2026-12-27T23:54:52Z"
+          },
+          {
+            "number": 10127,
+            "title": "issue 9699 KT-09a1, add a guarded helper for tests that change a package variable",
+            "merged_at": "2026-12-27T23:50:45Z"
+          },
+          {
+            "number": 10129,
+            "title": "issue 9699 KT-05, share the agent source-file helper in the steering-kind coverage test",
+            "merged_at": "2026-12-27T23:41:58Z"
+          },
+          {
+            "number": 10128,
+            "title": "issue 9699 HB-23a, fold the hub fork capability and item page-fit tests",
+            "merged_at": "2026-12-27T23:41:00Z"
+          },
+          {
+            "number": 10126,
+            "title": "issue 9699 AS-40c, run the acpdelegate tests in parallel with a stated reason for any serial test",
+            "merged_at": "2026-12-27T23:27:04Z"
+          },
+          {
+            "number": 10125,
+            "title": "issue 9699 AS-27b, share one scripted OAuth authorization server across three packages",
+            "merged_at": "2026-12-27T23:13:12Z"
+          },
+          {
+            "number": 10124,
+            "title": "issue 9699 AP-G1b, fold the agent worktree tests into tables",
+            "merged_at": "2026-12-27T23:06:44Z"
+          },
+          {
+            "number": 10123,
+            "title": "issue 9699 AS-40b, fold the single-kind event tests into the event kind table",
+            "merged_at": "2026-12-27T22:57:52Z"
+          },
+          {
+            "number": 10122,
+            "title": "issue 9699 XL-03, delete the weaker pending-ask status tests and the duplicate page-cap check",
+            "merged_at": "2026-12-27T22:57:52Z"
+          },
+          {
+            "number": 10120,
+            "title": "issue 9699 AS-19a, share one body between the plain and sandboxed listing and search twins",
+            "merged_at": "2026-12-27T22:54:19Z"
+          },
+          {
+            "number": 10119,
+            "title": "fix(web): show the sending session while Manager input waits for delivery",
+            "merged_at": "2026-12-27T22:43:55Z"
+          },
+          {
+            "number": 10118,
+            "title": "issue 9699 HB-20d, fold the hub settings notification and thread start tests into tables",
+            "merged_at": "2026-12-27T22:24:51Z"
+          },
+          {
+            "number": 10117,
+            "title": "issue 9699 AS-22a, fold the sandbox content-root and read-grant tests onto shared builders",
+            "merged_at": "2026-12-27T22:13:52Z"
+          },
+          {
+            "number": 10116,
+            "title": "issue 9699 AS-39b, fold the doctor API-log health tests and rename and split the audit tests",
+            "merged_at": "2026-12-27T21:31:37Z"
+          },
+          {
+            "number": 10115,
+            "title": "issue 9699 HB-24c, fold the host push-credentials tests into one outcome table",
+            "merged_at": "2026-12-27T21:25:12Z"
+          },
+          {
+            "number": 10114,
+            "title": "issue 9699 AS-36a, remove the job store test-only symbols and split its coverage-wave tests",
+            "merged_at": "2026-12-27T21:14:59Z"
+          },
+          {
+            "number": 9468,
+            "title": "test(web): bound silent Vitest stalls and size direct runs to spare host capacity",
+            "merged_at": "2026-12-27T21:07:40Z"
+          },
+          {
+            "number": 10113,
+            "title": "issue 9699 AS-06, share the named-pipe guard helpers between the plugin, skill and memory-pages tests",
+            "merged_at": "2026-12-27T21:03:55Z"
+          },
+          {
+            "number": 10111,
+            "title": "Clarify where the browser resumes reading and requests missing log bytes",
+            "merged_at": "2026-12-27T20:59:51Z"
+          },
+          {
+            "number": 10112,
+            "title": "Guide Managers to steer updates to work in progress",
+            "merged_at": "2026-12-27T20:57:36Z"
+          },
+          {
+            "number": 10108,
+            "title": "Explain which file opens when a session changes worktrees",
+            "merged_at": "2026-12-27T20:56:28Z"
+          },
+          {
+            "number": 10106,
+            "title": "Explain which skills a session can offer and why a resumed request can fail",
+            "merged_at": "2026-12-27T20:27:45Z"
+          },
+          {
+            "number": 10105,
+            "title": "Explain how the browser keeps a reading position and loads older messages",
+            "merged_at": "2026-12-27T20:27:29Z"
+          },
+          {
+            "number": 10092,
+            "title": "Explain job logs, cancellation notices and output paging",
+            "merged_at": "2026-12-27T20:27:29Z"
+          },
+          {
+            "number": 10110,
+            "title": "issue 9699 AS-19b, fold the exec environment dead-root tests into layout tables",
+            "merged_at": "2026-12-27T20:10:59Z"
+          },
+          {
+            "number": 9920,
+            "title": "issue 9699 AS-39a, fold the doctor audit and renderer tests into tables",
+            "merged_at": "2026-12-27T19:27:32Z"
+          },
+          {
+            "number": 10101,
+            "title": "issue 9699 AS-18a, fold the exec environment edit tests into batch and fuzzy-match tables",
+            "merged_at": "2026-12-27T19:19:31Z"
+          },
+          {
+            "number": 10107,
+            "title": "issue 9699 AS-36c, share one store-opening helper in the job store output tests and fold the repeated reads into tables",
+            "merged_at": "2026-12-27T19:11:59Z"
+          },
+          {
+            "number": 10109,
+            "title": "issue 9699 AS-43b, fold the session schema metadata and task store tests into tables and share their fixtures",
+            "merged_at": "2026-12-27T19:12:53Z"
+          },
+          {
+            "number": 10103,
+            "title": "test(sandbox): copy the workspace tree git wrote once instead of running git per case",
+            "merged_at": "2026-12-27T19:02:10Z"
+          },
+          {
+            "number": 10100,
+            "title": "issue 9699 WB-12c, fold the transcript body, tool call item, think block and transcript row planner tests into tables",
+            "merged_at": "2026-12-27T18:56:11Z"
+          },
+          {
+            "number": 10104,
+            "title": "issue 9699 AS-21, fold the sandbox cache floor tests onto one policy builder and tables",
+            "merged_at": "2026-12-27T18:51:14Z"
+          },
+          {
+            "number": 10102,
+            "title": "Explain how to inspect a chain of agents and return to the source",
+            "merged_at": "2026-12-27T18:49:36Z"
+          },
+          {
+            "number": 10097,
+            "title": "sandbox: share one path reader across the judgments of a resolution",
+            "merged_at": "2026-12-27T18:46:29Z"
+          },
+          {
+            "number": 10099,
+            "title": "Explain which sessions and results appear in browser Overview",
+            "merged_at": "2026-12-27T18:38:24Z"
+          },
+          {
+            "number": 10090,
+            "title": "issue 9699 WB-15a, fold the session transcript, composer, next-needs-you and activity watch tests into tables",
+            "merged_at": "2026-12-27T18:37:43Z"
+          },
+          {
+            "number": 10098,
+            "title": "Explain what the activity meter counts and when a session looks quiet",
+            "merged_at": "2026-12-27T18:29:54Z"
+          },
+          {
+            "number": 10095,
+            "title": "Explain what shell calls display and copy in the browser",
+            "merged_at": "2026-12-27T18:25:39Z"
+          },
+          {
+            "number": 10096,
+            "title": "Explain shell lifetimes and give each session the right wait instructions",
+            "merged_at": "2026-12-27T18:21:14Z"
+          },
+          {
+            "number": 10053,
+            "title": "issue 9699 WB-04d, fold the credentials and connection web test copies into AppWire package tables",
+            "merged_at": "2026-12-27T18:10:51Z"
+          },
+          {
+            "number": 10094,
+            "title": "issue 9699 AS-43c, share one scope-writing helper in the memory pages tests and remove the test-only wrappers",
+            "merged_at": "2026-12-27T18:07:07Z"
+          },
+          {
+            "number": 10093,
+            "title": "fix(ios): a steered message draws like any other the person sent",
+            "merged_at": "2026-12-27T18:03:53Z"
+          },
+          {
+            "number": 10091,
+            "title": "issue 9699 AS-32b, run the hooks, atif, foldcache, installid and contextmgr tests in parallel",
+            "merged_at": "2026-12-27T17:59:17Z"
+          },
+          {
+            "number": 10088,
+            "title": "Explain who learns a shell job finished and what status proves",
+            "merged_at": "2026-12-27T17:56:22Z"
+          },
+          {
+            "number": 10089,
+            "title": "issue 9699 AS-36b, move the committed journal tests into their own file and share the store setup helpers",
+            "merged_at": "2026-12-27T17:26:41Z"
+          },
+          {
+            "number": 10086,
+            "title": "Trace ACP launch failures and preserve evidence before retrying",
+            "merged_at": "2026-12-27T17:28:40Z"
+          },
+          {
+            "number": 10087,
+            "title": "issue 9699 AS-22b, fold the sandbox credential mask tests into one table file",
+            "merged_at": "2026-12-27T17:20:35Z"
+          },
+          {
+            "number": 10085,
+            "title": "issue 9699 HB-20a, fold the turn-start-after-resume retry tests onto one fixture",
+            "merged_at": "2026-12-27T17:11:22Z"
+          },
+          {
+            "number": 10081,
+            "title": "Document hosted ACP children and correct follow-up tool instructions",
+            "merged_at": "2026-12-27T17:13:56Z"
+          },
+          {
+            "number": 9919,
+            "title": "fix(agent): support sandboxed default-dir worktree cleanup and fix prompt rules",
+            "merged_at": "2026-12-27T00:59:14Z"
+          },
+          {
+            "number": 9892,
+            "title": "fix(sandbox): restore bwrap integration tests and fix git/scratch regressions",
+            "merged_at": "2026-12-26T23:43:26Z"
+          },
+          {
+            "number": 9876,
+            "title": "fix(hub,ios,web): recover thread/start relays, show unreadable iOS configs, support demo queue, and use accessible queries",
+            "merged_at": "2026-12-26T20:32:53Z"
+          },
+          {
+            "number": 9875,
+            "title": "test: restore persistence/determinism fuzzers, oneOf check, deterministic close waits, and rename cov_ files",
+            "merged_at": "2026-12-26T20:38:08Z"
+          },
+          {
+            "number": 9874,
+            "title": "fix(agent,hub): restore drain queue revision fence and gate mid-turn crash restarts",
+            "merged_at": "2026-12-26T20:51:53Z"
+          },
+          {
+            "number": 9864,
+            "title": "fix(evener,jobstore): remove serve GOMAXPROCS/quiet-GC knobs and restore in-memory jobstore folds",
+            "merged_at": "2026-12-26T19:45:26Z"
+          },
+          {
+            "number": 9883,
+            "title": "fix(hub): scope forced-stop connection renewal per session",
+            "merged_at": "2026-12-26T20:51:53Z"
+          },
+          {
+            "number": 9881,
+            "title": "fix(peer-messaging): enforce authority boundary, lineage persistence, hub identity proof, and sender limits",
+            "merged_at": "2026-12-26T21:05:47Z"
+          },
+          {
+            "number": 9877,
+            "title": "fix(llm,hub,agent): make size bounds permanent, redeem login-url on iOS, keep mutation receipts",
+            "merged_at": "2026-12-26T21:15:48Z"
+          },
+          {
+            "number": 9872,
+            "title": "fix(client): reconcile timed-out /compact calls and refresh watched waiting status",
+            "merged_at": "2026-12-26T20:38:08Z"
+          },
+          {
+            "number": 9869,
+            "title": "ci(release): run tag releases through workflow_run on main",
+            "merged_at": "2026-12-26T19:55:58Z"
+          },
+          {
+            "number": 9862,
+            "title": "fix(launchconfig): enforce repo path containment and per-file project MCP trust",
+            "merged_at": "2026-12-26T20:19:37Z"
+          },
+          {
+            "number": 9861,
+            "title": "ci(ios): require verified main-push provenance for saved builds and lane skips",
+            "merged_at": "2026-12-26T18:32:31Z"
+          },
+          {
+            "number": 9860,
+            "title": "fix(ci): harden merge_group verification, cache integrity, coverage status, and CLI doc checks",
+            "merged_at": "2026-12-26T20:01:37Z"
+          },
+          {
+            "number": 9858,
+            "title": "docs(audit): record the 2026-12-24 test-suite audit and stage-1 log",
+            "merged_at": "2026-12-26T19:46:02Z"
+          },
+          {
+            "number": 10084,
+            "title": "issue 9699 AS-18b, share the read-window comparison and fold the number-line cases into the golden table",
+            "merged_at": "2026-12-27T17:08:30Z"
+          },
+          {
+            "number": 10083,
+            "title": "issue 9699 WB-17b, locate shell states by their data and assert structured composer, banner and dock facts",
+            "merged_at": "2026-12-27T17:07:38Z"
+          },
+          {
+            "number": 10082,
+            "title": "issue 9699 WB-15b, fold the notes panel save tests and share the find test harness",
+            "merged_at": "2026-12-27T16:59:32Z"
+          },
+          {
+            "number": 10080,
+            "title": "issue 9699 WB-15c, move the composer share tests onto one native-host setup and fold the resume-fence tests into tables",
+            "merged_at": "2026-12-27T16:59:32Z"
+          },
+          {
+            "number": 10079,
+            "title": "Document harness setup, manual overrides, and connector repair",
+            "merged_at": "2026-12-27T16:48:25Z"
+          },
+          {
+            "number": 10076,
+            "title": "sandbox: read each directory once per policy resolution",
+            "merged_at": "2026-12-27T16:45:00Z"
+          },
+          {
+            "number": 10078,
+            "title": "Explain external harness tool grants, permission replies, and recovery",
+            "merged_at": "2026-12-27T16:37:04Z"
+          },
+          {
+            "number": 10071,
+            "title": "Document MCP discovery, permissions, recovery and arguments",
+            "merged_at": "2026-12-27T16:35:28Z"
+          },
+          {
+            "number": 10072,
+            "title": "Verify the installed plugin against the reviewed source",
+            "merged_at": "2026-12-27T16:27:14Z"
+          },
+          {
+            "number": 10077,
+            "title": "issue 9699 WB-16e, fold the settings and spawn test copies onto shared host scope and connection fixtures",
+            "merged_at": "2026-12-27T16:26:21Z"
+          },
+          {
+            "number": 10075,
+            "title": "Check the resolved Doctor paths when session metadata is missing",
+            "merged_at": "2026-12-27T16:25:34Z"
+          },
+          {
+            "number": 10073,
+            "title": "issue 9699 WB-11b fourth slice, move the menu's popup layout tests into menu.popupLayout.test.tsx",
+            "merged_at": "2026-12-27T16:15:10Z"
+          },
+          {
+            "number": 10074,
+            "title": "Clarify browser recovery, shortcut scope and iPhone attachment previews",
+            "merged_at": "2026-12-27T16:13:21Z"
+          },
+          {
+            "number": 10069,
+            "title": "issue 9699 WB-12b, fold the transcript scroll tests into gesture and range tables",
+            "merged_at": "2026-12-27T16:12:23Z"
+          },
+          {
+            "number": 10070,
+            "title": "issue 9699 WB-17b, remove the pure class, style and order checks from the shell, spawn and settings tests",
+            "merged_at": "2026-12-27T16:06:49Z"
+          },
+          {
+            "number": 10068,
+            "title": "Explain gaps in Doctor searches, receipts, and provider logs",
+            "merged_at": "2026-12-27T15:53:18Z"
+          },
+          {
+            "number": 10067,
+            "title": "Trace hub relay routing, read progress, and recovery across a disconnect",
+            "merged_at": "2026-12-27T15:48:40Z"
+          },
+          {
+            "number": 9997,
+            "title": "Explain web search and distinguish the search indexes from hub data",
+            "merged_at": "2026-12-27T15:46:41Z"
+          },
+          {
+            "number": 9972,
+            "title": "fix(acp): adopt retained-unsynced prompt rows instead of latching a fault",
+            "merged_at": "2026-12-27T15:44:10Z"
+          },
+          {
+            "number": 10064,
+            "title": "Explain what happens to a waiting message on the web and iPhone",
+            "merged_at": "2026-12-27T15:44:10Z"
+          },
+          {
+            "number": 10023,
+            "title": "Document the seven merge checks, generated files and seed handling",
+            "merged_at": "2026-12-27T15:42:47Z"
+          },
+          {
+            "number": 10060,
+            "title": "Document plugin catalog compatibility and test the lifecycle",
+            "merged_at": "2026-12-27T15:41:37Z"
+          },
+          {
+            "number": 10065,
+            "title": "issue 9699 WB-11b third slice, move the menu's rail and dismissal tests into menu.railDismissal.test.tsx",
+            "merged_at": "2026-12-27T15:40:45Z"
+          },
+          {
+            "number": 10063,
+            "title": "Explain queue and steering choices and verify how pending messages arrive",
+            "merged_at": "2026-12-27T15:40:09Z"
+          },
+          {
+            "number": 10055,
+            "title": "Explain plugin refresh, automatic upgrades and consent",
+            "merged_at": "2026-12-27T15:39:43Z"
+          },
+          {
+            "number": 10052,
+            "title": "Explain which browser commands run in the palette and the composer",
+            "merged_at": "2026-12-27T15:37:39Z"
+          },
+          {
+            "number": 10051,
+            "title": "Document command precedence, arguments, and plugin expansion",
+            "merged_at": "2026-12-27T15:37:01Z"
+          },
+          {
+            "number": 10048,
+            "title": "Explain how plugin roles choose a provider and limit delegate tools",
+            "merged_at": "2026-12-27T15:36:27Z"
+          },
+          {
+            "number": 10046,
+            "title": "Document plugin selection from a launch draft through resume",
+            "merged_at": "2026-12-27T15:35:08Z"
+          },
+          {
+            "number": 10043,
+            "title": "Explain plugin revision retention and correct Doctor recovery advice",
+            "merged_at": "2026-12-27T15:35:08Z"
+          },
+          {
+            "number": 10041,
+            "title": "Explain plugin sources, installation, and catalog updates",
+            "merged_at": "2026-12-27T15:32:38Z"
+          },
+          {
+            "number": 10037,
+            "title": "Explain personal instructions, resuming a session, and saving AGENTS.md",
+            "merged_at": "2026-12-27T15:32:38Z"
+          },
+          {
+            "number": 10034,
+            "title": "Explain browser preferences, shared shortcuts, and project settings",
+            "merged_at": "2026-12-27T15:31:47Z"
+          },
+          {
+            "number": 10032,
+            "title": "Explain browser alerts and trace session status from daemon to tab",
+            "merged_at": "2026-12-27T15:30:55Z"
+          },
+          {
+            "number": 10029,
+            "title": "Document structured questions, agent eligibility and answer matching",
+            "merged_at": "2026-12-27T15:30:33Z"
+          },
+          {
+            "number": 10017,
+            "title": "Explain web question forms, submission and recovery",
+            "merged_at": "2026-12-27T15:28:16Z"
+          },
+          {
+            "number": 10014,
+            "title": "Document free-form answer waits and one-shot responder limits",
+            "merged_at": "2026-12-27T15:27:18Z"
+          },
+          {
+            "number": 10011,
+            "title": "Show how to keep structured fields on stdout and verify workflow decisions",
+            "merged_at": "2026-12-27T15:27:18Z"
+          },
+          {
+            "number": 10010,
+            "title": "Explain how Evener replies, waits for work, and resumes a turn",
+            "merged_at": "2026-12-27T15:26:24Z"
+          },
+          {
+            "number": 10006,
+            "title": "Document Waiting, the iPhone Board, and Live keyboard navigation",
+            "merged_at": "2026-12-27T15:24:52Z"
+          },
+          {
+            "number": 10003,
+            "title": "Explain when delegate attention wakes a run or sends a report",
+            "merged_at": "2026-12-27T15:23:52Z"
+          },
+          {
+            "number": 10002,
+            "title": "Explain how Needs you handles stale rows and how Back restores a draft",
+            "merged_at": "2026-12-27T15:22:37Z"
+          },
+          {
+            "number": 9996,
+            "title": "Recover truncated tool results before a session retires",
+            "merged_at": "2026-12-27T15:20:55Z"
+          },
+          {
+            "number": 9995,
+            "title": "Explain how to recover local shell output across sessions",
+            "merged_at": "2026-12-27T15:20:55Z"
+          },
+          {
+            "number": 9993,
+            "title": "Document provider recording, ownership and partial captures",
+            "merged_at": "2026-12-27T15:20:09Z"
+          },
+          {
+            "number": 9984,
+            "title": "Verify archived session history before restoring it",
+            "merged_at": "2026-12-27T15:18:48Z"
+          },
+          {
+            "number": 9982,
+            "title": "Document safe transcript recovery and how to verify the hub build",
+            "merged_at": "2026-12-27T15:18:26Z"
+          },
+          {
+            "number": 9978,
+            "title": "Explain doctor audits, manual checks, and incomplete evidence",
+            "merged_at": "2026-12-27T15:16:19Z"
+          },
+          {
+            "number": 9976,
+            "title": "Show how to debug a session, test AppWire and profile Evener",
+            "merged_at": "2026-12-27T15:15:53Z"
+          },
+          {
+            "number": 9973,
+            "title": "Correct doctor guidance on missing receipts, session scope, and provider logs",
+            "merged_at": "2026-12-27T15:15:53Z"
+          },
+          {
+            "number": 9966,
+            "title": "Explain session file downloads and document what tutorial checks prove",
+            "merged_at": "2026-12-27T15:14:33Z"
+          },
+          {
+            "number": 9965,
+            "title": "Clarify the first install on evener.org and document the publishing workflow",
+            "merged_at": "2026-12-27T15:14:33Z"
+          },
+          {
+            "number": 10062,
+            "title": "lint: run the first pinned shellcheck anywhere on PATH",
+            "merged_at": "2026-12-27T15:03:39Z"
+          },
+          {
+            "number": 10058,
+            "title": "issue 9699 WB-04c, fold the web keybindings and hub update store tests into AppWire package tables",
+            "merged_at": "2026-12-27T15:01:18Z"
+          },
+          {
+            "number": 10061,
+            "title": "issue 9699 HB-18c, fold the hub relay capability, parity, resync and status tests into tables and share the relay waits",
+            "merged_at": "2026-12-27T14:52:07Z"
+          },
+          {
+            "number": 10059,
+            "title": "issue 9699 WB-16b, fold the credentials section, instance sheet and row, host diagnostic and doc pane tests into tables",
+            "merged_at": "2026-12-27T14:44:29Z"
+          },
+          {
+            "number": 10057,
+            "title": "issue 9699 WB-08c, move the shell tests' copied dockview double and pane descriptor into one shared test helper file",
+            "merged_at": "2026-12-27T14:41:13Z"
+          },
+          {
+            "number": 9949,
+            "title": "lint: shellcheck gate, three zero-finding linters, and test-hygiene ratchets from the past-bug study",
+            "merged_at": "2026-12-27T14:35:48Z"
+          },
+          {
+            "number": 10056,
+            "title": "issue 9699 WB-11b second slice, move the menu's viewport and window tests into menu.viewport.test.tsx",
+            "merged_at": "2026-12-27T14:39:41Z"
+          },
+          {
+            "number": 10054,
+            "title": "issue 9699 WB-16d, move the spawn pane's copied test setup into the shared spawn test kit",
+            "merged_at": "2026-12-27T14:21:37Z"
+          },
+          {
+            "number": 10050,
+            "title": "issue 9699 WB-11, split the popout menu tests out of the menu test file",
+            "merged_at": "2026-12-27T14:01:38Z"
+          },
+          {
+            "number": 10047,
+            "title": "issue 9699 WB-12a, move the transcript scroll test fixtures into a shared test utility module",
+            "merged_at": "2026-12-27T13:35:54Z"
+          },
+          {
+            "number": 10044,
+            "title": "issue 9699 WB-11, convert the menu widget tests onto a shared layout and observer harness",
+            "merged_at": "2026-12-27T13:31:36Z"
+          },
+          {
+            "number": 10045,
+            "title": "issue 9699 WB-16c, fold the spawn pane tests onto shared client fixtures and fold the settings navigation tests",
+            "merged_at": "2026-12-27T13:24:05Z"
+          },
+          {
+            "number": 10042,
+            "title": "issue 9699 WB-14d, fold the shell routing and mobile composer tests into tables and share the rail fixtures",
+            "merged_at": "2026-12-27T12:56:01Z"
+          },
+          {
+            "number": 10039,
+            "title": "issue 9699 WB-16a, share the settings hosts, keybindings, credentials and schedules test helpers",
+            "merged_at": "2026-12-27T12:52:47Z"
+          },
+          {
+            "number": 10038,
+            "title": "issue 9699 WB-04e, fold the notifications, transcript display and navigation binding tests",
+            "merged_at": "2026-12-27T12:48:48Z"
+          },
+          {
+            "number": 10040,
+            "title": "issue 9699 WB-04a, fold the transcript tool, outbox and tool summary copies into package tests",
+            "merged_at": "2026-12-27T12:45:49Z"
+          },
+          {
+            "number": 10036,
+            "title": "issue 9699 HB-18b, share the relay test hub bootstrap and fold the relay recovery tests",
+            "merged_at": "2026-12-27T12:23:42Z"
+          },
+          {
+            "number": 10035,
+            "title": "issue 9699 WB-10a, move the session resume retry tests into the scheduler suite",
+            "merged_at": "2026-12-27T12:22:56Z"
+          },
+          {
+            "number": 10033,
+            "title": "issue 9699 WB-11a, fold the markdown streaming tests and share the flow and widget test helpers",
+            "merged_at": "2026-12-27T12:11:36Z"
+          },
+          {
+            "number": 10021,
+            "title": "issue 9699 AS-24, fold the sandbox tools and ripgrep capture tests and share their staging",
+            "merged_at": "2026-12-27T12:08:09Z"
+          },
+          {
+            "number": 10031,
+            "title": "issue 9699 WB-13e, share the tool test fixtures and fold the sandbox escalation tests",
+            "merged_at": "2026-12-27T11:43:28Z"
+          },
+          {
+            "number": 10030,
+            "title": "issue 9699 WB-10a, fold the pending turns tests and share the composer and spawn test fixtures",
+            "merged_at": "2026-12-27T11:40:36Z"
+          },
+          {
+            "number": 10028,
+            "title": "issue 9699 WB-14b, fold the pane tab, activity row and rail tests into tables",
+            "merged_at": "2026-12-27T11:36:01Z"
+          },
+          {
+            "number": 10027,
+            "title": "issue 9699 AP-G1a, fold the session worktree tool tests into tables",
+            "merged_at": "2026-12-27T11:26:17Z"
+          },
+          {
+            "number": 10026,
+            "title": "issue 9699 WB-10f, share the deferred helpers and gates in the thread store tests",
+            "merged_at": "2026-12-27T11:23:07Z"
+          },
+          {
+            "number": 10025,
+            "title": "issue 9699 WB-10b, fold the dispatcher and outbox tests into tables and share the ask dock staging",
+            "merged_at": "2026-12-27T11:17:28Z"
+          },
+          {
+            "number": 10022,
+            "title": "fix(acp): don't refuse a delete on macOS because the agent had just died",
+            "merged_at": "2026-12-27T11:12:47Z"
+          },
+          {
+            "number": 10020,
+            "title": "issue 9699 WB-13a, fold the job watch tests into tables on a shared watch body helper",
+            "merged_at": "2026-12-27T11:09:04Z"
+          },
+          {
+            "number": 10019,
+            "title": "issue 9699 WB-10e, share the resume, fence and retry staging in the thread store tests",
+            "merged_at": "2026-12-27T11:08:15Z"
+          },
+          {
+            "number": 10018,
+            "title": "fix(acp): keep waiting for a killed agent process group that macOS reports as EPERM",
+            "merged_at": "2026-12-27T10:59:04Z"
+          },
+          {
+            "number": 10015,
+            "title": "issue 9699 WB-13d, fold the task card, compact context, edit tool and web tool tests into tables",
+            "merged_at": "2026-12-27T10:43:37Z"
+          },
+          {
+            "number": 10013,
+            "title": "issue 9699 WB-14c, share the command palette mount and opener helpers",
+            "merged_at": "2026-12-27T10:43:37Z"
+          },
+          {
+            "number": 10016,
+            "title": "test: put test directories two levels higher in the gate",
+            "merged_at": "2026-12-27T10:37:42Z"
+          },
+          {
+            "number": 10008,
+            "title": "issue 9699 WB-07c, fold the MCP settings and spawn remote host, defaults and host switch tests",
+            "merged_at": "2026-12-27T10:29:25Z"
+          },
+          {
+            "number": 10012,
+            "title": "issue 9699 WB-14a, share the needs-you navigation client setup and fold the held-Next cases",
+            "merged_at": "2026-12-27T10:20:57Z"
+          },
+          {
+            "number": 10007,
+            "title": "issue 9699 WB-13c, fold the subagent module and job tools tests into tables and merge their edge files",
+            "merged_at": "2026-12-27T10:06:08Z"
+          },
+          {
+            "number": 10009,
+            "title": "issue 9699 WB-10d, fold the wedged-storage tests into tables and share the stop retry staging",
+            "merged_at": "2026-12-27T10:03:06Z"
+          },
+          {
+            "number": 10005,
+            "title": "issue 9699 WB-13b, fold the tool row grammar tests into tables and share the displayHtml stubs",
+            "merged_at": "2026-12-27T10:01:57Z"
+          },
+          {
+            "number": 10000,
+            "title": "issue 9699 WB-06c, fold the ask dock, session chrome and thread store tests into tables",
+            "merged_at": "2026-12-27T09:51:05Z"
+          },
+          {
+            "number": 10004,
+            "title": "issue 9699 HB-18a, share the relay test fixtures and move the backstop test beside the departure tests",
+            "merged_at": "2026-12-27T09:44:57Z"
+          },
+          {
+            "number": 10001,
+            "title": "issue 9699 WB-07d, fold the advanced options, welcome, hovercard and tooltip duplicates into their sibling suites",
+            "merged_at": "2026-12-27T09:23:31Z"
+          },
+          {
+            "number": 9999,
+            "title": "issue 9699 WB-10c, fold the preference tests into one table and share the deferred helpers in the store tests",
+            "merged_at": "2026-12-27T09:17:31Z"
+          },
+          {
+            "number": 9998,
+            "title": "issue 9699 WB-11c, share the crossing scene helper in the virtual list tests",
+            "merged_at": "2026-12-27T09:14:31Z"
+          },
+          {
+            "number": 9981,
+            "title": "issue 9699 AS-23b, drop the unused structural re-root fixture, share the sandbox worktree setup and run git through the test helpers",
+            "merged_at": "2026-12-27T08:53:56Z"
+          },
+          {
+            "number": 9994,
+            "title": "issue 9699 WB-06b, fold the model switch, session recovery and composer duplicate tests into their survivors",
+            "merged_at": "2026-12-27T08:53:39Z"
+          },
+          {
+            "number": 9992,
+            "title": "issue 9699 WB-05f, fold the rail and workspace cloned tests into one table per procedure",
+            "merged_at": "2026-12-27T08:52:47Z"
+          },
+          {
+            "number": 9977,
+            "title": "ci: run every test that needs a real bubblewrap",
+            "merged_at": "2026-12-27T08:35:10Z"
+          },
+          {
+            "number": 9991,
+            "title": "issue 9699 AP-H1a, move the shared session and event test helpers into one kit and adopt it across the agent tests",
+            "merged_at": "2026-12-27T08:28:39Z"
+          },
+          {
+            "number": 9987,
+            "title": "issue 9699 CL-20, fold the client handshake and budget tests into tables, split client tests by topic, and tighten the reconnect backoff test",
+            "merged_at": "2026-12-27T08:26:33Z"
+          },
+          {
+            "number": 9988,
+            "title": "test: let the install test's build use the cache",
+            "merged_at": "2026-12-27T08:22:54Z"
+          },
+          {
+            "number": 9985,
+            "title": "issue 9699 WB-07b, test the scoped host read contract once and split the sheet swipe scenarios",
+            "merged_at": "2026-12-27T08:22:21Z"
+          },
+          {
+            "number": 9989,
+            "title": "fix(ios): withdraw notifications without holding the main thread",
+            "merged_at": "2026-12-27T08:17:49Z"
+          },
+          {
+            "number": 9990,
+            "title": "issue 9699 WB-07a, fold the settings duplicate tests into their survivors and move the launch form edge tests to their sibling file",
+            "merged_at": "2026-12-27T08:16:07Z"
+          },
+          {
+            "number": 9986,
+            "title": "issue 9699 CL-16b, use the turn builders and fold the older-page merge tests into tables",
+            "merged_at": "2026-12-27T08:06:42Z"
+          },
+          {
+            "number": 9980,
+            "title": "issue 9699 HB-17b, fold the project and session delete tests into tables and share their fixtures",
+            "merged_at": "2026-12-27T07:53:48Z"
+          },
+          {
+            "number": 9983,
+            "title": "issue 9699 WB-06d, fold the thread store wire-parameter and read-only tests into tables and share the wakeup recorder",
+            "merged_at": "2026-12-27T07:53:14Z"
+          },
+          {
+            "number": 9979,
+            "title": "test: run the hostile YAML and JSON size-limit tests, and drop repeated fuzz steps",
+            "merged_at": "2026-12-27T07:44:37Z"
+          },
+          {
+            "number": 9974,
+            "title": "issue 9699 WB-06a, tighten the job log and scroll tests and remove the transcript and composer duplicates",
+            "merged_at": "2026-12-27T07:15:08Z"
+          },
+          {
+            "number": 9964,
+            "title": "test(agent): let a shell's time limit pass only once it has printed",
+            "merged_at": "2026-12-27T07:15:26Z"
+          },
+          {
+            "number": 9975,
+            "title": "test(sandbox): copy the git layouts git wrote once instead of running git per test",
+            "merged_at": "2026-12-27T07:04:00Z"
+          },
+          {
+            "number": 9971,
+            "title": "issue 9699 WB-05d, share the shell test setups and remove the routing and layout-restore tests that repeat their neighbors",
+            "merged_at": "2026-12-27T06:49:38Z"
+          },
+          {
+            "number": 9969,
+            "title": "issue 9699 CL-16a, share the quotaRetry builder, fold the post-wake and hydrate tests into tables, and split the three oversized test files",
+            "merged_at": "2026-12-27T06:43:15Z"
+          },
+          {
+            "number": 9968,
+            "title": "issue 9699 CL-10, share the socket, wait and deferred test helpers in the TypeScript package kit",
+            "merged_at": "2026-12-27T06:43:31Z"
+          },
+          {
+            "number": 9967,
+            "title": "issue 9699 WB-05e, remove the rail, workspace and command palette tests that are strict subsets of their neighbors",
+            "merged_at": "2026-12-27T06:36:46Z"
+          },
+          {
+            "number": 9963,
+            "title": "issue 9699 AS-17b, fold the execenv resolver and gitpath repeats into their surviving tables",
+            "merged_at": "2026-12-27T06:24:26Z"
+          },
+          {
+            "number": 9962,
+            "title": "issue 9699 AS-41b, share the transcript test helpers and fold the resume and decode repeats into the corpus tables",
+            "merged_at": "2026-12-27T06:14:35Z"
+          },
+          {
+            "number": 9961,
+            "title": "refactor(agent): remove the API-log transcript reader nothing can call",
+            "merged_at": "2026-12-27T06:09:15Z"
+          },
+          {
+            "number": 9960,
+            "title": "issue 9699 AS-23c, remove the sandbox tests whose subject is test code and generate the contract rows from lists",
+            "merged_at": "2026-12-27T06:08:39Z"
+          },
+          {
+            "number": 9959,
+            "title": "issue 9699 GO-F3b, share the codemode worker session setup and move the real-worker tests into their own file",
+            "merged_at": "2026-12-27T06:05:02Z"
+          },
+          {
+            "number": 9957,
+            "title": "issue 9699 HB-17a, share the project-delete fixture and merge the four reach tests",
+            "merged_at": "2026-12-27T05:57:46Z"
+          },
+          {
+            "number": 9958,
+            "title": "issue 9699 WB-05c, move the chord-policy tests onto shared helpers, fold the StackHost Back subsets and merge the edge files into their siblings",
+            "merged_at": "2026-12-27T05:56:48Z"
+          },
+          {
+            "number": 9956,
+            "title": "issue 9699 WB-05b, fold the attention-navigation and rail-row shell tests onto controller cases",
+            "merged_at": "2026-12-27T05:50:18Z"
+          },
+          {
+            "number": 9943,
+            "title": "test(agent): budget the unsynced settle drain and drive its durability re-arm",
+            "merged_at": "2026-12-27T05:42:06Z"
+          },
+          {
+            "number": 9955,
+            "title": "issue 9699 AS-37b, merge the tool-repair coverage tests into the explanation tests and drop the duplicated helper tests",
+            "merged_at": "2026-12-27T05:36:37Z"
+          },
+          {
+            "number": 9912,
+            "title": "fix(fuzz): preserve crash inputs and failure logs across cleanup",
+            "merged_at": "2026-12-27T05:33:01Z"
+          },
+          {
+            "number": 9954,
+            "title": "issue 9699 CL-18b, fold the single-row slash, send-availability and queued-message tests into tables",
+            "merged_at": "2026-12-27T05:18:11Z"
+          },
+          {
+            "number": 9953,
+            "title": "issue 9699 GO-G8, fold the agent-shards and devtool tests into tables and rename the coverage-named files",
+            "merged_at": "2026-12-27T05:17:24Z"
+          },
+          {
+            "number": 9948,
+            "title": "issue 9699 AS-23a, fold the sandbox and execenv tests into behavior-named tables and shared fakes",
+            "merged_at": "2026-12-27T04:52:44Z"
+          },
+          {
+            "number": 9945,
+            "title": "issue 9699 GO-F3a, fold the resume, strategy and drain tests into tables and shared helpers",
+            "merged_at": "2026-12-27T04:52:44Z"
+          },
+          {
+            "number": 9952,
+            "title": "issue 9699 WB-05a, fold the live-navigation and owner-lifetime shell tests onto controller cases",
+            "merged_at": "2026-12-27T04:44:24Z"
+          },
+          {
+            "number": 9951,
+            "title": "issue 9699 CL-18a, compact the send-queue gate tests into tables",
+            "merged_at": "2026-12-27T04:33:00Z"
+          },
+          {
+            "number": 9950,
+            "title": "issue 9699 CL-22c, move the navigation selector tests onto a shared builder and table the older-hub fallback tests",
+            "merged_at": "2026-12-27T04:23:57Z"
+          },
+          {
+            "number": 9947,
+            "title": "test(agent): give the drain family's sub-30s hang tripwires the shared testwait budget",
+            "merged_at": "2026-12-27T04:08:03Z"
+          },
+          {
+            "number": 9935,
+            "title": "Read message windows without transferring excluded tool bodies and diagnostics",
+            "merged_at": "2026-12-27T03:43:07Z"
+          },
+          {
+            "number": 9941,
+            "title": "issue 9699 GO-G2b, fold the bundled plugin resolve tests into tables",
+            "merged_at": "2026-12-27T03:41:01Z"
+          },
+          {
+            "number": 9942,
+            "title": "issue 9699 HB-39d, fold the deploy target and installer command tests into tables",
+            "merged_at": "2026-12-27T03:40:44Z"
+          },
+          {
+            "number": 9939,
+            "title": "issue 9699 DT-02a, share the workflow readers and drop redundant gate-surface and timing-budget checks",
+            "merged_at": "2026-12-27T03:40:44Z"
+          },
+          {
+            "number": 9940,
+            "title": "issue 9699 CL-22b, share thread subscription fixtures and trim the fake client's own tests",
+            "merged_at": "2026-12-27T03:40:44Z"
+          },
+          {
+            "number": 9938,
+            "title": "issue 9699 AS-42b, fold the evener-wide, FIFO and invalid-name plugin tests into tables",
+            "merged_at": "2026-12-27T03:34:45Z"
+          },
+          {
+            "number": 9936,
+            "title": "test(budget): recalibrate agent/sandbox's wall row to its measured CI steady state",
+            "merged_at": "2026-12-27T02:59:12Z"
+          },
+          {
+            "number": 9932,
+            "title": "test(hub): pin the steer-path presentation envelope for voice input",
+            "merged_at": "2026-12-27T02:49:39Z"
+          },
+          {
+            "number": 9933,
+            "title": "issue 9699 HB-19c, share the scripted resume child and confirmed-stop helpers in the resume lifetime tests",
+            "merged_at": "2026-12-27T02:36:32Z"
+          },
+          {
+            "number": 9930,
+            "title": "issue 9699 CL-22a, fold the steering notification, notice projector and revalidator tests into tables",
+            "merged_at": "2026-12-27T02:23:18Z"
+          },
+          {
+            "number": 9929,
+            "title": "refactor(sandbox): simplify how links git reads through are tracked",
+            "merged_at": "2026-12-27T02:18:16Z"
+          },
+          {
+            "number": 9928,
+            "title": "fix(codemode): pause the cell timer across the agents.spawn host-call wait",
+            "merged_at": "2026-12-27T01:38:13Z"
+          },
+          {
+            "number": 9927,
+            "title": "issue 9699 AS-17a, fold env policy, helper and listing tests into tables",
+            "merged_at": "2026-12-27T01:38:13Z"
+          },
+          {
+            "number": 9926,
+            "title": "iOS: give TestFlight testers checks for the compact session header",
+            "merged_at": "2026-12-27T01:20:49Z"
+          },
+          {
+            "number": 9925,
+            "title": "Fetch remote message windows directly from the owning Hub",
+            "merged_at": "2026-12-27T01:17:47Z"
+          },
+          {
+            "number": 9924,
+            "title": "issue 9699 AS-29c, split the oversized mcpauth and mcpconfig tests by topic and share the stored-token loader",
+            "merged_at": "2026-12-27T00:46:12Z"
+          },
+          {
+            "number": 9922,
+            "title": "issue 9699 GO-G2a, share the marketplace test helpers and split the marketplace tests by topic",
+            "merged_at": "2026-12-27T00:43:47Z"
+          },
+          {
+            "number": 9921,
+            "title": "issue 9699 GO-E5b, fold the rate-limit header, stream, SSE and helper tests into tables",
+            "merged_at": "2026-12-27T00:43:02Z"
+          },
+          {
+            "number": 9923,
+            "title": "issue 9699 AS-42a (second pull request), fold the plugin component, MCP and discovery tests into tables",
+            "merged_at": "2026-12-27T00:40:18Z"
+          },
+          {
+            "number": 9917,
+            "title": "fix(server): keep a taken message on screen until history shows it",
+            "merged_at": "2026-12-27T00:39:40Z"
+          },
+          {
+            "number": 9908,
+            "title": "fix(config): honor empty decision lists and the last child environment value",
+            "merged_at": "2026-12-27T00:39:40Z"
+          },
+          {
+            "number": 9903,
+            "title": "Remove redundant tests, fix the durability retry hang and split the index race job",
+            "merged_at": "2026-12-27T00:39:40Z"
+          },
+          {
+            "number": 9909,
+            "title": "fix(ci): fail on Git errors and verify effective cache permissions",
+            "merged_at": "2026-12-27T00:38:47Z"
+          },
+          {
+            "number": 9897,
+            "title": "iOS: keep live activity close to the session title and out of scrollback",
+            "merged_at": "2026-12-27T00:25:13Z"
+          },
+          {
+            "number": 9916,
+            "title": "issue 9699 HB-39c, fold the ssh deploy refusal tests into tables and share the startup test kit",
+            "merged_at": "2026-12-27T00:07:21Z"
+          },
+          {
+            "number": 9918,
+            "title": "issue 9699 AS-29b (second pull request), share the scripted OAuth server across the store, logout, helper and challenge tests",
+            "merged_at": "2026-12-26T23:48:35Z"
+          },
+          {
+            "number": 9915,
+            "title": "issue 9699 GO-E5a, fold the retry budget, deadline and stream retry tests into tables",
+            "merged_at": "2026-12-26T23:35:33Z"
+          },
+          {
+            "number": 9906,
+            "title": "issue 9699 AS-41a, fold the transcript writer fault and sync tests into tables",
+            "merged_at": "2026-12-26T23:35:33Z"
+          },
+          {
+            "number": 9905,
+            "title": "issue 9699 AS-42a, fold the plugin agent, command and hook parser tests into tables",
+            "merged_at": "2026-12-26T23:30:08Z"
+          },
+          {
+            "number": 9901,
+            "title": "test(agent): give lane-refused drain tripwires the shared testwait budget",
+            "merged_at": "2026-12-26T23:36:32Z"
+          },
+          {
+            "number": 9904,
+            "title": "issue 9699 AS-38d, fold the registry gate and truncation tests into tables",
+            "merged_at": "2026-12-26T23:25:16Z"
+          },
+          {
+            "number": 9907,
+            "title": "issue 9699 HB-37c, fold the hub remote-source jobs, attach and admin transport-loss tests into tables",
+            "merged_at": "2026-12-26T23:20:41Z"
+          },
+          {
+            "number": 9894,
+            "title": "test(hub): scope short probe timeout to in-flight reattach window",
+            "merged_at": "2026-12-26T23:20:58Z"
+          },
+          {
+            "number": 9902,
+            "title": "issue 9699 AS-16c, fold the ignore-discovery budget test into the walk budget test and share the refusal helper",
+            "merged_at": "2026-12-26T23:09:46Z"
+          },
+          {
+            "number": 9898,
+            "title": "test(agent): raise hook-stop fence cell timeout headroom",
+            "merged_at": "2026-12-26T23:02:52Z"
+          },
+          {
+            "number": 9893,
+            "title": "test(execenv): cut fixed settle sleeps and excess loop volume from the budget",
+            "merged_at": "2026-12-26T22:27:13Z"
+          },
+          {
+            "number": 9896,
+            "title": "test(hub): settle the manager before voice presentation input",
+            "merged_at": "2026-12-26T22:23:19Z"
+          },
+          {
+            "number": 9855,
+            "title": "fix(agent): rename manage_worktree prune to sweep and state its scope",
+            "merged_at": "2026-12-26T21:48:59Z"
+          },
+          {
+            "number": 9850,
+            "title": "issue 9699 HB-19b, fold the resume recovery, deletion fence and alias tests into tables on shared recovery staging",
+            "merged_at": "2026-12-26T21:43:19Z"
+          },
+          {
+            "number": 9889,
+            "title": "fix(agent): give an inline stop's lane disposal the cleanup budget",
+            "merged_at": "2026-12-26T21:24:17Z"
+          },
+          {
+            "number": 9887,
+            "title": "fix(execenv,lint): enforce masked paths on Linux case-folding mounts and bound golangci-lint lock wait",
+            "merged_at": "2026-12-26T21:19:04Z"
+          },
+          {
+            "number": 9890,
+            "title": "fix(agent): honor interrupt fence and queue hold on reclaimable queue head",
+            "merged_at": "2026-12-26T21:00:03Z"
+          },
+          {
+            "number": 9886,
+            "title": "fix(sandbox,execenv,mcp): resolve bare command names against child absolute PATH",
+            "merged_at": "2026-12-26T20:53:15Z"
+          },
+          {
+            "number": 9882,
+            "title": "test(cli): let the ACP delegation test server choose its own port",
+            "merged_at": "2026-12-26T20:46:33Z"
+          },
+          {
+            "number": 9885,
+            "title": "fix(doctor): enforce read policy on unreadable directories and opened fds",
+            "merged_at": "2026-12-26T20:40:02Z"
+          },
+          {
+            "number": 9884,
+            "title": "fix(ios,web): guard watch cadence duration, handle continuation cancellation, and suppress foreign/self peer links",
+            "merged_at": "2026-12-26T20:38:35Z"
+          },
+          {
+            "number": 9880,
+            "title": "fix(sandbox): check post-lock stat type in temp sweep and remove completed plans",
+            "merged_at": "2026-12-26T20:38:28Z"
+          },
+          {
+            "number": 9879,
+            "title": "perf(hub): avoid resending unchanged image bodies",
+            "merged_at": "2026-12-26T20:37:29Z"
+          },
+          {
+            "number": 9878,
+            "title": "perf(hub): avoid materializing inactive favorites",
+            "merged_at": "2026-12-26T20:37:29Z"
+          },
+          {
+            "number": 9873,
+            "title": "test(execenv): replace the last two Linux-only fuzz programs with ordinary tests",
+            "merged_at": "2026-12-26T20:14:47Z"
+          },
+          {
+            "number": 9870,
+            "title": "fix(agent): give lane cleanup and session close fifteen minutes",
+            "merged_at": "2026-12-26T20:01:37Z"
+          },
+          {
+            "number": 9853,
+            "title": "fix(sandbox): support linked git files and hold session folders in place on macOS",
+            "merged_at": "2026-12-26T19:50:27Z"
+          },
+          {
+            "number": 9856,
+            "title": "issue 9699 GO-F7b, share the ACP serve harness and fold the flag-to-session-config tests into tables",
+            "merged_at": "2026-12-26T19:44:25Z"
+          },
+          {
+            "number": 9871,
+            "title": "iOS: focus TestFlight checks on scrolling and streaming file links",
+            "merged_at": "2026-12-26T19:44:08Z"
+          },
+          {
+            "number": 9867,
+            "title": "fix(execenv): check file paths by their real location",
+            "merged_at": "2026-12-26T19:13:14Z"
+          },
+          {
+            "number": 9868,
+            "title": "test(mcp): end the setup deadline cases when the server has the GET",
+            "merged_at": "2026-12-26T19:00:17Z"
+          },
+          {
+            "number": 9865,
+            "title": "iOS: detect file links off the main thread as replies stream",
+            "merged_at": "2026-12-26T18:50:37Z"
+          },
+          {
+            "number": 9863,
+            "title": "issue 9699 HB-37b, share the relay and item-source helpers and fold the relay session, binding and paging tests into tables",
+            "merged_at": "2026-12-26T18:44:23Z"
+          },
+          {
+            "number": 9857,
+            "title": "test(execenv): replace the local edge fuzz program with direct tests",
+            "merged_at": "2026-12-26T18:39:34Z"
+          },
+          {
+            "number": 9859,
+            "title": "test(execenv): keep the piped stop test from waiting on a leftover child",
+            "merged_at": "2026-12-26T18:26:03Z"
+          },
+          {
+            "number": 9849,
+            "title": "issue 9699 AS-29b, fold the remaining mcpauth transport session and transport tests into tables",
+            "merged_at": "2026-12-26T18:17:00Z"
+          },
+          {
+            "number": 9854,
+            "title": "issue 9699 HB-36d, fold the attention, external edge and decision-store failure tests into tables",
+            "merged_at": "2026-12-26T18:08:51Z"
+          },
+          {
+            "number": 9830,
+            "title": "fix(hub): keep the live connection of a subscriber who arrives during an idle check",
+            "merged_at": "2026-12-26T16:16:03Z"
+          },
+          {
+            "number": 9852,
+            "title": "issue 9699 AS-38c, fold the sandbox apply-patch tests into tables and rename the coverage-labelled file",
+            "merged_at": "2026-12-26T17:58:33Z"
+          },
+          {
+            "number": 9844,
+            "title": "issue 9699 GO-G6, fold the auth and cmdutil tests into tables and assert fault results in the ordinary build",
+            "merged_at": "2026-12-26T17:57:43Z"
+          },
+          {
+            "number": 9848,
+            "title": "issue 9699 HB-39b, share a push-deploy host fixture and fold the deploy and host-edit tests into tables",
+            "merged_at": "2026-12-26T17:52:18Z"
+          },
+          {
+            "number": 9841,
+            "title": "test(agent): keep the close pass budget from ending a real-sandbox lane cleanup",
+            "merged_at": "2026-12-26T17:39:45Z"
+          },
+          {
+            "number": 9846,
+            "title": "issue 9699 GO-G4b, fold the remaining merge-queue drop and GitHub answer cases into tables",
+            "merged_at": "2026-12-26T17:35:02Z"
+          },
+          {
+            "number": 9847,
+            "title": "issue 9699 AS-16b, fold the over-cap grep disclosure and ripgrep oversize-note tests into tables",
+            "merged_at": "2026-12-26T17:29:07Z"
+          },
+          {
+            "number": 9839,
+            "title": "docs: distinguish Manager authority, owned delegates and session peers",
+            "merged_at": "2026-12-26T17:17:50Z"
+          },
+          {
+            "number": 9843,
+            "title": "test(execenv): replace the process runtime fuzz program with direct tests",
+            "merged_at": "2026-12-26T17:15:01Z"
+          },
+          {
+            "number": 9838,
+            "title": "issue 9699 HB-36c, share one wrapping SQL test driver and fold the tree, store-fault and identity tests into tables",
+            "merged_at": "2026-12-26T16:44:28Z"
+          },
+          {
+            "number": 9842,
+            "title": "test(mcpprobe): end timed probe cases on the step they check",
+            "merged_at": "2026-12-26T16:42:52Z"
+          },
+          {
+            "number": 9837,
+            "title": "fix(execenv): resolve commands only from absolute PATH entries",
+            "merged_at": "2026-12-26T16:40:47Z"
+          },
+          {
+            "number": 9840,
+            "title": "issue 9699 AS-38c, fold the apply-patch success, mismatch and traversal tests into tables",
+            "merged_at": "2026-12-26T16:38:26Z"
+          },
+          {
+            "number": 9836,
+            "title": "issue 9699 AS-29a, fold the mcpauth transport scenarios into tables on a scripted server that can hold a request",
+            "merged_at": "2026-12-26T16:35:15Z"
+          },
+          {
+            "number": 9834,
+            "title": "issue 9699 GO-G4a, share a scripted GitHub client and fold the merge queue tests into tables",
+            "merged_at": "2026-12-26T16:13:30Z"
+          },
+          {
+            "number": 9731,
+            "title": "refactor(sandbox): give every session one scratch and one temp directory",
+            "merged_at": "2026-12-26T16:07:35Z"
+          },
+          {
+            "number": 9833,
+            "title": "issue 9699 GO-F7a, share the serve daemon harness and fold the model-switch, usage and startup tests into tables",
+            "merged_at": "2026-12-26T15:55:15Z"
+          },
+          {
+            "number": 9835,
+            "title": "issue 9699 AS-16a, fold the native grep mode tests into shared tables and rename the local operations test file",
+            "merged_at": "2026-12-26T15:52:22Z"
+          },
+          {
+            "number": 9832,
+            "title": "issue 9699 AS-38b, fold the tool schema-shape and breaker tests into tables",
+            "merged_at": "2026-12-26T15:46:55Z"
+          },
+          {
+            "number": 9831,
+            "title": "test(execenv): remove two fixed fuzz programs and check refused writes",
+            "merged_at": "2026-12-26T15:35:34Z"
+          },
+          {
+            "number": 9817,
+            "title": "issue 9699 HB-39a, fold the repeated sshconn scenarios into kit-backed tables and move kept tests onto the startup kit",
+            "merged_at": "2026-12-26T15:17:43Z"
+          },
+          {
+            "number": 9820,
+            "title": "Keep iOS action groups folded when scrolling into older history",
+            "merged_at": "2026-12-26T15:13:26Z"
+          },
+          {
+            "number": 9829,
+            "title": "issue 9699 GO-G5, share the codeworker frame pump and fold the settlement and microtask tests into tables",
+            "merged_at": "2026-12-26T15:08:25Z"
+          },
+          {
+            "number": 9721,
+            "title": "fix(sandbox): grant the Go toolchain root to restricted mode's spawned layer",
+            "merged_at": "2026-12-26T14:55:04Z"
+          },
+          {
+            "number": 9821,
+            "title": "issue 9699 HB-37a, share the scripted remote-hub harness and fold the subscription, paging and wire-error tests into tables",
+            "merged_at": "2026-12-26T14:47:53Z"
+          },
+          {
+            "number": 9810,
+            "title": "Make the starved git probe test's git hang until it is terminated",
+            "merged_at": "2026-12-26T14:47:53Z"
+          },
+          {
+            "number": 9765,
+            "title": "Make two timer tests wait until the fired timer lets go of the delegate",
+            "merged_at": "2026-12-26T14:47:36Z"
+          },
+          {
+            "number": 9762,
+            "title": "Stop the endless rebuild of the transcript index's turn table",
+            "merged_at": "2026-12-26T14:47:36Z"
+          },
+          {
+            "number": 9741,
+            "title": "Keep the iOS session title compact and group consecutive actions",
+            "merged_at": "2026-12-26T14:03:00Z"
+          },
+          {
+            "number": 9799,
+            "title": "issue 9699 HB-36b, replace the per-field fingerprint pins with an exhaustive pair and fold the roster, registry and tree tests into tables",
+            "merged_at": "2026-12-26T14:19:56Z"
+          },
+          {
+            "number": 9811,
+            "title": "issue 9699 AS-38a, fold the tool definition and session log tests into tables and rename their files for behavior",
+            "merged_at": "2026-12-26T14:16:03Z"
+          },
+          {
+            "number": 9815,
+            "title": "issue 9699 GO-E6, fold the strict schema derived-type tests into tables and split the strict schema test file by behavior",
+            "merged_at": "2026-12-26T14:10:42Z"
+          },
+          {
+            "number": 9816,
+            "title": "issue 9699 AS-31, fold the mcpconfig discovery and mcpauth refresh tests into tables on shared fixtures",
+            "merged_at": "2026-12-26T14:03:54Z"
+          },
+          {
+            "number": 9813,
+            "title": "issue 9699 GO-D3a, fold the app server capture, admission and dispatch tests into tables",
+            "merged_at": "2026-12-26T14:03:00Z"
+          },
+          {
+            "number": 9814,
+            "title": "issue 9699 AS-32a (second file), fold the remaining hook tests into tables and rename their file",
+            "merged_at": "2026-12-26T14:01:40Z"
+          },
+          {
+            "number": 9812,
+            "title": "issue 9699 HB-19a, fold the force-stop fence and relayed-close tests into tables and share the recovery setup",
+            "merged_at": "2026-12-26T13:53:27Z"
+          },
+          {
+            "number": 9809,
+            "title": "issue 9699 GO-F1b, fold the MCP status tests into tables and cover project approval in the resolver test",
+            "merged_at": "2026-12-26T13:50:52Z"
+          },
+          {
+            "number": 9808,
+            "title": "issue 9699 AS-35a (second file), fold the remaining atif helper tests into tables and rename their file",
+            "merged_at": "2026-12-26T13:30:52Z"
+          },
+          {
+            "number": 9804,
+            "title": "issue 9699 GO-D10a, fold the history, wake and AppWire handler tests into tables",
+            "merged_at": "2026-12-26T13:26:38Z"
+          },
+          {
+            "number": 9807,
+            "title": "issue 9699 GO-E3a, fold the smoke, Copilot live and emitted-schema pricing tests into tables",
+            "merged_at": "2026-12-26T13:16:16Z"
+          },
+          {
+            "number": 9806,
+            "title": "issue 9699 AS-32a (hooks file), fold the hook runner tests into tables",
+            "merged_at": "2026-12-26T13:13:21Z"
+          },
+          {
+            "number": 9805,
+            "title": "issue 9699 GO-G1b, fold the plugin update and metadata migration tests into tables",
+            "merged_at": "2026-12-26T13:09:12Z"
+          },
+          {
+            "number": 9802,
+            "title": "issue 9699 AS-35a (atif_test), fold the ATIF conversion tests into tables",
+            "merged_at": "2026-12-26T12:54:42Z"
+          },
+          {
+            "number": 9798,
+            "title": "issue 9699 AS-37a, fold the oneOf explanation tests into tables with reachable validator locations",
+            "merged_at": "2026-12-26T12:54:42Z"
+          },
+          {
+            "number": 9803,
+            "title": "issue 9699 GO-D9c, fold the cut snapshot tests into one table",
+            "merged_at": "2026-12-26T12:49:57Z"
+          },
+          {
+            "number": 9801,
+            "title": "issue 9699 GO-F1a (mcp_test), fold the remaining copied MCP logout and state root tests into tables",
+            "merged_at": "2026-12-26T12:43:56Z"
+          },
+          {
+            "number": 9800,
+            "title": "test(agent): drop job start tests that only checked a test helper",
+            "merged_at": "2026-12-26T12:34:17Z"
+          },
+          {
+            "number": 9797,
+            "title": "issue 9699 AS-34b, fold the partner-message tests into tables and share the rapid compaction model helpers",
+            "merged_at": "2026-12-26T12:23:28Z"
+          },
+          {
+            "number": 9796,
+            "title": "issue 9699 GO-E3b, fold the image token, thinking replay and estimator equivalence tests into tables",
+            "merged_at": "2026-12-26T12:16:17Z"
+          },
+          {
+            "number": 9794,
+            "title": "test(agent): send queue and start-hook tests through shipped code",
+            "merged_at": "2026-12-26T12:10:01Z"
+          },
+          {
+            "number": 9795,
+            "title": "issue 9699 AS-33a, fold the store fault and rejection tests into tables and drop the test-only decode-log tolerance",
+            "merged_at": "2026-12-26T12:06:16Z"
+          },
+          {
+            "number": 9791,
+            "title": "issue 9699 GO-G1a, fold the marketplace, path scrub, doctor and migration tests into tables",
+            "merged_at": "2026-12-26T12:02:07Z"
+          },
+          {
+            "number": 9793,
+            "title": "issue 9699 GO-D9b, share the refusing setups and fold the full-read and cache tests into tables",
+            "merged_at": "2026-12-26T11:46:09Z"
+          },
+          {
+            "number": 9792,
+            "title": "issue 9699 GO-F1a (logout), fold the MCP logout target resolution tests into tables",
+            "merged_at": "2026-12-26T11:41:53Z"
+          },
+          {
+            "number": 9790,
+            "title": "issue 9699 GO-D12 (split half), move the turn-settlement tables out of the reasoning replay tests",
+            "merged_at": "2026-12-26T11:28:33Z"
+          },
+          {
+            "number": 9789,
+            "title": "issue 9699 HB-15 (hub helpers), move shared hub test helpers out of topical files and fold the copied stanzas",
+            "merged_at": "2026-12-26T11:18:08Z"
+          },
+          {
+            "number": 9788,
+            "title": "issue 9699 GO-E11, fold the registry gate, vertex, alias-shape and source tests into tables",
+            "merged_at": "2026-12-26T11:13:41Z"
+          },
+          {
+            "number": 9787,
+            "title": "issue 9699 AS-34a, fold the checkpoint and compaction tests into tables and share the emit spies",
+            "merged_at": "2026-12-26T11:09:00Z"
+          },
+          {
+            "number": 9782,
+            "title": "issue 9699 GO-D12, fold the server handler and websocket worker tests into tables",
+            "merged_at": "2026-12-26T11:03:23Z"
+          },
+          {
+            "number": 9777,
+            "title": "issue 9699 GO-G11b, fold the fluency, remote install and review relay tests into tables",
+            "merged_at": "2026-12-26T10:59:36Z"
+          },
+          {
+            "number": 9786,
+            "title": "issue 9699 HB-36a, share the past-index fixtures and fold the hubcore and hubapi copies into tables",
+            "merged_at": "2026-12-26T10:55:21Z"
+          },
+          {
+            "number": 9785,
+            "title": "refactor(agent): remove job, watch and delegate helpers only tests used",
+            "merged_at": "2026-12-26T10:49:50Z"
+          },
+          {
+            "number": 9784,
+            "title": "issue 9699 DT-01, fold the shard failure replay tests into one table",
+            "merged_at": "2026-12-26T10:39:58Z"
+          },
+          {
+            "number": 9780,
+            "title": "issue 9699 GO-D9a, fold the quiet-yield, refusing and fixture setups onto shared helpers",
+            "merged_at": "2026-12-26T10:35:30Z"
+          },
+          {
+            "number": 9783,
+            "title": "issue 9699 GO-D7c, fold the outline tests into tables",
+            "merged_at": "2026-12-26T10:30:58Z"
+          },
+          {
+            "number": 9775,
+            "title": "issue 9699 GO-E2b, fold the provider doubles and error kind tests into tables",
+            "merged_at": "2026-12-26T10:21:11Z"
+          },
+          {
+            "number": 9781,
+            "title": "issue 9699 GO-D2b, fold the AppWire gaps and coverage files and the projection coverage tests into tables",
+            "merged_at": "2026-12-26T10:11:46Z"
+          },
+          {
+            "number": 9776,
+            "title": "issue 9699 GO-G7c, fold the copied command tool tests into tables (doctor, tomlcheck, dev, migrate)",
+            "merged_at": "2026-12-26T09:57:22Z"
+          },
+          {
+            "number": 9779,
+            "title": "issue 9699 AS-25a (recovery and manager files), share the OAuth fixture across the recovery and manager scenarios",
+            "merged_at": "2026-12-26T09:55:11Z"
+          },
+          {
+            "number": 9778,
+            "title": "issue 9699 HB-38, fold the hostops tests into tables with shared quarantine fixtures",
+            "merged_at": "2026-12-26T09:49:43Z"
+          },
+          {
+            "number": 9774,
+            "title": "issue 9699 GO-D7b, fold the remaining projection tests into tables",
+            "merged_at": "2026-12-26T09:38:52Z"
+          },
+          {
+            "number": 9773,
+            "title": "test(agent): replace test-only delegate helpers with production calls",
+            "merged_at": "2026-12-26T09:21:22Z"
+          },
+          {
+            "number": 9772,
+            "title": "issue 9699 GO-D2a, fold the client, refusal and wire-shape tests into tables",
+            "merged_at": "2026-12-26T09:10:07Z"
+          },
+          {
+            "number": 9771,
+            "title": "issue 9699 GO-D11b, share the retry-safe and session helpers and fold the bridge and carrier tests into tables",
+            "merged_at": "2026-12-26T09:02:55Z"
+          },
+          {
+            "number": 9769,
+            "title": "test(codemode): fold the template-escape and pool tests onto shared helpers",
+            "merged_at": "2026-12-26T08:44:44Z"
+          },
+          {
+            "number": 9770,
+            "title": "test(mcp): share the OAuth session fixture across session scenarios",
+            "merged_at": "2026-12-26T08:40:41Z"
+          },
+          {
+            "number": 9768,
+            "title": "test(apptranscript): fold the projection tests into tables",
+            "merged_at": "2026-12-26T08:33:23Z"
+          },
+          {
+            "number": 9764,
+            "title": "test(fuzzcov,llmcall,cmdutil): fold the copied command tool tests into tables",
+            "merged_at": "2026-12-26T08:32:33Z"
+          },
+          {
+            "number": 9759,
+            "title": "test(schedule,plugins,fakellm,fluency): fold the copied schedule, plugin and tool tests into tables",
+            "merged_at": "2026-12-26T08:27:54Z"
+          },
+          {
+            "number": 9766,
+            "title": "test(agent): replace ten fixed-case fuzz targets with table rows",
+            "merged_at": "2026-12-26T08:25:31Z"
+          },
+          {
+            "number": 9767,
+            "title": "test(hub): move the shared voice e2e kit out of topical test files",
+            "merged_at": "2026-12-26T08:24:07Z"
+          },
+          {
+            "number": 9763,
+            "title": "test(migrate,transcript-upgrade): fold the copied command tool tests into tables",
+            "merged_at": "2026-12-26T08:17:41Z"
+          },
+          {
+            "number": 9760,
+            "title": "test(server): share the AppWire session and wire-error helpers and fold the handler-level tests into tables",
+            "merged_at": "2026-12-26T07:51:49Z"
+          },
+          {
+            "number": 9761,
+            "title": "test(codemode): fold the hand-built bridge test setup onto shared helpers",
+            "merged_at": "2026-12-26T07:46:40Z"
+          },
+          {
+            "number": 9758,
+            "title": "test(appwire,appserver): fold the mutation parameter validation tests into tables",
+            "merged_at": "2026-12-26T07:37:52Z"
+          },
+          {
+            "number": 9757,
+            "title": "test(mcp): share the OAuth manager fixtures and fold the token-rotation subtests",
+            "merged_at": "2026-12-26T07:34:04Z"
+          },
+          {
+            "number": 9756,
+            "title": "test(llm): fold the classification, stamping and client tests into tables",
+            "merged_at": "2026-12-26T06:57:38Z"
+          },
+          {
+            "number": 9755,
+            "title": "test(codemode,singlecall): fold the bridge and routed-call tests into tables",
+            "merged_at": "2026-12-26T06:32:37Z"
+          },
+          {
+            "number": 9753,
+            "title": "test(hub): fold the MCP OAuth test setup into shared fixtures",
+            "merged_at": "2026-12-26T06:30:27Z"
+          },
+          {
+            "number": 9752,
+            "title": "test(frontmatter,worktree,foldcache): fold the predicate, sidecar and parsing tests into tables",
+            "merged_at": "2026-12-26T06:25:21Z"
+          },
+          {
+            "number": 9742,
+            "title": "test(appwire): fold the struct wire pin tests into one table",
+            "merged_at": "2026-12-26T06:22:36Z"
+          },
+          {
+            "number": 9751,
+            "title": "test(llm/providers): fold the stream attempt and Google transport tests into tables",
+            "merged_at": "2026-12-26T06:20:07Z"
+          },
+          {
+            "number": 9746,
+            "title": "test(evener): fold the delegation and MCP setup tests into tables",
+            "merged_at": "2026-12-26T06:13:55Z"
+          },
+          {
+            "number": 9748,
+            "title": "test(mcpprobe): fold the OAuth probe harness into tables",
+            "merged_at": "2026-12-26T06:04:35Z"
+          },
+          {
+            "number": 9750,
+            "title": "test(llm/registry): fold the gateway, listing and command tests into tables",
+            "merged_at": "2026-12-26T05:59:19Z"
+          },
+          {
+            "number": 9745,
+            "title": "fix(agent): wait for finishing jobs when a session closes",
+            "merged_at": "2026-12-26T05:59:35Z"
+          },
+          {
+            "number": 9749,
+            "title": "test(apptranscript): fold the remaining projection tests into tables",
+            "merged_at": "2026-12-26T05:55:17Z"
+          },
+          {
+            "number": 9747,
+            "title": "test(agent): let sessions with a background job close at production's limit",
+            "merged_at": "2026-12-26T05:45:14Z"
+          },
+          {
+            "number": 9744,
+            "title": "test(transcriptindex): fold the index parity tests into tables",
+            "merged_at": "2026-12-26T05:32:19Z"
+          },
+          {
+            "number": 9740,
+            "title": "test(delegatestore): fold the fold validation tests into tables",
+            "merged_at": "2026-12-26T05:13:12Z"
+          },
+          {
+            "number": 9739,
+            "title": "test(llm): fold the generate tool-loop and timeout tests into tables",
+            "merged_at": "2026-12-26T04:39:43Z"
+          },
+          {
+            "number": 9738,
+            "title": "test(apptranscript): fold the file projection and communicate decode tests into tables",
+            "merged_at": "2026-12-26T04:39:43Z"
+          },
+          {
+            "number": 9737,
+            "title": "test(artifactstore,globpattern): fold the artifact store and glob expansion tests into tables",
+            "merged_at": "2026-12-26T04:35:01Z"
+          },
+          {
+            "number": 9735,
+            "title": "test(llm/providers): fold the raw-argument and Anthropic error tests into tables",
+            "merged_at": "2026-12-26T04:15:31Z"
+          },
+          {
+            "number": 9734,
+            "title": "test(agent): generate schema fuzz arguments straight from each tool's schema",
+            "merged_at": "2026-12-26T03:31:11Z"
+          },
+          {
+            "number": 9733,
+            "title": "test: check rendezvous address, provider and model in one round trip",
+            "merged_at": "2026-12-26T03:28:54Z"
+          },
+          {
+            "number": 9732,
+            "title": "refactor(agent): drop job manager fallbacks only tests reached",
+            "merged_at": "2026-12-26T02:56:54Z"
+          },
+          {
+            "number": 9730,
+            "title": "test(appwire): fold the method catalog pins into one table",
+            "merged_at": "2026-12-26T01:58:34Z"
+          },
+          {
+            "number": 9729,
+            "title": "test(testwait): add Receive and convert the first hand-written channel waits",
+            "merged_at": "2026-12-26T01:33:16Z"
+          },
+          {
+            "number": 9725,
+            "title": "test(agent): run session tool and delegate scenarios as ordinary tests",
+            "merged_at": "2026-12-26T01:33:16Z"
+          },
+          {
+            "number": 9727,
+            "title": "Keep the cursor where the person writes when an edited message returns",
+            "merged_at": "2026-12-26T01:28:24Z"
+          },
+          {
+            "number": 9728,
+            "title": "test(agent): remove fuzz targets that compared two filesystems",
+            "merged_at": "2026-12-26T01:18:54Z"
+          },
+          {
+            "number": 9723,
+            "title": "Overlay the Live row menu so session titles and state use the full width",
+            "merged_at": "2026-12-26T00:56:42Z"
+          },
+          {
+            "number": 9722,
+            "title": "feat(search): quoted phrase search and message-match rows in the web palette",
+            "merged_at": "2026-12-26T01:09:27Z"
+          },
+          {
+            "number": 9726,
+            "title": "Show Send again after editing a waiting message",
+            "merged_at": "2026-12-26T01:06:47Z"
+          },
+          {
+            "number": 9724,
+            "title": "test(schema): check session metadata save failures in ordinary tests",
+            "merged_at": "2026-12-26T00:33:49Z"
+          }
+        ],
+        "tagged_releases": [
+          {
+            "tag": "v0.3.80",
+            "name": "v0.3.80",
+            "published_at": "2027-01-01T17:06:28Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.79",
+            "name": "v0.3.79",
+            "published_at": "2026-12-31T01:56:40Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.78",
+            "name": "v0.3.78",
+            "published_at": "2026-12-27T01:31:23Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.77",
+            "name": "v0.3.77",
+            "published_at": "2026-12-26T19:50:30Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.76",
+            "name": "v0.3.76",
+            "published_at": "2026-12-26T16:14:00Z",
+            "prerelease": false,
+            "draft": false
+          },
+          {
+            "tag": "v0.3.75",
+            "name": "v0.3.75",
+            "published_at": "2026-12-26T14:11:42Z",
+            "prerelease": false,
+            "draft": false
+          }
+        ],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "tagged release v0.3.80 published 2027-01-01T17:06:28Z; tagged release v0.3.79 published 2026-12-31T01:56:40Z; tagged release v0.3.78 published 2026-12-27T01:31:23Z; tagged release v0.3.77 published 2026-12-26T19:50:30Z; tagged release v0.3.76 published 2026-12-26T16:14:00Z; tagged release v0.3.75 published 2026-12-26T14:11:42Z",
+        "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.",
+        "html_url": "https://github.com/prime-radiant-inc/evener"
+      },
+      "prime-radiant-inc/claude-plugin-stats": {
+        "commits": 11,
+        "authors": [
+          {
+            "name": "github-actions[bot]",
+            "count": 11
+          }
+        ],
+        "loc_added": 416,
+        "loc_removed": 416,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Daily scrape of Claude Code plugin install stats",
+        "html_url": "https://github.com/prime-radiant-inc/claude-plugin-stats"
+      },
+      "prime-radiant-inc/shipped": {
+        "commits": 4,
+        "authors": [
+          {
+            "name": "Ada Sen",
+            "count": 4
+          }
+        ],
+        "loc_added": 38306,
+        "loc_removed": 29,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "A weekly log of what Prime Radiant and obra shipped.",
+        "html_url": "https://github.com/prime-radiant-inc/shipped",
+        "loc_suppressed": true
+      },
+      "prime-radiant-inc/model-capabilities": {
+        "commits": 7,
+        "authors": [
+          {
+            "name": "github-actions[bot]",
+            "count": 7
+          }
+        ],
+        "loc_added": 1014,
+        "loc_removed": 918,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Relative domain tiers, effort guidance, and capability cards for AI models on top of models.dev",
+        "html_url": "https://github.com/prime-radiant-inc/model-capabilities"
+      },
+      "prime-radiant-inc/testbench": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Drew Ritter",
+            "count": 1
+          }
+        ],
+        "loc_added": 82,
+        "loc_removed": 9,
+        "merged_prs": [
+          {
+            "number": 5,
+            "title": "Detect new Superpowers skills in opened_skills()",
+            "merged_at": "2026-12-30T19:04:10Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Compare coding agents, models, and Superpowers versions on the same tasks. Measure token use, cost, and time, then grade the results with hidden tests.",
+        "html_url": "https://github.com/prime-radiant-inc/testbench"
+      },
+      "obra/distraction": {
+        "commits": 421,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 421
+          }
+        ],
+        "loc_added": 43911,
+        "loc_removed": 9031,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "E-ink firmware for the Metalio E-Ink 4 Plus. Read EPUBs, catch up on Edition, and follow Evener sessions over Tailscale.",
+        "html_url": "https://github.com/obra/distraction"
+      },
+      "obra/dotfiles": {
+        "commits": 2,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 2
+          }
+        ],
+        "loc_added": 22,
+        "loc_removed": 23,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/dotfiles"
+      },
+      "obra/muse-skills": {
+        "commits": 4,
+        "authors": [
+          {
+            "name": "file-integrity",
+            "count": 4
+          }
+        ],
+        "loc_added": 1045,
+        "loc_removed": 107,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/muse-skills"
+      },
+      "obra/p-doom": {
+        "commits": 3,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 3
+          }
+        ],
+        "loc_added": 118906,
+        "loc_removed": 433,
+        "merged_prs": [],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": true,
+        "featured_reason": "created this week (2026-12-29T13:55:05Z)",
+        "description": "A first-person browser game about p(doom). Six chapters, five endings, and Claude in your headset.",
+        "html_url": "https://github.com/obra/p-doom"
+      },
+      "obra/photo-management": {
+        "commits": 557,
+        "authors": [
+          {
+            "name": "Teststrip Dot",
+            "count": 310
+          },
+          {
+            "name": "Jesse Vincent",
+            "count": 225
+          },
+          {
+            "name": "Dot",
+            "count": 11
+          },
+          {
+            "name": "dot",
+            "count": 11
+          }
+        ],
+        "loc_added": 98456,
+        "loc_removed": 13302,
+        "merged_prs": [
+          {
+            "number": 89,
+            "title": "Restore Reads pause, reclaim compact Review photo fit, and size corrected optics exports",
+            "merged_at": "2027-01-01T21:15:21Z"
+          },
+          {
+            "number": 87,
+            "title": "Regress catalog navigation, video receipt, and stale similarity results",
+            "merged_at": "2027-01-01T19:01:15Z"
+          },
+          {
+            "number": 86,
+            "title": "Prevent the Review More and Undo controls from overlapping at compact widths",
+            "merged_at": "2027-01-01T13:02:02Z"
+          },
+          {
+            "number": 85,
+            "title": "Keep the selected Review picture available while Reads are paused",
+            "merged_at": "2027-01-01T11:31:29Z"
+          },
+          {
+            "number": 84,
+            "title": "Protect inferred Review groups across recorded clock disagreements",
+            "merged_at": "2027-01-01T09:01:10Z"
+          },
+          {
+            "number": 83,
+            "title": "Reveal selected stack members without extra scroll; clarify protected Review Undo",
+            "merged_at": "2027-01-01T05:46:56Z"
+          },
+          {
+            "number": 82,
+            "title": "Preserve startup and Library continuity; refine Face setup and Board provenance",
+            "merged_at": "2027-01-01T02:31:27Z"
+          },
+          {
+            "number": 81,
+            "title": "Polish compact Review and Archive; scope mixed-original notices",
+            "merged_at": "2026-12-31T22:31:17Z"
+          },
+          {
+            "number": 80,
+            "title": "Clarify Review refusals, original previews and measured notice layout",
+            "merged_at": "2026-12-31T20:51:12Z"
+          },
+          {
+            "number": 79,
+            "title": "Fence Review navigation and retire stale Find Similar results",
+            "merged_at": "2026-12-31T18:27:01Z"
+          },
+          {
+            "number": 78,
+            "title": "Centralize host scope mutations and privatize Map narrowing",
+            "merged_at": "2026-12-31T16:47:09Z"
+          },
+          {
+            "number": 77,
+            "title": "Preserve folded companion visibility and canonical aesthetics provenance",
+            "merged_at": "2026-12-31T15:01:16Z"
+          },
+          {
+            "number": 76,
+            "title": "Polish compact Develop, offline Locate and sticky selection visibility",
+            "merged_at": "2026-12-31T13:01:22Z"
+          },
+          {
+            "number": 73,
+            "title": "Protect independent RAW/JPEG decisions without changing exposure grouping",
+            "merged_at": "2026-12-31T10:31:12Z"
+          },
+          {
+            "number": 71,
+            "title": "Develop: honor LUT ranges, vary grain explicitly, and refuse ambiguous lens profiles",
+            "merged_at": "2026-12-31T10:31:12Z"
+          },
+          {
+            "number": 68,
+            "title": "Integrated mainline: photo-first Review, Develop correctness, and independent original safety",
+            "merged_at": "2026-12-31T10:31:11Z"
+          },
+          {
+            "number": 67,
+            "title": "One AI Models approval and download page",
+            "merged_at": "2026-12-31T08:16:40Z"
+          },
+          {
+            "number": 63,
+            "title": "Protect uncertain exposure variation from implicit cull rejects",
+            "merged_at": "2026-12-31T00:31:18Z"
+          },
+          {
+            "number": 66,
+            "title": "Reveal physical RAW/JPEG exposure files in Library",
+            "merged_at": "2026-12-30T23:31:18Z"
+          },
+          {
+            "number": 65,
+            "title": "Protect mixed RAW+JPEG physical marks in implicit Review plans",
+            "merged_at": "2026-12-30T18:46:56Z"
+          },
+          {
+            "number": 62,
+            "title": "Keep the editorial Library shell continuous on compact desktops",
+            "merged_at": "2026-12-30T16:01:23Z"
+          },
+          {
+            "number": 60,
+            "title": "Keep compact Review status readable and face sharpness honest",
+            "merged_at": "2026-12-30T13:38:17Z"
+          },
+          {
+            "number": 61,
+            "title": "Refuse RAW/JPEG pairing on contradictory recorded subseconds",
+            "merged_at": "2026-12-30T12:36:34Z"
+          },
+          {
+            "number": 58,
+            "title": "Keep saved Review choices safe; reclaim photo space in Compare and Library",
+            "merged_at": "2026-12-30T09:16:40Z"
+          },
+          {
+            "number": 56,
+            "title": "Analyze one fresh selected photo in Library",
+            "merged_at": "2026-12-30T08:27:58Z"
+          },
+          {
+            "number": 55,
+            "title": "Keep the selected contact sheet photo visible during fast keyboard culling",
+            "merged_at": "2026-12-30T08:01:54Z"
+          },
+          {
+            "number": 52,
+            "title": "Show retained keeper previews when originals are offline",
+            "merged_at": "2026-12-30T06:02:08Z"
+          },
+          {
+            "number": 51,
+            "title": "Quiet crowded Review chrome and compact technical evidence",
+            "merged_at": "2026-12-30T06:01:27Z"
+          },
+          {
+            "number": 48,
+            "title": "Quiet the compact Library count and clarify People navigation",
+            "merged_at": "2026-12-29T13:43:52Z"
+          },
+          {
+            "number": 49,
+            "title": "Retain explicit Reads canonical previews for decided Library photos",
+            "merged_at": "2026-12-29T11:43:54Z"
+          },
+          {
+            "number": 47,
+            "title": "Qualify bounded explicit authored SigLIP2 retrieval (reports only)",
+            "merged_at": "2026-12-29T08:45:52Z"
+          },
+          {
+            "number": 45,
+            "title": "Add bounded durable Cull marks receipt format and replay authority (foundation)",
+            "merged_at": "2026-12-29T05:43:47Z"
+          },
+          {
+            "number": 46,
+            "title": "Stage dormant exact-scope semantic receipt and ranking service",
+            "merged_at": "2026-12-29T03:43:35Z"
+          },
+          {
+            "number": 42,
+            "title": "Qualify dormant native SigLIP2 on explicit reports-only runners",
+            "merged_at": "2026-12-29T00:45:14Z"
+          },
+          {
+            "number": 43,
+            "title": "Bind unnamed People naming controls to displayed regions and library epochs",
+            "merged_at": "2026-12-28T22:54:58Z"
+          },
+          {
+            "number": 41,
+            "title": "Guard explicit subject-aware crop suggestions with exact source leases",
+            "merged_at": "2026-12-28T21:48:47Z"
+          },
+          {
+            "number": 40,
+            "title": "Make face naming batches atomic and reject stale region leases",
+            "merged_at": "2026-12-28T20:45:24Z"
+          },
+          {
+            "number": 39,
+            "title": "Expose a diagnostic high-frequency proxy without invalidating Reads",
+            "merged_at": "2026-12-28T18:44:58Z"
+          },
+          {
+            "number": 38,
+            "title": "Align wide Repair with the measured reference",
+            "merged_at": "2026-12-28T17:04:02Z"
+          },
+          {
+            "number": 37,
+            "title": "Match the Library action cluster and resume card to the reference",
+            "merged_at": "2026-12-28T15:53:14Z"
+          },
+          {
+            "number": 36,
+            "title": "Use real titlebar actions in Compare and Archive",
+            "merged_at": "2026-12-28T14:44:57Z"
+          },
+          {
+            "number": 35,
+            "title": "Match remaining Compare and Archive visual reference anchors",
+            "merged_at": "2026-12-28T13:02:12Z"
+          },
+          {
+            "number": 34,
+            "title": "Reference-aligned Compare and Archive with opt-in local aesthetic scoring",
+            "merged_at": "2026-12-28T11:55:30Z"
+          },
+          {
+            "number": 31,
+            "title": "Make Library an editorial photographic contact sheet",
+            "merged_at": "2026-12-28T06:44:57Z"
+          },
+          {
+            "number": 30,
+            "title": "Implement the complete Review visual reference",
+            "merged_at": "2026-12-28T06:44:57Z"
+          },
+          {
+            "number": 29,
+            "title": "Match Library gallery composition and date labels to the design",
+            "merged_at": "2026-12-28T06:44:57Z"
+          },
+          {
+            "number": 28,
+            "title": "Align desktop Review to the measured design anchors",
+            "merged_at": "2026-12-28T06:44:57Z"
+          },
+          {
+            "number": 33,
+            "title": "Compose the full Library, Review and continuous Board workstation",
+            "merged_at": "2026-12-28T06:44:56Z"
+          },
+          {
+            "number": 32,
+            "title": "Wait for the actual compact date-navigation viewport before testing",
+            "merged_at": "2026-12-28T00:44:27Z"
+          },
+          {
+            "number": 26,
+            "title": "Track capture-time provenance before grouping bursts",
+            "merged_at": "2026-12-27T22:41:37Z"
+          },
+          {
+            "number": 27,
+            "title": "Center grouped Review in a single horizontal worktable",
+            "merged_at": "2026-12-27T21:27:30Z"
+          },
+          {
+            "number": 24,
+            "title": "Quiet Review: truthful compact reading meters and less repeated copy",
+            "merged_at": "2026-12-27T20:01:44Z"
+          },
+          {
+            "number": 25,
+            "title": "Keep camera bursts consistent when body serial evidence is intermittent",
+            "merged_at": "2026-12-27T20:01:43Z"
+          },
+          {
+            "number": 23,
+            "title": "Jump to an exact Library date without filtering or selecting photos",
+            "merged_at": "2026-12-27T18:43:54Z"
+          },
+          {
+            "number": 21,
+            "title": "Give true singleton Review exposures the stage, not duplicate chrome",
+            "merged_at": "2026-12-27T16:35:55Z"
+          },
+          {
+            "number": 22,
+            "title": "Reuse the loaded catalog\u2019s unchanged stop partition",
+            "merged_at": "2026-12-27T16:35:54Z"
+          },
+          {
+            "number": 20,
+            "title": "Describe selected exposures and exact file actions accurately",
+            "merged_at": "2026-12-27T14:52:36Z"
+          },
+          {
+            "number": 19,
+            "title": "Restore the actual contact-sheet place when leaving Review",
+            "merged_at": "2026-12-27T13:47:38Z"
+          },
+          {
+            "number": 18,
+            "title": "Count exposures, not physical files, in the Library sidebar",
+            "merged_at": "2026-12-27T11:43:26Z"
+          },
+          {
+            "number": 17,
+            "title": "Quiet Library, explicit workspaces, and unified navigation",
+            "merged_at": "2026-12-27T09:46:58Z"
+          },
+          {
+            "number": 15,
+            "title": "Make external catalog restore scope and retired XMP intent explicit",
+            "merged_at": "2026-12-27T06:44:11Z"
+          },
+          {
+            "number": 16,
+            "title": "Disclose inferred Cull groups and the actual Keep decision scope",
+            "merged_at": "2026-12-27T05:07:16Z"
+          },
+          {
+            "number": 14,
+            "title": "Avoid duplicating stored path strings in archive inventory",
+            "merged_at": "2026-12-27T01:43:28Z"
+          },
+          {
+            "number": 13,
+            "title": "Preserve initial catalog action policy and repair culling regression fixtures",
+            "merged_at": "2026-12-26T23:19:46Z"
+          },
+          {
+            "number": 6,
+            "title": "Measure focus, shake, light and faces to compare a burst",
+            "merged_at": "2026-12-26T02:16:42Z"
+          },
+          {
+            "number": 5,
+            "title": "Add whole drives and folders without copying",
+            "merged_at": "2026-12-26T02:16:42Z"
+          },
+          {
+            "number": 4,
+            "title": "Fast lists, stacks, raw+JPEG pairs and a search language",
+            "merged_at": "2026-12-26T02:16:42Z"
+          },
+          {
+            "number": 3,
+            "title": "Catalog storage: save only what changed, keep earlier states",
+            "merged_at": "2026-12-26T02:16:42Z"
+          },
+          {
+            "number": 2,
+            "title": "Teststrip: its own name, folders, icon and packages",
+            "merged_at": "2026-12-26T02:16:42Z"
+          },
+          {
+            "number": 1,
+            "title": "Teststrip: cull and manage a million photos",
+            "merged_at": "2026-12-26T00:46:13Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": null,
+        "html_url": "https://github.com/obra/photo-management"
+      },
+      "obra/superpowers-chrome": {
+        "commits": 1,
+        "authors": [
+          {
+            "name": "Jesse Vincent",
+            "count": 1
+          }
+        ],
+        "loc_added": 318,
+        "loc_removed": 16,
+        "merged_prs": [
+          {
+            "number": 78,
+            "title": "fix(browsing): find listening pid without unbounded synchronous lsof on Linux",
+            "merged_at": "2026-12-26T00:56:37Z"
+          }
+        ],
+        "tagged_releases": [],
+        "commit_only_bumps": [],
+        "featured": false,
+        "featured_reason": null,
+        "description": "Claude Code plugin for direct Chrome browser control via DevTools Protocol - zero dependencies",
+        "html_url": "https://github.com/obra/superpowers-chrome"
+      }
+    },
+    "cutoff": "2027-01-01T23:30:00+00:00",
+    "prev_cutoff": "2026-12-25T23:30:00+00:00"
   }
 }
